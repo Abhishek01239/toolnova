@@ -1,0 +1,106 @@
+{
+  "strip-html-tags": {
+    "overview": [
+      "The Strip HTML Tags tool removes every HTML tag from a block of text and returns clean plain text. It converts common block tags into line breaks so paragraphs stay readable and then decodes standard HTML entities.",
+      "Everything runs inside your browser. Paste a snippet of HTML, a copied web page fragment or an email body and the plain text appears instantly. No content is uploaded."
+    ],
+    "useCases": [
+      "Clean a copied web page or article so you can paste it into a document.",
+      "Remove markup from an HTML email before reading or quoting it.",
+      "Prepare text for a plain-text search or analysis tool.",
+      "Strip tags from a code comment or documentation snippet."
+    ],
+    "workedExample": "Paste the fragment <p>Hello <strong>world</strong>!</p><br><div>Second line & more</div>. The tool turns the block tags into newlines, removes the strong and div tags, and decodes the ampersand entity. The result is two clean lines: Hello world! and Second line & more. Extra blank lines are collapsed so the output stays tidy.",
+    "limits": [
+      "Only simple tag removal is performed; scripts, styles and comments are stripped along with everything else.",
+      "Complex nested or malformed HTML may leave residual characters.",
+      "Images, tables and lists lose their structure and become plain text.",
+      "The tool does not execute or interpret the HTML; it only extracts text."
+    ],
+    "privacy": "HTML is processed entirely in your browser. No markup or extracted text is uploaded or stored.",
+    "faq": [
+      {
+        "q": "Does it keep the line breaks?",
+        "a": "Yes. Common block-level tags such as p, div, br and li are turned into newlines so the text remains readable."
+      }
+    ]
+  },
+  "remove-extra-spaces": {
+    "overview": [
+      "The Remove Extra Spaces tool collapses runs of spaces and tabs on every line and trims leading and trailing whitespace. It leaves single spaces between words and preserves the original line breaks.",
+      "The operation is instant and local. Paste messy text that contains double spaces, tabs or accidental padding and the cleaned version appears at once."
+    ],
+    "useCases": [
+      "Clean text copied from a PDF or web page that contains irregular spacing.",
+      "Normalise whitespace before counting words or characters.",
+      "Prepare a list or paragraph for a spreadsheet or code comment.",
+      "Tidy up notes that were typed with extra spaces."
+    ],
+    "workedExample": "Paste the line '  Hello   world  \t  from   ToolNova  '. The tool replaces every sequence of spaces or tabs with a single space and trims the ends. The output is the single clean line Hello world from ToolNova. Other lines in a multi-line paste are treated the same way, so the whole block becomes consistent.",
+    "limits": [
+      "Only spaces and tabs are collapsed; other whitespace characters are left unchanged.",
+      "Line breaks are preserved, so intentional paragraph spacing stays.",
+      "The tool does not correct spelling or punctuation.",
+      "Very large pastes are limited only by browser memory."
+    ],
+    "privacy": "Text is cleaned entirely in your browser. Nothing is sent to a server or stored.",
+    "faq": [
+      {
+        "q": "Does it remove all spaces?",
+        "a": "No. It collapses multiple spaces into one and trims the ends of each line, leaving normal single spaces between words."
+      }
+    ]
+  },
+  "trim-lines": {
+    "overview": [
+      "The Trim Lines tool removes leading and trailing whitespace from every line in a block of text while leaving the content of each line unchanged. Empty lines stay empty so structure is preserved.",
+      "It runs completely in the browser. Paste a list, a log or a set of notes and the trimmed version appears immediately."
+    ],
+    "useCases": [
+      "Clean a list of items that have accidental leading spaces.",
+      "Prepare code or data lines that were indented inconsistently.",
+      "Tidy up text copied from a terminal or spreadsheet.",
+      "Remove padding before sorting or deduplicating lines."
+    ],
+    "workedExample": "Paste three lines that begin and end with spaces: '  apple  ', '   banana' and 'cherry  '. The tool trims each line so the output becomes apple, banana and cherry, each on its own line with no extra spaces. The original line breaks remain exactly as they were.",
+    "limits": [
+      "Only the start and end of each line are trimmed; spaces inside a line are kept.",
+      "Empty lines are left empty rather than removed.",
+      "The tool does not collapse multiple spaces or change case.",
+      "Extremely long lines are handled within normal browser limits."
+    ],
+    "privacy": "Lines are trimmed entirely in your browser. No text is uploaded or stored.",
+    "faq": [
+      {
+        "q": "Will it remove blank lines?",
+        "a": "No. Blank lines stay blank so the overall structure of your text is preserved."
+      }
+    ]
+  },
+  "random-letter-generator": {
+    "overview": [
+      "The Random Letter Generator produces one or more random letters from the English alphabet. You can choose how many letters you want and whether they should be lowercase.",
+      "Generation happens instantly in your browser using the built-in random number generator. No network request is made."
+    ],
+    "useCases": [
+      "Pick a random starting letter for a game or classroom activity.",
+      "Generate a short sequence of letters for a password idea or test data.",
+      "Choose a letter for a naming or sorting exercise.",
+      "Create quick random initials."
+    ],
+    "workedExample": "Set the count to 5 and leave lowercase unchecked. The tool returns five uppercase letters separated by spaces, for example K M P R T. Checking the lowercase box and generating again produces the same count in lowercase, such as a c f j q. Each click gives a fresh set because the letters are chosen independently.",
+    "limits": [
+      "Only the 26 English letters are used; numbers and symbols are not included.",
+      "The generator does not guarantee uniqueness within a single result.",
+      "Very large counts produce long strings that may be awkward to copy.",
+      "Randomness depends on the browser's Math.random implementation."
+    ],
+    "privacy": "Letters are generated entirely in your browser. No data is uploaded or stored.",
+    "faq": [
+      {
+        "q": "Can I get only lowercase letters?",
+        "a": "Yes. Check the lowercase option before generating and the result will be in lowercase."
+      }
+    ]
+  }
+}
