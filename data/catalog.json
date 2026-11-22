@@ -37,5 +37,119 @@
       "codec": "binary"
     },
     "popularity": 76
+  },
+  {
+    "id": "strip-html-tags",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "strip html",
+      "remove html tags",
+      "html to text",
+      "plain text from html"
+    ],
+    "blurb": "Remove all HTML tags from a block of text and leave only the plain readable content.",
+    "params": {
+      "title": "Strip HTML Tags",
+      "h1": "Remove HTML Tags and Keep Plain Text",
+      "transforms": [
+        "strip-html"
+      ]
+    },
+    "popularity": 78
+  },
+  {
+    "id": "remove-extra-spaces",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "remove extra spaces",
+      "normalize whitespace",
+      "collapse spaces",
+      "clean text"
+    ],
+    "blurb": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text.",
+    "params": {
+      "title": "Remove Extra Spaces",
+      "h1": "Collapse Extra Whitespace in Text",
+      "transforms": [
+        "remove-extra-spaces"
+      ]
+    },
+    "popularity": 74
+  },
+  {
+    "id": "trim-lines",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "trim lines",
+      "remove leading spaces",
+      "clean line whitespace",
+      "text trimmer"
+    ],
+    "blurb": "Trim leading and trailing whitespace from every line in a block of text.",
+    "params": {
+      "title": "Trim Lines",
+      "h1": "Trim Whitespace from Every Line",
+      "transforms": [
+        "trim-lines"
+      ]
+    },
+    "popularity": 70
+  },
+  {
+    "id": "random-letter-generator",
+    "factory": "random-generator",
+    "category": "Generators",
+    "keywords": [
+      "random letter",
+      "random alphabet",
+      "letter picker",
+      "random character"
+    ],
+    "blurb": "Generate one or more random letters from the alphabet instantly.",
+    "params": {
+      "title": "Random Letter Generator",
+      "h1": "Pick Random Letters from the Alphabet",
+      "generator": "random-letter"
+    },
+    "popularity": 65
+  },
+  {
+    "id": "yes-or-no-generator",
+    "factory": "random-generator",
+    "category": "Generators",
+    "keywords": [
+      "yes or no",
+      "random decision",
+      "coin flip decision",
+      "yes no picker"
+    ],
+    "blurb": "Get a quick random Yes or No answer to help make a decision.",
+    "params": {
+      "title": "Yes or No Generator",
+      "h1": "Random Yes or No Decision Maker",
+      "generator": "yes-or-no"
+    },
+    "popularity": 72
+  },
+  {
+    "id": "random-date-generator",
+    "factory": "random-generator",
+    "category": "Generators",
+    "keywords": [
+      "random date",
+      "date generator",
+      "random birthday",
+      "random day picker"
+    ],
+    "blurb": "Generate a random date within a chosen range for testing or fun.",
+    "params": {
+      "title": "Random Date Generator",
+      "h1": "Generate a Random Date",
+      "generator": "random-date"
+    },
+    "popularity": 68
   }
 ]

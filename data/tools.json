@@ -1,1 +1,451 @@
-[]
+[
+  {
+    "id": "extract-emails-and-urls",
+    "title": "Extract Emails & URLs",
+    "h1": "Extract Email Addresses and Links from Text",
+    "intro": "Pull every email address and URL out of a block of text in one click. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Pull every email address and URL out of a block of text in one click.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "extract-emails",
+          "label": "Extract email addresses",
+          "primary": true
+        },
+        {
+          "id": "extract-urls",
+          "label": "Extract URLs",
+          "primary": false
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Extract email addresses, Extract URLs) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"Reach ada@example.com or bob.smith@test.org; ada@example.com again.\" → click \"Extract email addresses\" → output \"ada@example.com ⏎ bob.smith@test.org\".",
+      "Input \"See https://example.com and http://test.org/docs?page=2. https://example.com rocks.\" → click \"Extract URLs\" → output \"https://example.com ⏎ http://test.org/docs?page=2.\"."
+    ],
+    "faq": [
+      {
+        "q": "What does the Extract Emails & URLs do?",
+        "a": "Pull every email address and URL out of a block of text in one click."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Extract Emails & URLs runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Extract Emails & URLs is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Pull every email address and URL out of a block of text in one click. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Extract Emails & URLs — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-22",
+    "popularity": 82,
+    "keywords": [
+      "extract emails",
+      "extract urls",
+      "find emails in text",
+      "link extractor"
+    ]
+  },
+  {
+    "id": "binary-encoder-decoder",
+    "title": "Binary Encoder & Decoder",
+    "h1": "Convert Text to Binary and Back",
+    "intro": "Convert any text to binary (0s and 1s) or decode binary back to readable text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Convert any text to binary (0s and 1s) or decode binary back to readable text.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Input",
+          "rows": 9,
+          "placeholder": "Type or paste here — encoding and decoding both work on this box."
+        }
+      ],
+      "actions": [
+        {
+          "id": "encode",
+          "label": "Encode to binary",
+          "primary": true
+        },
+        {
+          "id": "decode",
+          "label": "Decode from binary"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Output",
+          "rows": 9
+        }
+      ]
+    },
+    "howItWorks": [
+      "Paste or type your text into the input box.",
+      "Choose \"Encode to binary\" or \"Decode from binary\" — the result appears instantly in the output box.",
+      "Copy the result with one click. Unicode and emoji are fully supported.",
+      "Everything runs locally in your browser, so even sensitive strings never leave your device."
+    ],
+    "examples": [
+      "Encoding \"Hi!\" produces \"01001000 01101001 00100001\".",
+      "Decoding \"01001000 01101001 00100001\" returns the original \"Hi!\".",
+      "Errors are caught and explained — paste a broken value and the tool tells you what is wrong with it."
+    ],
+    "faq": [
+      {
+        "q": "What is binary encoding?",
+        "a": "Binary encoding shows each byte of text as eight 0s and 1s — the raw representation computers actually store."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Binary Encoder & Decoder runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Binary Encoder & Decoder is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert any text to binary (0s and 1s) or decode binary back to readable text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Binary Encoder & Decoder — Free Online Tool | ToolNova",
+    "category": "Encoding",
+    "added": "2026-11-22",
+    "popularity": 76,
+    "keywords": [
+      "binary encoder",
+      "binary decoder",
+      "text to binary",
+      "binary converter"
+    ]
+  },
+  {
+    "id": "strip-html-tags",
+    "title": "Strip HTML Tags",
+    "h1": "Remove HTML Tags and Keep Plain Text",
+    "intro": "Remove all HTML tags from a block of text and leave only the plain readable content. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Remove all HTML tags from a block of text and leave only the plain readable content.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "strip-html",
+          "label": "Strip HTML tags",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Strip HTML tags) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"<p>Hello <strong>beautiful</strong> world!</p>\" → click \"Strip HTML tags\" → output \"Hello beautiful world! ⏎ \".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Strip HTML Tags do?",
+        "a": "Remove all HTML tags from a block of text and leave only the plain readable content."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Strip HTML Tags runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Strip HTML Tags is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Remove all HTML tags from a block of text and leave only the plain readable content. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Strip HTML Tags — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-22",
+    "popularity": 78,
+    "keywords": [
+      "strip html",
+      "remove html tags",
+      "html to text",
+      "plain text from html"
+    ]
+  },
+  {
+    "id": "remove-extra-spaces",
+    "title": "Remove Extra Spaces",
+    "h1": "Collapse Extra Whitespace in Text",
+    "intro": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "remove-extra-spaces",
+          "label": "Collapse extra spaces",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Collapse extra spaces) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"too     many      spaces    in   here\" → click \"Collapse extra spaces\" → output \"too many spaces in here\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Remove Extra Spaces do?",
+        "a": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Remove Extra Spaces runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Remove Extra Spaces is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text. Free, fast and private — runs entirely in your browser with no uploads or sign…",
+    "seoTitle": "Remove Extra Spaces — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-22",
+    "popularity": 74,
+    "keywords": [
+      "remove extra spaces",
+      "normalize whitespace",
+      "collapse spaces",
+      "clean text"
+    ]
+  },
+  {
+    "id": "trim-lines",
+    "title": "Trim Lines",
+    "h1": "Trim Whitespace from Every Line",
+    "intro": "Trim leading and trailing whitespace from every line in a block of text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Trim leading and trailing whitespace from every line in a block of text.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "trim-lines",
+          "label": "Trim line ends",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Trim line ends) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"   padded left and right    ⏎ \talso padded\t\" → click \"Trim line ends\" → output \"padded left and right ⏎ also padded\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Trim Lines do?",
+        "a": "Trim leading and trailing whitespace from every line in a block of text."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Trim Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Trim Lines is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Trim leading and trailing whitespace from every line in a block of text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Trim Lines — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-22",
+    "popularity": 70,
+    "keywords": [
+      "trim lines",
+      "remove leading spaces",
+      "clean line whitespace",
+      "text trimmer"
+    ]
+  },
+  {
+    "id": "random-letter-generator",
+    "title": "Random Letter Generator",
+    "h1": "Pick Random Letters from the Alphabet",
+    "intro": "Generate one or more random letters from the alphabet instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Generate one or more random letters from the alphabet instantly.",
+    "ui": {
+      "controls": [
+        {
+          "type": "number",
+          "id": "count",
+          "label": "How many letters?",
+          "value": 1,
+          "min": 1,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "type": "checkbox",
+          "id": "lowercase",
+          "label": "Use lowercase letters",
+          "checked": false
+        }
+      ],
+      "actions": [
+        {
+          "id": "generate",
+          "label": "Generate letters",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "pre",
+          "id": "result",
+          "label": "Result"
+        }
+      ]
+    },
+    "howItWorks": [
+      "Adjust the options, then press the button — each press produces a fresh random result.",
+      "Results come from your browser’s built-in random number generator; nothing is stored or transmitted.",
+      "Press the button as many times as you like — every click is a new, independent draw.",
+      "The tool runs entirely on your device and keeps working offline once loaded."
+    ],
+    "examples": [
+      "Generate five letters as initials for a game or a teaching exercise.",
+      "Every button press produces fresh, independent results — nothing is stored between clicks."
+    ],
+    "faq": [
+      {
+        "q": "What does the Random Letter Generator do?",
+        "a": "Generate one or more random letters from the alphabet instantly."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Random Letter Generator runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Random Letter Generator is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Generate one or more random letters from the alphabet instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Random Letter Generator — Free Online Tool | ToolNova",
+    "category": "Generators",
+    "added": "2026-11-22",
+    "popularity": 65,
+    "keywords": [
+      "random letter",
+      "random alphabet",
+      "letter picker",
+      "random character"
+    ]
+  }
+]
