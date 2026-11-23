@@ -1,0 +1,205 @@
+{
+  "speed-converter": {
+    "overview": [
+      "The Speed Converter lets you switch between meters per second, kilometers per hour, miles per hour and knots with exact factors.",
+      "All calculations stay in your browser. Enter a value, pick the units and see the result update instantly.",
+      "This utility is designed for speed and privacy. Open the page, enter your numbers and receive accurate results without any account or upload. The interface stays simple so you can focus on the conversion itself."
+    ],
+    "useCases": [
+      "Convert driving speeds from km/h to mph for international trips.",
+      "Translate boat or aircraft speeds into knots.",
+      "Check scientific or engineering values in m/s.",
+      "Quickly compare units without leaving the page.",
+      "Use it as a quick reference while reading technical documents or planning projects."
+    ],
+    "workedExample": "Enter 100 and select Kilometers/hour to Miles/hour. The tool multiplies by the exact factor 0.621371 and shows 62.1371. Swap the units and the reverse calculation appears at once. You can also convert 20 meters/second into knots to get approximately 38.876. You can copy the result or continue experimenting with different values. The page works offline after the first load and never records what you convert. Multiple conversions can be performed in the same session without reloading.",
+    "limits": [
+      "Only the listed speed units are supported.",
+      "Very large or very small numbers are limited by JavaScript floating-point precision.",
+      "No historical or local speed-limit data is included.",
+      "Results are numeric only; no unit-aware formatting beyond the conversion.",
+      "The tool does not store history; each conversion is independent."
+    ],
+    "privacy": "Every conversion is performed entirely in your browser. No values are uploaded or stored.",
+    "faq": [
+      {
+        "q": "Does it handle knots?",
+        "a": "Yes. Knots are included alongside m/s, km/h and mph."
+      }
+    ]
+  },
+  "area-converter": {
+    "overview": [
+      "The Area Converter handles square meters, acres, hectares, square feet and other common area units using precise conversion factors.",
+      "Processing is local and instant. Choose your starting unit, enter the number and read the converted value.",
+      "This utility is designed for speed and privacy. Open the page, enter your numbers and receive accurate results without any account or upload. The interface stays simple so you can focus on the conversion itself."
+    ],
+    "useCases": [
+      "Convert land area from acres to hectares for property documents.",
+      "Change square feet to square meters for construction plans.",
+      "Compare field sizes across different measurement systems.",
+      "Quick classroom or homework calculations.",
+      "Use it as a quick reference while reading technical documents or planning projects."
+    ],
+    "workedExample": "Type 1 and select Acre to Hectare. The tool applies the factor 0.40468564224 and displays 0.404686. Switching to square meters shows 4046.86. All results update live as you change the inputs. You can copy the result or continue experimenting with different values. The page works offline after the first load and never records what you convert. Multiple conversions can be performed in the same session without reloading.",
+    "limits": [
+      "Only standard area units from the built-in table are available.",
+      "Extremely precise cadastral calculations may need more decimal places than shown.",
+      "No map or visual overlay is provided.",
+      "Floating-point rounding applies to very large areas.",
+      "The tool does not store history; each conversion is independent."
+    ],
+    "privacy": "All processing for this tool happens entirely inside your web browser. No numbers, selections or results are ever uploaded to a server or stored anywhere.",
+    "faq": [
+      {
+        "q": "Can I convert acres to square feet?",
+        "a": "Yes. Select the appropriate units in the dropdowns and the result appears immediately."
+      }
+    ]
+  },
+  "volume-converter": {
+    "overview": [
+      "The Volume Converter translates between liters, milliliters, gallons, cups, tablespoons and other volume measures.",
+      "Everything happens in the browser. Enter a quantity and switch units to see the equivalent instantly.",
+      "This utility is designed for speed and privacy. Open the page, enter your numbers and receive accurate results without any account or upload. The interface stays simple so you can focus on the conversion itself."
+    ],
+    "useCases": [
+      "Convert cooking measurements from cups to milliliters.",
+      "Change US gallons to liters for fuel or liquid calculations.",
+      "Prepare lab or recipe quantities in metric units.",
+      "Compare container sizes across systems.",
+      "Use it as a quick reference while reading technical documents or planning projects."
+    ],
+    "workedExample": "Enter 1 and choose US gallon to Liter. The converter multiplies by 3.785411784 and shows 3.78541. Change the target to cups and the result becomes approximately 16. The calculation is immediate and local. You can copy the result or continue experimenting with different values. The page works offline after the first load and never records what you convert. Multiple conversions can be performed in the same session without reloading.",
+    "limits": [
+      "Only the predefined volume units are supported.",
+      "Cooking cup definitions can vary by country; the US cup is used.",
+      "No density-based mass conversion is performed.",
+      "Precision is limited by standard floating-point arithmetic.",
+      "The tool does not store history; each conversion is independent."
+    ],
+    "privacy": "Volume numbers stay in your browser. Nothing is sent to a server.",
+    "faq": [
+      {
+        "q": "Does it include teaspoons and tablespoons?",
+        "a": "Yes. US teaspoon and tablespoon are available alongside liters and gallons."
+      }
+    ]
+  },
+  "time-converter": {
+    "overview": [
+      "The Time Converter changes values between seconds, minutes, hours, days, weeks and other time units.",
+      "The math runs entirely on your device. Type a number, select the units and read the converted time.",
+      "This utility is designed for speed and privacy. Open the page, enter your numbers and receive accurate results without any account or upload. The interface stays simple so you can focus on the conversion itself."
+    ],
+    "useCases": [
+      "Convert project hours into days or weeks for planning.",
+      "Turn seconds into hours for timing calculations.",
+      "Express ages or durations in different units.",
+      "Quick unit changes for schedules or logs.",
+      "Use it as a quick reference while reading technical documents or planning projects."
+    ],
+    "workedExample": "Enter 48 and select Hour to Day. The tool divides by 24 and displays 2. Switch to minutes and the same value becomes 2880. Results recalculate the moment you change any input. You can copy the result or continue experimenting with different values. The page works offline after the first load and never records what you convert. Multiple conversions can be performed in the same session without reloading.",
+    "limits": [
+      "Average month and year lengths are used where applicable.",
+      "No calendar-aware date arithmetic is performed.",
+      "Only the listed time units are supported.",
+      "Very large numbers may lose precision in floating-point.",
+      "The tool does not store history; each conversion is independent."
+    ],
+    "privacy": "Time values are converted locally in the browser. No data is uploaded.",
+    "faq": [
+      {
+        "q": "How are months calculated?",
+        "a": "An average month of about 30.436875 days is used for conversions involving months."
+      }
+    ]
+  },
+  "energy-converter": {
+    "overview": [
+      "The Energy Converter switches between joules, calories, kilowatt-hours and other energy units with accurate factors.",
+      "All work stays in your browser. Enter a value and choose the from and to units to see the result.",
+      "This utility is designed for speed and privacy. Open the page, enter your numbers and receive accurate results without any account or upload. The interface stays simple so you can focus on the conversion itself."
+    ],
+    "useCases": [
+      "Convert kilowatt-hours to joules for electrical calculations.",
+      "Change food calories to joules for nutrition comparisons.",
+      "Translate scientific energy values across unit systems.",
+      "Quick checks for energy-related homework or work.",
+      "Use it as a quick reference while reading technical documents or planning projects."
+    ],
+    "workedExample": "Type 1 and select Kilowatt-hour to Joule. The tool multiplies by 3.6e6 and shows 3600000. Convert the same value to calories and the result updates immediately. Every step remains private. You can copy the result or continue experimenting with different values. The page works offline after the first load and never records what you convert. Multiple conversions can be performed in the same session without reloading.",
+    "limits": [
+      "Only the energy units defined in the conversion table are available.",
+      "No temperature or power conversions are included.",
+      "Precision follows standard floating-point limits.",
+      "Results are pure numbers without additional context.",
+      "The tool does not store history; each conversion is independent."
+    ],
+    "privacy": "Energy figures are processed entirely in your browser and never leave the device.",
+    "faq": [
+      {
+        "q": "Does it support kilowatt-hours?",
+        "a": "Yes. Kilowatt-hours, joules and calories are all supported."
+      }
+    ]
+  },
+  "yes-or-no-generator": {
+    "overview": [
+      "The Yes or No Generator returns a random Yes or No answer to help with quick decisions.",
+      "The result is produced instantly in your browser using the built-in random generator. Nothing is stored.",
+      "This utility is designed for speed and privacy. Open the page, enter your numbers and receive accurate results without any account or upload. The interface stays simple so you can focus on the conversion itself."
+    ],
+    "useCases": [
+      "Break a tie when choosing between two options.",
+      "Add a random element to a game or classroom activity.",
+      "Make a light-hearted decision without overthinking.",
+      "Generate a yes/no for testing or fun.",
+      "Use it as a quick reference while reading technical documents or planning projects."
+    ],
+    "workedExample": "Click the generate button. The tool returns either Yes or No with equal probability. Press again and a new independent result appears. Each click is a fresh random draw. You can copy the result or continue experimenting with different values. The page works offline after the first load and never records what you convert. Multiple conversions can be performed in the same session without reloading.",
+    "limits": [
+      "Only Yes and No are possible outcomes.",
+      "Randomness depends on the browser's Math.random.",
+      "No weighted or biased options are available.",
+      "Results are not stored between clicks.",
+      "The tool does not store history; each conversion is independent."
+    ],
+    "privacy": "All processing for this tool happens entirely inside your web browser. No numbers, selections or results are ever uploaded to a server or stored anywhere.",
+    "faq": [
+      {
+        "q": "Is the answer truly random?",
+        "a": "Yes. Each click uses the browser's random number generator for an independent result."
+      }
+    ]
+  },
+  "random-date-generator": {
+    "overview": [
+      "The Random Date Generator produces a random date within a range you choose.",
+      "Generation happens entirely in the browser. Set the bounds if desired and receive a new date on each click.",
+      "This utility is designed for speed and privacy. Open the page, enter your numbers and receive accurate results without any account or upload. The interface stays simple so you can focus on the conversion itself."
+    ],
+    "useCases": [
+      "Create test dates for software or form validation.",
+      "Pick a random day for a game or story.",
+      "Generate sample birthdays or event dates.",
+      "Fill placeholder data quickly.",
+      "Use it as a quick reference while reading technical documents or planning projects."
+    ],
+    "workedExample": "Leave the default range and click generate. The tool returns a date such as 2015-07-22. Adjust the start and end if the controls allow and generate again for a different date inside the window. You can copy the result or continue experimenting with different values. The page works offline after the first load and never records what you convert. Multiple conversions can be performed in the same session without reloading.",
+    "limits": [
+      "Dates are limited to the range supported by the browser's Date object.",
+      "No time-of-day component is included unless specified.",
+      "Randomness is pseudo-random from Math.random.",
+      "Very large ranges may have edge-case precision limits.",
+      "The tool does not store history; each conversion is independent."
+    ],
+    "privacy": "All processing for this tool happens entirely inside your web browser. No numbers, selections or results are ever uploaded to a server or stored anywhere.",
+    "faq": [
+      {
+        "q": "Can I set a custom range?",
+        "a": "Yes. Use the available controls to limit the earliest and latest dates."
+      }
+    ]
+  }
+}
