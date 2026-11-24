@@ -151,5 +151,105 @@
       "generator": "random-date"
     },
     "popularity": 68
+  },
+  {
+    "id": "add-line-numbers",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "add line numbers",
+      "number lines",
+      "line numbering",
+      "code line numbers"
+    ],
+    "blurb": "Add sequential line numbers to every line of text for easy reference.",
+    "params": {
+      "title": "Add Line Numbers",
+      "h1": "Number the Lines of Your Text",
+      "transforms": [
+        "add-line-numbers"
+      ]
+    },
+    "popularity": 75
+  },
+  {
+    "id": "remove-empty-lines",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "remove empty lines",
+      "delete blank lines",
+      "clean text lines",
+      "strip empty lines"
+    ],
+    "blurb": "Remove all blank and empty lines from a block of text instantly.",
+    "params": {
+      "title": "Remove Empty Lines",
+      "h1": "Strip Blank Lines from Text",
+      "transforms": [
+        "remove-empty-lines"
+      ]
+    },
+    "popularity": 72
+  },
+  {
+    "id": "reverse-text",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "reverse text",
+      "reverse characters",
+      "backwards text",
+      "flip text"
+    ],
+    "blurb": "Reverse the characters in any text so it reads backwards.",
+    "params": {
+      "title": "Reverse Text",
+      "h1": "Reverse Characters in Text",
+      "transforms": [
+        "reverse-text"
+      ]
+    },
+    "popularity": 68
+  },
+  {
+    "id": "sentence-case",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "sentence case",
+      "sentence case converter",
+      "capitalize sentences",
+      "text case"
+    ],
+    "blurb": "Convert text to proper sentence case with capital first letters.",
+    "params": {
+      "title": "Sentence Case Converter",
+      "h1": "Convert Text to Sentence Case",
+      "transforms": [
+        "sentence-case"
+      ]
+    },
+    "popularity": 70
+  },
+  {
+    "id": "remove-duplicate-words",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "remove duplicate words",
+      "unique words",
+      "dedupe words",
+      "clean duplicate words"
+    ],
+    "blurb": "Remove duplicate words from text while preserving the first occurrence.",
+    "params": {
+      "title": "Remove Duplicate Words",
+      "h1": "Strip Repeated Words from Text",
+      "transforms": [
+        "remove-duplicate-words"
+      ]
+    },
+    "popularity": 69
   }
 ]

@@ -1384,5 +1384,365 @@
       "random birthday",
       "random day picker"
     ]
+  },
+  {
+    "id": "add-line-numbers",
+    "title": "Add Line Numbers",
+    "h1": "Number the Lines of Your Text",
+    "intro": "Add sequential line numbers to every line of text for easy reference. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Add sequential line numbers to every line of text for easy reference.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "add-line-numbers",
+          "label": "Add line numbers",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Add line numbers) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"alpha ⏎ beta ⏎ gamma\" → click \"Add line numbers\" → output \"1. alpha ⏎ 2. beta ⏎ 3. gamma\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Add Line Numbers do?",
+        "a": "Add sequential line numbers to every line of text for easy reference."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Add Line Numbers runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Add Line Numbers is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Add sequential line numbers to every line of text for easy reference. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Add Line Numbers — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-24",
+    "popularity": 75,
+    "keywords": [
+      "add line numbers",
+      "number lines",
+      "line numbering",
+      "code line numbers"
+    ]
+  },
+  {
+    "id": "remove-empty-lines",
+    "title": "Remove Empty Lines",
+    "h1": "Strip Blank Lines from Text",
+    "intro": "Remove all blank and empty lines from a block of text instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Remove all blank and empty lines from a block of text instantly.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "remove-empty-lines",
+          "label": "Remove empty lines",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Remove empty lines) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"one ⏎  ⏎  ⏎  ⏎ two ⏎     ⏎ three\" → click \"Remove empty lines\" → output \"one ⏎ two ⏎ three\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Remove Empty Lines do?",
+        "a": "Remove all blank and empty lines from a block of text instantly."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Remove Empty Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Remove Empty Lines is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Remove all blank and empty lines from a block of text instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Remove Empty Lines — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-24",
+    "popularity": 72,
+    "keywords": [
+      "remove empty lines",
+      "delete blank lines",
+      "clean text lines",
+      "strip empty lines"
+    ]
+  },
+  {
+    "id": "reverse-text",
+    "title": "Reverse Text",
+    "h1": "Reverse Characters in Text",
+    "intro": "Reverse the characters in any text so it reads backwards. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Reverse the characters in any text so it reads backwards.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "reverse-text",
+          "label": "Reverse characters",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Reverse characters) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"stressed desserts\" → click \"Reverse characters\" → output \"stressed desserts\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Reverse Text do?",
+        "a": "Reverse the characters in any text so it reads backwards."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Reverse Text runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Reverse Text is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Reverse the characters in any text so it reads backwards. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Reverse Text — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-24",
+    "popularity": 68,
+    "keywords": [
+      "reverse text",
+      "reverse characters",
+      "backwards text",
+      "flip text"
+    ]
+  },
+  {
+    "id": "sentence-case",
+    "title": "Sentence Case Converter",
+    "h1": "Convert Text to Sentence Case",
+    "intro": "Convert text to proper sentence case with capital first letters. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Convert text to proper sentence case with capital first letters.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "sentence-case",
+          "label": "Sentence case",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Sentence case) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the fox jumps. it jumps very high. what a jump!\" → click \"Sentence case\" → output \"The fox jumps. It jumps very high. What a jump!\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Sentence Case Converter do?",
+        "a": "Convert text to proper sentence case with capital first letters."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Sentence Case Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Sentence Case Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert text to proper sentence case with capital first letters. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Sentence Case Converter — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-24",
+    "popularity": 70,
+    "keywords": [
+      "sentence case",
+      "sentence case converter",
+      "capitalize sentences",
+      "text case"
+    ]
+  },
+  {
+    "id": "remove-duplicate-words",
+    "title": "Remove Duplicate Words",
+    "h1": "Strip Repeated Words from Text",
+    "intro": "Remove duplicate words from text while preserving the first occurrence. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Remove duplicate words from text while preserving the first occurrence.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "remove-duplicate-words",
+          "label": "Remove duplicate words",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Remove duplicate words) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the the quick brown fox fox jumps\" → click \"Remove duplicate words\" → output \"the quick brown fox jumps\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Remove Duplicate Words do?",
+        "a": "Remove duplicate words from text while preserving the first occurrence."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Remove Duplicate Words runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Remove Duplicate Words is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Remove duplicate words from text while preserving the first occurrence. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Remove Duplicate Words — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-24",
+    "popularity": 69,
+    "keywords": [
+      "remove duplicate words",
+      "unique words",
+      "dedupe words",
+      "clean duplicate words"
+    ]
   }
 ]

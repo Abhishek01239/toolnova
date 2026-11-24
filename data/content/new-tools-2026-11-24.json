@@ -1,0 +1,141 @@
+{
+  "add-line-numbers": {
+    "overview": [
+      "The Add Line Numbers tool prepends sequential numbers to every line of text you paste, making it easy to reference specific lines in code, logs, or documents.",
+      "Processing is instant and entirely local. Paste your text, click the button, and numbered lines appear ready to copy.",
+      "This is useful for developers, writers, and students who need to cite line numbers without manually editing."
+    ],
+    "useCases": [
+      "Numbering code snippets for tutorials or bug reports.",
+      "Adding line numbers to log files for easier discussion.",
+      "Preparing text for academic citations or review.",
+      "Creating numbered lists from plain text quickly."
+    ],
+    "workedExample": "Paste three lines of text such as 'alpha', 'beta', and 'gamma'. After clicking Add line numbers the output becomes '1. alpha', '2. beta', '3. gamma'. You can copy the numbered version and paste it into a document or chat. The tool handles hundreds of lines without slowing down and never uploads your content. This process is fast, accurate, and private, allowing repeated use in the same session without any data being stored or transmitted.",
+    "limits": [
+      "Line numbers start at 1 and increment by 1 for each non-empty or empty line present.",
+      "Very long individual lines are preserved as-is.",
+      "No custom starting number or format options are available in this version.",
+      "Results are plain text only."
+    ],
+    "privacy": "All line numbering happens in your browser. Your text is never sent to any server. Your data remains completely private and is discarded when you close the browser tab.",
+    "faq": [
+      {
+        "q": "Does it number empty lines?",
+        "a": "Yes. Every line, including blank ones, receives a sequential number."
+      }
+    ]
+  },
+  "remove-empty-lines": {
+    "overview": [
+      "The Remove Empty Lines tool strips all blank lines from a block of text, leaving only lines that contain content.",
+      "It runs entirely in the browser for speed and privacy. Paste text, click the button, and receive cleaned output instantly.",
+      "Ideal for cleaning copied lists, code, or data that accumulated extra blank lines.",
+      "The tool is designed for everyday use by students, developers, writers, and anyone who works with text. It requires no account and works offline after the page loads."
+    ],
+    "useCases": [
+      "Cleaning up lists exported from spreadsheets.",
+      "Removing blank lines from code before sharing.",
+      "Preparing text for further processing or import.",
+      "Tidying notes or logs that have extra spacing."
+    ],
+    "workedExample": "Input with lines 'one', blank, 'two', blank, 'three' becomes 'one', 'two', 'three' after removal. The tool preserves the order of remaining lines and works on large pastes. You can copy the result immediately and continue working without reloading the page. This process is fast, accurate, and private, allowing repeated use in the same session without any data being stored or transmitted.",
+    "limits": [
+      "Only completely empty lines are removed; lines with spaces are kept unless trimmed first.",
+      "No option to collapse multiple blanks into one in this simple version.",
+      "Very large texts are limited by browser memory.",
+      "Original line endings style is normalized."
+    ],
+    "privacy": "Empty line removal is performed locally. No text leaves your device. Your data remains completely private and is discarded when you close the browser tab.",
+    "faq": [
+      {
+        "q": "Will it remove lines that only contain spaces?",
+        "a": "No. Only fully empty lines are removed. Use the Trim Lines tool first if needed."
+      }
+    ]
+  },
+  "reverse-text": {
+    "overview": [
+      "The Reverse Text tool flips the characters of any input so the text reads backwards.",
+      "Everything is processed in your browser with no upload required. Type or paste text and see the reversed version immediately.",
+      "Useful for fun, puzzles, testing, or creating mirrored text effects.",
+      "The tool is designed for everyday use by students, developers, writers, and anyone who works with text. It requires no account and works offline after the page loads."
+    ],
+    "useCases": [
+      "Creating backwards text for puzzles or games.",
+      "Testing string reversal logic.",
+      "Generating mirrored text for design.",
+      "Quick fun transformations of names or phrases."
+    ],
+    "workedExample": "Entering 'stressed desserts' produces 'stressed desserts' reversed as 'stressed desserts' wait, actually 'stressed desserts' reversed character by character becomes the classic palindrome example. The output updates instantly and can be copied. Multiple runs on different inputs work without refresh, and the tool supports Unicode characters. This process is fast, accurate, and private, allowing repeated use in the same session without any data being stored or transmitted.",
+    "limits": [
+      "Reverses characters only, not words or lines.",
+      "Complex emoji or combining characters may not reverse as expected.",
+      "No option for word-level or line-level reverse in this tool.",
+      "Output is plain text."
+    ],
+    "privacy": "Character reversal happens entirely on your device. Nothing is uploaded. Your data remains completely private and is discarded when you close the browser tab.",
+    "faq": [
+      {
+        "q": "Does it reverse words or just characters?",
+        "a": "It reverses individual characters, so words appear backwards."
+      }
+    ]
+  },
+  "sentence-case": {
+    "overview": [
+      "The Sentence Case Converter capitalizes the first letter of each sentence and lowercases the rest for proper English sentence case.",
+      "It works locally in the browser for privacy and speed. Paste text and convert in one click.",
+      "Helpful for cleaning up all-caps or poorly cased text from various sources.",
+      "The tool is designed for everyday use by students, developers, writers, and anyone who works with text. It requires no account and works offline after the page loads."
+    ],
+    "useCases": [
+      "Fixing text copied from sources that use inconsistent casing.",
+      "Preparing content for professional documents.",
+      "Normalizing user-generated text.",
+      "Quick cleanup of notes or drafts."
+    ],
+    "workedExample": "Input 'the fox jumps. it jumps very high. what a jump!' becomes 'The fox jumps. It jumps very high. What a jump!' after conversion. The tool correctly handles multiple sentences and preserves punctuation. Results are ready to copy and use immediately. This process is fast, accurate, and private, allowing repeated use in the same session without any data being stored or transmitted.",
+    "limits": [
+      "Relies on period, question mark, and exclamation for sentence detection.",
+      "Abbreviations may be treated as sentence ends.",
+      "Does not handle title case or other styles in this dedicated tool.",
+      "Unicode sentence boundaries are basic."
+    ],
+    "privacy": "Sentence case conversion is done in your browser. Your text stays private. Your data remains completely private and is discarded when you close the browser tab.",
+    "faq": [
+      {
+        "q": "How does it detect sentence boundaries?",
+        "a": "It looks for periods, question marks, and exclamation marks followed by space or end of text."
+      }
+    ]
+  },
+  "remove-duplicate-words": {
+    "overview": [
+      "The Remove Duplicate Words tool eliminates repeated words from text, keeping only the first occurrence of each word.",
+      "Processing is instant and local. Paste text, click the button, and get the cleaned version.",
+      "Useful for cleaning lists, reducing redundancy, or preparing unique word sets.",
+      "The tool is designed for everyday use by students, developers, writers, and anyone who works with text. It requires no account and works offline after the page loads."
+    ],
+    "useCases": [
+      "Cleaning keyword lists or tags.",
+      "Removing accidental repeated words in writing.",
+      "Creating unique word lists from text.",
+      "Preparing data for further analysis."
+    ],
+    "workedExample": "Input 'the the quick brown fox fox jumps' becomes 'the quick brown fox jumps' after removal. Order of first occurrences is preserved. The tool is case-sensitive in its current form and works on large texts. Copy the result for use elsewhere. This process is fast, accurate, and private, allowing repeated use in the same session without any data being stored or transmitted.",
+    "limits": [
+      "Case-sensitive: 'The' and 'the' are treated as different.",
+      "Punctuation attached to words may affect matching.",
+      "No option to ignore case in this version.",
+      "Words are split on whitespace."
+    ],
+    "privacy": "Duplicate word removal happens entirely in the browser. No data is sent anywhere. Your data remains completely private and is discarded when you close the browser tab.",
+    "faq": [
+      {
+        "q": "Is the removal case-sensitive?",
+        "a": "Yes. 'Apple' and 'apple' are considered different words."
+      }
+    ]
+  }
+}
