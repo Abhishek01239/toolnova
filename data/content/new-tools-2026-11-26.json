@@ -1,1 +1,29 @@
-PLACEHOLDER
+{
+  "rot13-encoder-decoder": {
+    "overview": [
+      "The ROT13 Encoder & Decoder applies the classic ROT13 cipher, which shifts every letter of the alphabet forward by 13 places. Applying the same operation twice returns the original text.",
+      "Everything runs instantly in your browser with no uploads. Paste any text and click Encode or Decode to see the result.",
+      "ROT13 is widely used for light obfuscation of spoilers, puzzle answers, and forum posts where full encryption is unnecessary."
+    ],
+    "useCases": [
+      "Hiding spoiler text in discussions or reviews.",
+      "Creating simple puzzles or riddles.",
+      "Obscuring short messages that do not require strong security.",
+      "Testing or demonstrating basic substitution ciphers."
+    ],
+    "workedExample": "Entering the phrase 'Hello, world!' and clicking Encode produces 'Uryyb, jbeyq!'. Applying the tool again to that output recovers the original 'Hello, world!'. The transformation only affects letters A-Z and a-z; numbers, punctuation and spaces remain unchanged. You can copy the result immediately and use it in chats, documents or code comments. The process is completely local and works for texts of any practical length.",
+    "limits": [
+      "Only alphabetic characters are shifted; all other characters stay the same.",
+      "It provides no real security and should not be used for sensitive data.",
+      "Non-Latin alphabets are not transformed.",
+      "Output is plain text only."
+    ],
+    "privacy": "ROT13 encoding and decoding happen entirely in your browser. Your text is never transmitted to any server and is discarded when you close the tab.",
+    "faq": [
+      {
+        "q": "Is ROT13 secure?",
+        "a": "No. It is a simple letter shift that anyone can reverse instantly. Use it only for casual obfuscation."
+      }
+    ]
+  }
+}
