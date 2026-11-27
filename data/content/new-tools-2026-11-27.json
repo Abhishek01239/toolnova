@@ -1,0 +1,138 @@
+{
+  "rot13-encoder-decoder": {
+    "overview": [
+      "The ROT13 Encoder & Decoder applies the classic ROT13 cipher, which shifts every letter of the alphabet forward by 13 places. Applying the same operation twice returns the original text.",
+      "Everything runs instantly in your browser with no uploads. Paste any text and click Encode or Decode to see the result.",
+      "ROT13 is widely used for light obfuscation of spoilers, puzzle answers, and forum posts where full encryption is unnecessary."
+    ],
+    "useCases": [
+      "Hiding spoiler text in discussions or reviews.",
+      "Creating simple puzzles or riddles.",
+      "Obscuring short messages that do not require strong security.",
+      "Testing or demonstrating basic substitution ciphers."
+    ],
+    "workedExample": "Entering the phrase 'Hello, world!' and clicking Encode produces 'Uryyb, jbeyq!'. Applying the tool again to that output recovers the original 'Hello, world!'. The transformation only affects letters A-Z and a-z; numbers, punctuation and spaces remain unchanged. You can copy the result immediately and use it in chats, documents or code comments. The process is completely local and works for texts of any practical length.",
+    "limits": [
+      "Only alphabetic characters are shifted; all other characters stay the same.",
+      "It provides no real security and should not be used for sensitive data.",
+      "Non-Latin alphabets are not transformed.",
+      "Output is plain text only."
+    ],
+    "privacy": "ROT13 encoding and decoding happen entirely in your browser. Your text is never transmitted to any server and is discarded when you close the tab.",
+    "faq": [
+      {
+        "q": "Is ROT13 secure?",
+        "a": "No. It is a simple letter shift that anyone can reverse instantly. Use it only for casual obfuscation."
+      }
+    ]
+  },
+  "reverse-lines": {
+    "overview": [
+      "The Reverse Lines tool flips the order of every line in a block of text so that the last line becomes the first and the first becomes the last.",
+      "This is useful for reversing log files, lists, or any multi-line text where you want the newest or bottom item at the top.",
+      "All processing happens locally in your browser. Paste your text and click the button to see the reversed lines instantly."
+    ],
+    "useCases": [
+      "Reverse a log file to see the most recent entries first.",
+      "Flip a numbered list or ranking.",
+      "Prepare data for certain processing pipelines.",
+      "Quickly invert the order of bullet points or paragraphs."
+    ],
+    "workedExample": "Paste three lines: 'First line', 'Second line', and 'Third line'. After clicking Reverse line order the output becomes 'Third line' on the first row, 'Second line' in the middle, and 'First line' at the bottom. Empty lines are preserved in their reversed positions. The tool handles thousands of lines without slowing down and never sends your text anywhere.",
+    "limits": [
+      "Only the order of lines is changed; the content of each line stays the same.",
+      "Trailing newlines are handled consistently but very large files may be limited by browser memory.",
+      "It does not reverse characters within lines.",
+      "Output is plain text."
+    ],
+    "privacy": "Line reversal is performed entirely in your browser. Your text is never uploaded or stored on any server.",
+    "faq": [
+      {
+        "q": "Does it reverse the characters too?",
+        "a": "No. Only the order of the lines is reversed. Use the Reverse Text tool if you also want characters flipped."
+      }
+    ]
+  },
+  "pascal-case-converter": {
+    "overview": [
+      "The PascalCase Converter turns any phrase into PascalCase by capitalizing the first letter of each word and removing spaces and separators.",
+      "It is commonly used for class names, type names, and component names in programming languages such as C#, Java, and TypeScript.",
+      "Paste your text and the conversion happens instantly and privately in your browser."
+    ],
+    "useCases": [
+      "Generate class or type names from descriptive phrases.",
+      "Convert product names or titles into PascalCase for code.",
+      "Prepare identifiers for frameworks that prefer PascalCase.",
+      "Clean up multi-word labels for use in source code."
+    ],
+    "workedExample": "Entering 'user profile settings' produces 'UserProfileSettings'. The tool capitalizes each word and joins them without spaces or underscores. Punctuation is stripped and multiple spaces are treated as single separators. The result is ready to paste into a code editor. Everything stays on your device. Additional details: the tool processes the entire input at once and preserves numbers within words. For example, \"api version 2 endpoint\" becomes \"ApiVersion2Endpoint\". This makes it reliable for generating identifiers that mix letters and digits. You can use the output directly in class declarations or type definitions without further editing.",
+    "limits": [
+      "Non-alphanumeric characters are removed.",
+      "It does not handle camelCase to PascalCase conversion specially; it treats the input as words.",
+      "Very long inputs are supported but practical limits depend on the browser.",
+      "Output contains only letters and numbers."
+    ],
+    "privacy": "The conversion runs completely in your browser. No text is sent to any server.",
+    "faq": [
+      {
+        "q": "What is PascalCase?",
+        "a": "PascalCase capitalizes the first letter of every word and removes spaces, like ThisIsPascalCase."
+      }
+    ]
+  },
+  "constant-case-converter": {
+    "overview": [
+      "The CONSTANT_CASE Converter transforms text into uppercase with words separated by underscores, also known as screaming snake case.",
+      "This style is standard for constants, environment variables, and enum values in many programming languages.",
+      "The conversion is instant and private, running entirely in your browser.",
+      "Developers frequently need this conversion when moving configuration from documentation or UI labels into source code constants. The tool handles mixed punctuation cleanly and produces output that can be pasted without manual cleanup."
+    ],
+    "useCases": [
+      "Create constant names from descriptive phrases.",
+      "Generate environment variable names.",
+      "Convert configuration keys to CONSTANT_CASE.",
+      "Prepare enum values for code."
+    ],
+    "workedExample": "The phrase 'maximum retry count' becomes 'MAXIMUM_RETRY_COUNT'. Spaces and hyphens are turned into underscores and everything is uppercased. Numbers stay as-is. You can copy the result directly into a source file. No data leaves your browser. The tool also collapses multiple separators into a single underscore and removes any leading or trailing underscores so the result is always a clean identifier. Example: \"max-retry-count!\" becomes \"MAX_RETRY_COUNT\". This behavior matches common style guides for constants in C, Java, Python, and Go.",
+    "limits": [
+      "Only letters, numbers and underscores appear in the output.",
+      "Leading and trailing separators are cleaned.",
+      "It does not preserve original casing of acronyms.",
+      "Output is plain text."
+    ],
+    "privacy": "All processing happens locally in your browser. Your text is never uploaded.",
+    "faq": [
+      {
+        "q": "Is this the same as screaming snake case?",
+        "a": "Yes. CONSTANT_CASE and screaming snake case both mean uppercase words separated by underscores."
+      }
+    ]
+  },
+  "sort-lines-reverse": {
+    "overview": [
+      "The Sort Lines Reverse tool sorts every line of text in reverse alphabetical order, from Z to A.",
+      "It is the counterpart to the normal A-to-Z sort and is useful when you want the highest or last items first.",
+      "Sorting is done entirely in your browser with no uploads required."
+    ],
+    "useCases": [
+      "Sort a list of names or products in reverse alphabetical order.",
+      "Put the latest or highest values at the top of a log or ranking.",
+      "Prepare data for display where descending order is preferred.",
+      "Quickly reverse-sort any multi-line text."
+    ],
+    "workedExample": "Lines containing 'apple', 'zebra', and 'banana' are sorted to 'zebra', then 'banana', then 'apple'. The sort is case-sensitive in the underlying comparison but practical for most text. Empty lines are kept at the end or beginning depending on their content. The entire operation stays on your device.",
+    "limits": [
+      "Sorting is based on standard string comparison.",
+      "Very large lists may be limited by browser performance.",
+      "It does not sort numerically unless the lines are pure numbers.",
+      "Original line content is preserved; only order changes."
+    ],
+    "privacy": "Sorting happens entirely in your browser. Your text is never sent to any server.",
+    "faq": [
+      {
+        "q": "Is the sort case-sensitive?",
+        "a": "Yes, it uses standard JavaScript string comparison, so uppercase letters come before lowercase in most cases."
+      }
+    ]
+  }
+}

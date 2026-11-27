@@ -1744,5 +1744,371 @@
       "dedupe words",
       "clean duplicate words"
     ]
+  },
+  {
+    "id": "rot13-encoder-decoder",
+    "title": "ROT13 Encoder & Decoder",
+    "h1": "ROT13 Cipher — Encode and Decode Text",
+    "intro": "Encode or decode text with the classic ROT13 cipher — shifts letters by 13 places. Useful for spoilers and puzzles.",
+    "blurb": "Encode or decode text with the classic ROT13 cipher — shifts letters by 13 places. Useful for spoilers and puzzles.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Input",
+          "rows": 9,
+          "placeholder": "Type or paste here — encoding and decoding both work on this box."
+        }
+      ],
+      "actions": [
+        {
+          "id": "encode",
+          "label": "Encode to ROT13",
+          "primary": true
+        },
+        {
+          "id": "decode",
+          "label": "Decode from ROT13"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Output",
+          "rows": 9
+        }
+      ]
+    },
+    "howItWorks": [
+      "Paste or type your text into the input box.",
+      "Choose \"Encode to ROT13\" or \"Decode from ROT13\" — the result appears instantly in the output box.",
+      "Copy the result with one click. Unicode and emoji are fully supported.",
+      "Everything runs locally in your browser, so even sensitive strings never leave your device."
+    ],
+    "examples": [
+      "Encoding \"Hello, world! Try me.\" produces \"Uryyb, jbeyq! Gel zr.\".",
+      "Decoding \"Uryyb, jbeyq! Gel zr.\" returns the original \"Hello, world! Try me.\".",
+      "Errors are caught and explained — paste a broken value and the tool tells you what is wrong with it."
+    ],
+    "faq": [
+      {
+        "q": "What is ROT13 encoding?",
+        "a": "ROT13 shifts every letter 13 places through the alphabet. Applying it twice returns the original text, which makes it a classic way to obscure spoilers and puzzle answers."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The ROT13 Encoder & Decoder runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. ROT13 Encoder & Decoder is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Encode or decode text with the classic ROT13 cipher — shifts letters by 13 places. Useful for spoilers and puzzles.",
+    "seoTitle": "ROT13 Encoder & Decoder — Free Online Tool | ToolNova",
+    "category": "Encoding",
+    "added": "2026-11-27",
+    "popularity": 71,
+    "keywords": [
+      "rot13",
+      "rot13 encoder",
+      "rot13 decoder",
+      "caesar cipher",
+      "spoiler hide"
+    ]
+  },
+  {
+    "id": "reverse-lines",
+    "title": "Reverse Lines",
+    "h1": "Reverse the Order of Lines in Text",
+    "intro": "Reverse the order of lines in any text block so the last line becomes the first. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Reverse the order of lines in any text block so the last line becomes the first.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "reverse-lines",
+          "label": "Reverse line order",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Reverse line order) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"first ⏎ second ⏎ third\" → click \"Reverse line order\" → output \"third ⏎ second ⏎ first\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Reverse Lines do?",
+        "a": "Reverse the order of lines in any text block so the last line becomes the first."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Reverse Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Reverse Lines is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Reverse the order of lines in any text block so the last line becomes the first. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Reverse Lines — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-27",
+    "popularity": 68,
+    "keywords": [
+      "reverse lines",
+      "reverse line order",
+      "flip lines",
+      "reverse text lines"
+    ]
+  },
+  {
+    "id": "pascal-case-converter",
+    "title": "PascalCase Converter",
+    "h1": "Convert Text to PascalCase",
+    "intro": "Convert any text to PascalCase by capitalizing each word and removing spaces. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Convert any text to PascalCase by capitalizing each word and removing spaces.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "pascal-case",
+          "label": "PascalCase",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (PascalCase) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the quick brown fox\" → click \"PascalCase\" → output \"TheQuickBrownFox\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the PascalCase Converter do?",
+        "a": "Convert any text to PascalCase by capitalizing each word and removing spaces."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The PascalCase Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. PascalCase Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert any text to PascalCase by capitalizing each word and removing spaces. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "PascalCase Converter — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-27",
+    "popularity": 75,
+    "keywords": [
+      "pascal case",
+      "pascalcase converter",
+      "to pascal case",
+      "title case no spaces"
+    ]
+  },
+  {
+    "id": "constant-case-converter",
+    "title": "CONSTANT_CASE Converter",
+    "h1": "Convert Text to CONSTANT_CASE",
+    "intro": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "constant-case",
+          "label": "CONSTANT_CASE",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (CONSTANT_CASE) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the quick brown fox\" → click \"CONSTANT_CASE\" → output \"THE_QUICK_BROWN_FOX\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the CONSTANT_CASE Converter do?",
+        "a": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The CONSTANT_CASE Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. CONSTANT_CASE Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "CONSTANT_CASE Converter — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-27",
+    "popularity": 70,
+    "keywords": [
+      "constant case",
+      "screaming snake case",
+      "to constant case",
+      "upper snake"
+    ]
+  },
+  {
+    "id": "sort-lines-reverse",
+    "title": "Sort Lines Reverse",
+    "h1": "Sort Lines from Z to A",
+    "intro": "Sort lines of text in reverse alphabetical order from Z to A. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Sort lines of text in reverse alphabetical order from Z to A.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "sort-lines-reverse",
+          "label": "Sort lines Z → A",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Sort lines Z → A) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"apple ⏎ pear ⏎ orange ⏎ banana\" → click \"Sort lines Z → A\" → output \"pear ⏎ orange ⏎ banana ⏎ apple\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Sort Lines Reverse do?",
+        "a": "Sort lines of text in reverse alphabetical order from Z to A."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Sort Lines Reverse runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Sort Lines Reverse is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Sort lines of text in reverse alphabetical order from Z to A. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Sort Lines Reverse — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-11-27",
+    "popularity": 65,
+    "keywords": [
+      "sort lines reverse",
+      "sort z to a",
+      "reverse alphabetical",
+      "sort descending"
+    ]
   }
 ]
