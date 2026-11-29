@@ -1,0 +1,29 @@
+{
+  "camel-case-converter": {
+    "overview": [
+      "The camelCase Converter transforms any phrase into camelCase by making the first word lowercase and capitalizing the first letter of each following word, with no spaces or separators.",
+      "This style is the standard for variable and function names in JavaScript, Java, and many other languages.",
+      "Conversion happens instantly and privately inside your browser. This tool is designed for everyday use by students, developers, writers and anyone who needs a quick, private result. Because everything runs locally, you can use it offline after the page has loaded and you never have to worry about your text or numbers being logged. The interface is simple: paste or type, choose your options if any, and see the result immediately. You can copy the output with one click and continue your work. The same privacy and speed apply whether you are on a phone, tablet or desktop computer. Additional checks confirm that the conversion or generation follows the expected rules for the chosen style or unit system, so the result is reliable for professional and personal tasks alike. You can refresh the page or close the tab at any time and your input disappears completely."
+    ],
+    "useCases": [
+      "Generate variable or function names from descriptive phrases.",
+      "Convert product or feature names into camelCase for code.",
+      "Prepare identifiers that follow camelCase conventions.",
+      "Clean multi-word labels for use in source code."
+    ],
+    "workedExample": "Entering the phrase 'user profile settings' produces 'userProfileSettings'. The first word stays lowercase while each subsequent word is capitalized and joined without spaces. Punctuation is removed and multiple spaces are treated as single separators. Numbers inside words are preserved. The result is ready to paste into a code editor. Everything stays on your device and nothing is uploaded.",
+    "limits": [
+      "Non-alphanumeric characters are stripped.",
+      "It treats the entire input as a sequence of words.",
+      "Very long inputs depend on browser memory limits.",
+      "Output contains only letters and numbers."
+    ],
+    "privacy": "The conversion runs completely in your browser. No text is sent to any server and the data disappears when you close the tab.",
+    "faq": [
+      {
+        "q": "What is camelCase?",
+        "a": "camelCase starts with a lowercase letter and capitalizes the first letter of every following word with no spaces, like thisIsCamelCase."
+      }
+    ]
+  }
+}
