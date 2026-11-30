@@ -1,0 +1,54 @@
+{
+  "diacritics-remover": {
+    "overview": [
+      "The diacritics remover strips accent marks and other combining characters from text so that accented letters become their plain ASCII base forms. Café becomes Cafe, naïve becomes naive and São becomes Sao.",
+      "This is useful when preparing filenames, URL slugs, search indexes or data that must stay within a limited character set. The original meaning of the words is preserved while the visual marks disappear.",
+      "The conversion uses Unicode normalisation (NFD) followed by removal of the combining diacritical marks range. It works for the common Latin, French, Spanish, German, Portuguese and many other European languages."
+    ],
+    "useCases": [
+      "Creating ASCII-only filenames or URL slugs from titles that contain accents.",
+      "Normalising text before feeding it into a system that does not support Unicode well.",
+      "Cleaning imported data so that searches match both accented and plain versions.",
+      "Preparing plain-text emails or code comments that must remain portable."
+    ],
+    "workedExample": "Entering the sentence “The café in São Paulo serves crème brûlée” produces “The cafe in Sao Paulo serves creme brulee”. Every accented letter is replaced by its unaccented counterpart while spaces, punctuation and the rest of the sentence stay exactly as they were. The same process works on a whole document or a single word.",
+    "limits": [
+      "Only combining diacritical marks are removed. Characters that are not decomposable (certain ligatures or symbols from other scripts) are left unchanged.",
+      "The tool does not translate or transliterate non-Latin scripts; it only strips marks from letters that have them.",
+      "Very large documents are processed in the browser’s memory and may be slow on low-end devices."
+    ],
+    "privacy": "Normalisation runs entirely in your browser. The text you paste is never uploaded, logged or stored by ToolNova.",
+    "faq": [
+      {
+        "q": "Does it change the length of the text?",
+        "a": "Usually the length stays the same or becomes slightly shorter because the combining marks are removed. The base letters remain."
+      }
+    ]
+  },
+  "text-wrap": {
+    "overview": [
+      "The text wrap tool inserts line breaks into long lines so that no line exceeds a chosen maximum length. It breaks only at word boundaries, leaving every word intact.",
+      "This is handy for plain-text emails, README files, code comments, terminal output or any place where long lines become hard to read or break formatting.",
+      "Existing short lines and blank lines are preserved. Only lines that are longer than the limit are wrapped."
+    ],
+    "useCases": [
+      "Formatting a long paragraph for an email that must stay under 72 or 80 characters.",
+      "Preparing plain-text documentation or commit messages with readable line lengths.",
+      "Cleaning pasted text that arrived as one enormous line.",
+      "Making terminal or log output easier to scan."
+    ],
+    "workedExample": "A 150-character sentence is wrapped at width 60. The tool places breaks after complete words so the result contains three lines, each 60 characters or fewer, and the original words are unchanged. Setting the width to 40 produces more lines while still respecting word boundaries.",
+    "limits": [
+      "Wrapping occurs only at spaces. A single word longer than the maximum width is left on its own line.",
+      "The tool does not reflow already-wrapped text; it processes each input line independently.",
+      "HTML, Markdown or other markup is treated as plain text; tags are not specially handled."
+    ],
+    "privacy": "All wrapping happens locally in your browser. Your text is never sent to a server or stored.",
+    "faq": [
+      {
+        "q": "What happens to lines that are already short?",
+        "a": "They are left unchanged. Only lines longer than the chosen width are wrapped."
+      }
+    ]
+  }
+}

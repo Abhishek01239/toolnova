@@ -1,0 +1,59 @@
+{
+  "id": "diacritics-remover",
+  "title": "Diacritics Remover",
+  "h1": "Remove Accents and Diacritics from Text",
+  "seoTitle": "Diacritics Remover — Remove Accents Free Online",
+  "description": "Strip accents and diacritical marks from text to produce plain ASCII characters. Useful for filenames, URLs, search and databases. Runs entirely in your browser.",
+  "intro": "Paste any text containing accented characters and get a clean version without diacritics. Perfect for preparing slugs, filenames or searchable plain text while keeping the original meaning.",
+  "blurb": "Remove accents and diacritical marks from any text to produce clean ASCII.",
+  "keywords": ["remove accents", "diacritics remover", "strip accents", "normalize text", "ascii converter"],
+  "category": "Text",
+  "added": "2026-11-30",
+  "popularity": 68,
+  "ui": {
+    "controls": [
+      {
+        "type": "textarea",
+        "id": "input",
+        "label": "Text with accents",
+        "rows": 10,
+        "placeholder": "Paste text containing é, ñ, ü, ç, etc."
+      }
+    ],
+    "actions": [
+      {
+        "id": "remove",
+        "label": "Remove diacritics",
+        "primary": true
+      }
+    ],
+    "outputs": [
+      {
+        "type": "textarea",
+        "id": "output",
+        "label": "Plain text",
+        "rows": 10
+      }
+    ]
+  },
+  "howItWorks": [
+    "Paste or type text that contains accented letters into the input box.",
+    "Click Remove diacritics. The tool normalises the text and strips combining marks.",
+    "The result appears in the output box, ready to copy. Your original text stays in the input.",
+    "Everything runs locally in your browser — nothing is uploaded."
+  ],
+  "examples": [
+    "Input \"Café résumé naïve\" → output \"Cafe resume naive\".",
+    "Input \"São Paulo, Brasil\" → output \"Sao Paulo, Brasil\"."
+  ],
+  "faq": [
+    {
+      "q": "What characters are affected?",
+      "a": "Letters with diacritics such as é, ñ, ü, ç, å and many others are converted to their base ASCII equivalents. Symbols and numbers are left unchanged."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. The normalisation happens entirely in your browser using JavaScript. Nothing leaves your device."
+    }
+  ]
+}

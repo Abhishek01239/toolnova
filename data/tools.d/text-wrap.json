@@ -1,0 +1,67 @@
+{
+  "id": "text-wrap",
+  "title": "Text Wrap",
+  "h1": "Wrap Text to a Maximum Line Length",
+  "seoTitle": "Text Wrap — Limit Line Length Free Online",
+  "description": "Wrap long lines of text to a chosen maximum length without breaking words. Useful for emails, code comments, plain-text files and terminals. Runs in your browser.",
+  "intro": "Paste any block of text and set a maximum line length. The tool inserts line breaks at word boundaries so each line stays under the limit while keeping the original words intact.",
+  "blurb": "Wrap long lines of text to a maximum length at word boundaries.",
+  "keywords": ["text wrap", "line wrap", "wrap text", "limit line length", "word wrap"],
+  "category": "Text",
+  "added": "2026-11-30",
+  "popularity": 65,
+  "ui": {
+    "controls": [
+      {
+        "type": "textarea",
+        "id": "input",
+        "label": "Text to wrap",
+        "rows": 10,
+        "placeholder": "Paste long lines here…"
+      },
+      {
+        "type": "number",
+        "id": "width",
+        "label": "Maximum line length",
+        "value": "80",
+        "min": 10,
+        "max": 500
+      }
+    ],
+    "actions": [
+      {
+        "id": "wrap",
+        "label": "Wrap text",
+        "primary": true
+      }
+    ],
+    "outputs": [
+      {
+        "type": "textarea",
+        "id": "output",
+        "label": "Wrapped text",
+        "rows": 12
+      }
+    ]
+  },
+  "howItWorks": [
+    "Paste or type the text you want to wrap into the input box.",
+    "Set the maximum number of characters per line (default 80).",
+    "Click Wrap text. Lines longer than the limit are broken at the last space before the limit.",
+    "Copy the result. All processing happens locally in your browser."
+  ],
+  "examples": [
+    "A single long paragraph is broken into several lines of at most 80 characters.",
+    "Existing short lines and blank lines are preserved; only long lines are wrapped."
+  ],
+  "faq": [
+    {
+      "q": "Does it break words in the middle?",
+      "a": "No. It always wraps at word boundaries (spaces) so words stay intact. If a single word is longer than the limit it is left on its own line."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Wrapping is performed entirely in your browser. Nothing is sent to a server."
+    }
+  ]
+}
