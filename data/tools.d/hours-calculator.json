@@ -1,0 +1,80 @@
+{
+  "id": "hours-calculator",
+  "title": "Hours Calculator",
+  "h1": "Calculate Hours Between Two Times",
+  "seoTitle": "Hours Calculator — Time Difference Online | ToolNova",
+  "description": "Calculate the exact hours and minutes between a start and end time, with optional break deduction. Free browser tool for timesheets and schedules.",
+  "intro": "Enter a start time and end time to see the total hours worked. Optionally subtract a break. Useful for freelancers, employees and anyone tracking time. Runs privately in your browser.",
+  "blurb": "Calculate hours and minutes between two times with optional break.",
+  "keywords": ["hours calculator", "time difference", "timesheet calculator", "hours worked", "work hours calculator"],
+  "category": "Productivity",
+  "added": "2026-12-01",
+  "popularity": 72,
+  "ui": {
+    "controls": [
+      {
+        "type": "text",
+        "id": "start",
+        "label": "Start time (HH:MM)",
+        "placeholder": "09:00"
+      },
+      {
+        "type": "text",
+        "id": "end",
+        "label": "End time (HH:MM)",
+        "placeholder": "17:30"
+      },
+      {
+        "type": "number",
+        "id": "break",
+        "label": "Break minutes",
+        "placeholder": "30",
+        "min": 0,
+        "step": 1
+      }
+    ],
+    "actions": [
+      {
+        "id": "calculate",
+        "label": "Calculate hours",
+        "primary": true
+      }
+    ],
+    "outputs": [
+      {
+        "type": "text",
+        "id": "result",
+        "label": "Total hours"
+      },
+      {
+        "type": "stats",
+        "id": "details",
+        "label": "Breakdown"
+      }
+    ]
+  },
+  "howItWorks": [
+    "Enter the start time and end time in 24-hour HH:MM format.",
+    "Optionally enter break minutes to subtract.",
+    "Click Calculate hours.",
+    "The tool shows total hours (decimal and HH:MM) after the break. Overnight shifts are supported."
+  ],
+  "examples": [
+    "09:00 to 17:30 with 30 min break → 8.0 hours.",
+    "22:00 to 06:00 next day with 0 break → 8.0 hours."
+  ],
+  "faq": [
+    {
+      "q": "Does it handle overnight shifts?",
+      "a": "Yes. If the end time is earlier than the start time, it assumes the shift crossed midnight."
+    },
+    {
+      "q": "Is the calculation private?",
+      "a": "Yes. All math happens in your browser; no data is uploaded."
+    },
+    {
+      "q": "What format should times be in?",
+      "a": "Use 24-hour format like 09:00 or 17:30. Leading zeros are optional."
+    }
+  ]
+}

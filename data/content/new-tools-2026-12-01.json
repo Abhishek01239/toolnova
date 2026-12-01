@@ -1,0 +1,56 @@
+{
+  "xml-to-json": {
+    "overview": [
+      "The XML to JSON converter turns any well-formed XML document into a structured JSON object so you can work with the data in JavaScript or other modern tools. Paste the XML and receive pretty-printed JSON in seconds.",
+      "This is especially useful when an API still returns XML, when you need to inspect a configuration file, or when you want to move legacy data into a JSON-based system. The conversion preserves element hierarchy and attributes.",
+      "Everything runs inside your browser using the native DOMParser. No XML is ever sent to a server, logged or stored."
+    ],
+    "useCases": [
+      "Quickly inspecting the structure of an XML API response without opening a heavyweight IDE.",
+      "Converting a small XML config or feed into JSON for a prototype or script.",
+      "Teaching or learning how XML nesting maps to JSON objects and arrays.",
+      "Preparing data for tools that only accept JSON."
+    ],
+    "workedExample": "You receive an XML snippet that looks like <book id=\"1\"><title>Foundation</title><author>Asimov</author></book>. After pasting it and clicking Convert, the output is a JSON object whose top-level key is book and whose value contains an attributes object with id equal to 1 plus title and author strings. The same process works for deeper nesting; repeated sibling elements become JSON arrays automatically.",
+    "limits": [
+      "Only well-formed XML is accepted. Malformed markup produces a clear error.",
+      "Very large documents may be slow because the entire tree is held in memory.",
+      "Processing instructions, comments and CDATA are simplified or omitted.",
+      "Namespace declarations appear as part of element or attribute names rather than as separate metadata."
+    ],
+    "privacy": "The XML you paste never leaves your device. Parsing and conversion happen entirely with browser APIs inside the current tab.",
+    "faq": [
+      {
+        "q": "Can I convert large XML files?",
+        "a": "Files of a few megabytes usually work, but extremely large documents can make the browser tab sluggish because the whole tree is parsed in memory."
+      }
+    ]
+  },
+  "hours-calculator": {
+    "overview": [
+      "The hours calculator computes the exact time difference between a start time and an end time and subtracts an optional break. The result is shown both as a decimal number of hours and as hours plus minutes.",
+      "It is designed for timesheets, freelance billing, shift tracking and any situation where you need a reliable count of worked hours without opening a spreadsheet.",
+      "Overnight shifts are handled automatically: if the end time is earlier than the start time the tool assumes the work crossed midnight."
+    ],
+    "useCases": [
+      "Filling out a daily or weekly timesheet for a job or contract.",
+      "Calculating billable hours for a freelance client after a break.",
+      "Checking whether a planned shift meets a target number of hours.",
+      "Quickly verifying payroll figures before they are submitted."
+    ],
+    "workedExample": "You worked from 09:00 to 17:30 and took a 30-minute lunch. Enter 09:00 in the start field, 17:30 in the end field and 30 in the break field, then click Calculate. The tool reports 8.00 hours, which is 8h 0m after the break is removed. The same calculation for a night shift from 22:00 to 06:00 with zero break correctly yields 8.00 hours because the tool adds twenty-four hours when the end time is earlier.",
+    "limits": [
+      "Times must be entered in 24-hour HH:MM format. 12-hour times with AM/PM are not accepted.",
+      "Only a single start-end pair is calculated at a time; multi-day or multi-shift totals require separate runs.",
+      "Break time is subtracted as a flat number of minutes and is not validated against the total length of the shift.",
+      "Seconds are ignored; the calculator works at minute precision."
+    ],
+    "privacy": "All time values stay inside your browser. Nothing is uploaded, stored or shared with ToolNova or any third party.",
+    "faq": [
+      {
+        "q": "What if my shift goes past midnight?",
+        "a": "The calculator automatically adds 24 hours when the end time is earlier than the start time, so overnight shifts are handled correctly."
+      }
+    ]
+  }
+}

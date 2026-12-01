@@ -1,0 +1,63 @@
+{
+  "id": "xml-to-json",
+  "title": "XML to JSON Converter",
+  "h1": "Convert XML to JSON Instantly",
+  "seoTitle": "XML to JSON Converter — Free Online Tool | ToolNova",
+  "description": "Convert any XML document to clean JSON in your browser. Paste XML and get structured JSON instantly. Free, private and no upload required.",
+  "intro": "Paste an XML snippet or full document and convert it to JSON. Useful for developers working with APIs, configuration files or data feeds. The conversion runs entirely in your browser.",
+  "blurb": "Convert XML documents to JSON objects entirely in your browser.",
+  "keywords": ["xml to json", "convert xml to json", "xml parser online", "json from xml"],
+  "category": "Developer",
+  "added": "2026-12-01",
+  "popularity": 78,
+  "ui": {
+    "controls": [
+      {
+        "type": "textarea",
+        "id": "input",
+        "label": "XML input",
+        "rows": 12,
+        "placeholder": "Paste your XML here…"
+      }
+    ],
+    "actions": [
+      {
+        "id": "convert",
+        "label": "Convert to JSON",
+        "primary": true
+      }
+    ],
+    "outputs": [
+      {
+        "type": "textarea",
+        "id": "output",
+        "label": "JSON output",
+        "rows": 12
+      }
+    ]
+  },
+  "howItWorks": [
+    "Paste or type your XML into the input box.",
+    "Click the Convert to JSON button.",
+    "The browser's DOMParser reads the XML and a recursive function builds a plain JavaScript object.",
+    "The object is pretty-printed as JSON in the output box. Copy it with one click. Nothing is uploaded."
+  ],
+  "examples": [
+    "Input <note><to>Tove</to><from>Jani</from></note> produces a nested JSON object with the same structure.",
+    "Attributes become properties prefixed with @ and text content is placed under a #text key when mixed with elements."
+  ],
+  "faq": [
+    {
+      "q": "Is my XML sent to a server?",
+      "a": "No. The entire conversion uses the browser's built-in DOMParser and runs on your device only."
+    },
+    {
+      "q": "What happens with invalid XML?",
+      "a": "The tool shows a clear error message if the XML cannot be parsed."
+    },
+    {
+      "q": "Does it preserve attributes and namespaces?",
+      "a": "Attributes are kept. Namespace prefixes are included in element names as the parser sees them."
+    }
+  ]
+}
