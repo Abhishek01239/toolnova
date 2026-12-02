@@ -3,7 +3,7 @@
     "id": "extract-emails-and-urls",
     "title": "Extract Emails & URLs",
     "h1": "Extract Email Addresses and Links from Text",
-    "intro": "Pull every email address and URL out of a block of text in one click. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Pull every email address and URL out of a block of text in one click. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Pull every email address and URL out of a block of text in one click.",
     "ui": {
       "controls": [
@@ -12,7 +12,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -37,14 +37,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Extract email addresses, Extract URLs) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"Reach ada@example.com or bob.smith@test.org; ada@example.com again.\" → click \"Extract email addresses\" → output \"ada@example.com ⏎ bob.smith@test.org\".",
-      "Input \"See https://example.com and http://test.org/docs?page=2. https://example.com rocks.\" → click \"Extract URLs\" → output \"https://example.com ⏎ http://test.org/docs?page=2.\"."
+      "Input \"Reach ada@example.com or bob.smith@test.org; ada@example.com again.\" \u2192 click \"Extract email addresses\" \u2192 output \"ada@example.com \u23ce bob.smith@test.org\".",
+      "Input \"See https://example.com and http://test.org/docs?page=2. https://example.com rocks.\" \u2192 click \"Extract URLs\" \u2192 output \"https://example.com \u23ce http://test.org/docs?page=2.\"."
     ],
     "faq": [
       {
@@ -53,7 +53,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Extract Emails & URLs runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Extract Emails & URLs runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -61,11 +61,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Pull every email address and URL out of a block of text in one click. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Extract Emails & URLs — Free Online Tool | ToolNova",
+    "description": "Pull every email address and URL out of a block of text in one click. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Extract Emails & URLs \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-22",
     "popularity": 82,
@@ -80,7 +80,7 @@
     "id": "binary-encoder-decoder",
     "title": "Binary Encoder & Decoder",
     "h1": "Convert Text to Binary and Back",
-    "intro": "Convert any text to binary (0s and 1s) or decode binary back to readable text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert any text to binary (0s and 1s) or decode binary back to readable text. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert any text to binary (0s and 1s) or decode binary back to readable text.",
     "ui": {
       "controls": [
@@ -89,7 +89,7 @@
           "id": "input",
           "label": "Input",
           "rows": 9,
-          "placeholder": "Type or paste here — encoding and decoding both work on this box."
+          "placeholder": "Type or paste here \u2014 encoding and decoding both work on this box."
         }
       ],
       "actions": [
@@ -114,23 +114,23 @@
     },
     "howItWorks": [
       "Paste or type your text into the input box.",
-      "Choose \"Encode to binary\" or \"Decode from binary\" — the result appears instantly in the output box.",
+      "Choose \"Encode to binary\" or \"Decode from binary\" \u2014 the result appears instantly in the output box.",
       "Copy the result with one click. Unicode and emoji are fully supported.",
       "Everything runs locally in your browser, so even sensitive strings never leave your device."
     ],
     "examples": [
       "Encoding \"Hi!\" produces \"01001000 01101001 00100001\".",
       "Decoding \"01001000 01101001 00100001\" returns the original \"Hi!\".",
-      "Errors are caught and explained — paste a broken value and the tool tells you what is wrong with it."
+      "Errors are caught and explained \u2014 paste a broken value and the tool tells you what is wrong with it."
     ],
     "faq": [
       {
         "q": "What is binary encoding?",
-        "a": "Binary encoding shows each byte of text as eight 0s and 1s — the raw representation computers actually store."
+        "a": "Binary encoding shows each byte of text as eight 0s and 1s \u2014 the raw representation computers actually store."
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Binary Encoder & Decoder runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Binary Encoder & Decoder runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -138,11 +138,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert any text to binary (0s and 1s) or decode binary back to readable text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Binary Encoder & Decoder — Free Online Tool | ToolNova",
+    "description": "Convert any text to binary (0s and 1s) or decode binary back to readable text. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Binary Encoder & Decoder \u2014 Free Online Tool | ToolNova",
     "category": "Encoding",
     "added": "2026-11-22",
     "popularity": 76,
@@ -157,7 +157,7 @@
     "id": "strip-html-tags",
     "title": "Strip HTML Tags",
     "h1": "Remove HTML Tags and Keep Plain Text",
-    "intro": "Remove all HTML tags from a block of text and leave only the plain readable content. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Remove all HTML tags from a block of text and leave only the plain readable content. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Remove all HTML tags from a block of text and leave only the plain readable content.",
     "ui": {
       "controls": [
@@ -166,7 +166,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -186,14 +186,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Strip HTML tags) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"<p>Hello <strong>beautiful</strong> world!</p>\" → click \"Strip HTML tags\" → output \"Hello beautiful world! ⏎ \".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"<p>Hello <strong>beautiful</strong> world!</p>\" \u2192 click \"Strip HTML tags\" \u2192 output \"Hello beautiful world! \u23ce \".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -202,7 +202,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Strip HTML Tags runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Strip HTML Tags runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -210,11 +210,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Remove all HTML tags from a block of text and leave only the plain readable content. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Strip HTML Tags — Free Online Tool | ToolNova",
+    "description": "Remove all HTML tags from a block of text and leave only the plain readable content. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Strip HTML Tags \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-22",
     "popularity": 78,
@@ -229,7 +229,7 @@
     "id": "remove-extra-spaces",
     "title": "Remove Extra Spaces",
     "h1": "Collapse Extra Whitespace in Text",
-    "intro": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text.",
     "ui": {
       "controls": [
@@ -238,7 +238,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -258,14 +258,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Collapse extra spaces) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"too     many      spaces    in   here\" → click \"Collapse extra spaces\" → output \"too many spaces in here\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"too     many      spaces    in   here\" \u2192 click \"Collapse extra spaces\" \u2192 output \"too many spaces in here\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -274,7 +274,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Remove Extra Spaces runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Remove Extra Spaces runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -282,11 +282,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text. Free, fast and private — runs entirely in your browser with no uploads or sign…",
-    "seoTitle": "Remove Extra Spaces — Free Online Tool | ToolNova",
+    "description": "Collapse multiple spaces, tabs and line breaks into single spaces for clean, tidy text. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign\u2026",
+    "seoTitle": "Remove Extra Spaces \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-22",
     "popularity": 74,
@@ -301,7 +301,7 @@
     "id": "trim-lines",
     "title": "Trim Lines",
     "h1": "Trim Whitespace from Every Line",
-    "intro": "Trim leading and trailing whitespace from every line in a block of text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Trim leading and trailing whitespace from every line in a block of text. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Trim leading and trailing whitespace from every line in a block of text.",
     "ui": {
       "controls": [
@@ -310,7 +310,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -330,14 +330,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Trim line ends) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"   padded left and right    ⏎ \talso padded\t\" → click \"Trim line ends\" → output \"padded left and right ⏎ also padded\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"   padded left and right    \u23ce \talso padded\t\" \u2192 click \"Trim line ends\" \u2192 output \"padded left and right \u23ce also padded\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -346,7 +346,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Trim Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Trim Lines runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -354,11 +354,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Trim leading and trailing whitespace from every line in a block of text. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Trim Lines — Free Online Tool | ToolNova",
+    "description": "Trim leading and trailing whitespace from every line in a block of text. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Trim Lines \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-22",
     "popularity": 70,
@@ -373,7 +373,7 @@
     "id": "random-letter-generator",
     "title": "Random Letter Generator",
     "h1": "Pick Random Letters from the Alphabet",
-    "intro": "Generate one or more random letters from the alphabet instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Generate one or more random letters from the alphabet instantly. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Generate one or more random letters from the alphabet instantly.",
     "ui": {
       "controls": [
@@ -409,14 +409,14 @@
       ]
     },
     "howItWorks": [
-      "Adjust the options, then press the button — each press produces a fresh random result.",
-      "Results come from your browser’s built-in random number generator; nothing is stored or transmitted.",
-      "Press the button as many times as you like — every click is a new, independent draw.",
+      "Adjust the options, then press the button \u2014 each press produces a fresh random result.",
+      "Results come from your browser\u2019s built-in random number generator; nothing is stored or transmitted.",
+      "Press the button as many times as you like \u2014 every click is a new, independent draw.",
       "The tool runs entirely on your device and keeps working offline once loaded."
     ],
     "examples": [
       "Generate five letters as initials for a game or a teaching exercise.",
-      "Every button press produces fresh, independent results — nothing is stored between clicks."
+      "Every button press produces fresh, independent results \u2014 nothing is stored between clicks."
     ],
     "faq": [
       {
@@ -425,7 +425,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Random Letter Generator runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Random Letter Generator runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -433,11 +433,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Generate one or more random letters from the alphabet instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Random Letter Generator — Free Online Tool | ToolNova",
+    "description": "Generate one or more random letters from the alphabet instantly. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Random Letter Generator \u2014 Free Online Tool | ToolNova",
     "category": "Generators",
     "added": "2026-11-22",
     "popularity": 65,
@@ -452,7 +452,7 @@
     "id": "energy-converter",
     "title": "Energy Converter",
     "h1": "Convert Energy Units Online",
-    "intro": "Convert between joules, calories, kilowatt-hours and other energy units. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert between joules, calories, kilowatt-hours and other energy units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert between joules, calories, kilowatt-hours and other energy units.",
     "ui": {
       "controls": [
@@ -556,7 +556,7 @@
       "actions": [
         {
           "id": "swap",
-          "label": "⇄ Swap units"
+          "label": "\u21c4 Swap units"
         }
       ],
       "outputs": [
@@ -572,21 +572,21 @@
       "Pick the unit you are converting from and the unit you want.",
       "The result updates instantly as you type, together with the exact conversion factor.",
       "Conversions go through the joule as the exact reference unit, so precision is preserved.",
-      "Everything happens in your browser — no data is sent to any server."
+      "Everything happens in your browser \u2014 no data is sent to any server."
     ],
     "examples": [
       "1 Joule (J) = 0.001 Kilojoule (kJ).",
       "Quick reference: 1 J = 0.001 kJ.",
-      "Type a new value or swap the dropdowns — the result recalculates instantly."
+      "Type a new value or swap the dropdowns \u2014 the result recalculates instantly."
     ],
     "faq": [
       {
         "q": "How do I convert J to kJ?",
-        "a": "Enter your value, select Joule (J) in the “From” box and Kilojoule (kJ) in the “To” box. For reference, 1 J = 0.001 kJ."
+        "a": "Enter your value, select Joule (J) in the \u201cFrom\u201d box and Kilojoule (kJ) in the \u201cTo\u201d box. For reference, 1 J = 0.001 kJ."
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Energy Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Energy Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -594,11 +594,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert between joules, calories, kilowatt-hours and other energy units. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Energy Converter — Free Online Tool | ToolNova",
+    "description": "Convert between joules, calories, kilowatt-hours and other energy units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Energy Converter \u2014 Free Online Tool | ToolNova",
     "category": "Converters",
     "added": "2026-11-23",
     "popularity": 70,
@@ -613,7 +613,7 @@
     "id": "time-converter",
     "title": "Time Converter",
     "h1": "Convert Time Units Easily",
-    "intro": "Convert between seconds, minutes, hours, days, weeks and other time units. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert between seconds, minutes, hours, days, weeks and other time units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert between seconds, minutes, hours, days, weeks and other time units.",
     "ui": {
       "controls": [
@@ -709,7 +709,7 @@
       "actions": [
         {
           "id": "swap",
-          "label": "⇄ Swap units"
+          "label": "\u21c4 Swap units"
         }
       ],
       "outputs": [
@@ -725,21 +725,21 @@
       "Pick the unit you are converting from and the unit you want.",
       "The result updates instantly as you type, together with the exact conversion factor.",
       "Conversions go through the second as the exact reference unit, so precision is preserved.",
-      "Everything happens in your browser — no data is sent to any server."
+      "Everything happens in your browser \u2014 no data is sent to any server."
     ],
     "examples": [
       "1 Second (s) = 1000 Millisecond (ms).",
       "Quick reference: 1 s = 1000 ms.",
-      "Type a new value or swap the dropdowns — the result recalculates instantly."
+      "Type a new value or swap the dropdowns \u2014 the result recalculates instantly."
     ],
     "faq": [
       {
         "q": "How do I convert s to ms?",
-        "a": "Enter your value, select Second (s) in the “From” box and Millisecond (ms) in the “To” box. For reference, 1 s = 1000 ms."
+        "a": "Enter your value, select Second (s) in the \u201cFrom\u201d box and Millisecond (ms) in the \u201cTo\u201d box. For reference, 1 s = 1000 ms."
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Time Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Time Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -747,11 +747,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert between seconds, minutes, hours, days, weeks and other time units. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Time Converter — Free Online Tool | ToolNova",
+    "description": "Convert between seconds, minutes, hours, days, weeks and other time units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Time Converter \u2014 Free Online Tool | ToolNova",
     "category": "Converters",
     "added": "2026-11-23",
     "popularity": 72,
@@ -766,7 +766,7 @@
     "id": "volume-converter",
     "title": "Volume Converter",
     "h1": "Convert Volume and Capacity Units",
-    "intro": "Convert between liters, milliliters, gallons, cups, tablespoons and other volume units. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert between liters, milliliters, gallons, cups, tablespoons and other volume units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert between liters, milliliters, gallons, cups, tablespoons and other volume units.",
     "ui": {
       "controls": [
@@ -792,12 +792,12 @@
               "label": "Milliliter (mL)"
             },
             {
-              "value": "Cubic meter (m³)",
-              "label": "Cubic meter (m³)"
+              "value": "Cubic meter (m\u00b3)",
+              "label": "Cubic meter (m\u00b3)"
             },
             {
-              "value": "Cubic centimeter (cm³)",
-              "label": "Cubic centimeter (cm³)"
+              "value": "Cubic centimeter (cm\u00b3)",
+              "label": "Cubic centimeter (cm\u00b3)"
             },
             {
               "value": "US gallon (gal)",
@@ -828,12 +828,12 @@
               "label": "Teaspoon (tsp)"
             },
             {
-              "value": "Cubic foot (ft³)",
-              "label": "Cubic foot (ft³)"
+              "value": "Cubic foot (ft\u00b3)",
+              "label": "Cubic foot (ft\u00b3)"
             },
             {
-              "value": "Cubic inch (in³)",
-              "label": "Cubic inch (in³)"
+              "value": "Cubic inch (in\u00b3)",
+              "label": "Cubic inch (in\u00b3)"
             }
           ],
           "value": "Liter (L)"
@@ -852,12 +852,12 @@
               "label": "Milliliter (mL)"
             },
             {
-              "value": "Cubic meter (m³)",
-              "label": "Cubic meter (m³)"
+              "value": "Cubic meter (m\u00b3)",
+              "label": "Cubic meter (m\u00b3)"
             },
             {
-              "value": "Cubic centimeter (cm³)",
-              "label": "Cubic centimeter (cm³)"
+              "value": "Cubic centimeter (cm\u00b3)",
+              "label": "Cubic centimeter (cm\u00b3)"
             },
             {
               "value": "US gallon (gal)",
@@ -888,12 +888,12 @@
               "label": "Teaspoon (tsp)"
             },
             {
-              "value": "Cubic foot (ft³)",
-              "label": "Cubic foot (ft³)"
+              "value": "Cubic foot (ft\u00b3)",
+              "label": "Cubic foot (ft\u00b3)"
             },
             {
-              "value": "Cubic inch (in³)",
-              "label": "Cubic inch (in³)"
+              "value": "Cubic inch (in\u00b3)",
+              "label": "Cubic inch (in\u00b3)"
             }
           ],
           "value": "Milliliter (mL)"
@@ -902,7 +902,7 @@
       "actions": [
         {
           "id": "swap",
-          "label": "⇄ Swap units"
+          "label": "\u21c4 Swap units"
         }
       ],
       "outputs": [
@@ -918,21 +918,21 @@
       "Pick the unit you are converting from and the unit you want.",
       "The result updates instantly as you type, together with the exact conversion factor.",
       "Conversions go through the liter as the exact reference unit, so precision is preserved.",
-      "Everything happens in your browser — no data is sent to any server."
+      "Everything happens in your browser \u2014 no data is sent to any server."
     ],
     "examples": [
       "1 Liter (L) = 1000 Milliliter (mL).",
       "Quick reference: 1 L = 1000 mL.",
-      "Type a new value or swap the dropdowns — the result recalculates instantly."
+      "Type a new value or swap the dropdowns \u2014 the result recalculates instantly."
     ],
     "faq": [
       {
         "q": "How do I convert L to mL?",
-        "a": "Enter your value, select Liter (L) in the “From” box and Milliliter (mL) in the “To” box. For reference, 1 L = 1000 mL."
+        "a": "Enter your value, select Liter (L) in the \u201cFrom\u201d box and Milliliter (mL) in the \u201cTo\u201d box. For reference, 1 L = 1000 mL."
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Volume Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Volume Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -940,11 +940,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert between liters, milliliters, gallons, cups, tablespoons and other volume units. Free, fast and private — runs entirely in your browser with no uploads or sign…",
-    "seoTitle": "Volume Converter — Free Online Tool | ToolNova",
+    "description": "Convert between liters, milliliters, gallons, cups, tablespoons and other volume units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign\u2026",
+    "seoTitle": "Volume Converter \u2014 Free Online Tool | ToolNova",
     "category": "Converters",
     "added": "2026-11-23",
     "popularity": 74,
@@ -959,7 +959,7 @@
     "id": "area-converter",
     "title": "Area Converter",
     "h1": "Convert Area Units Online",
-    "intro": "Convert between square meters, acres, hectares, square feet and other area units. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert between square meters, acres, hectares, square feet and other area units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert between square meters, acres, hectares, square feet and other area units.",
     "ui": {
       "controls": [
@@ -977,12 +977,12 @@
           "label": "From",
           "options": [
             {
-              "value": "Square meter (m²)",
-              "label": "Square meter (m²)"
+              "value": "Square meter (m\u00b2)",
+              "label": "Square meter (m\u00b2)"
             },
             {
-              "value": "Square kilometer (km²)",
-              "label": "Square kilometer (km²)"
+              "value": "Square kilometer (km\u00b2)",
+              "label": "Square kilometer (km\u00b2)"
             },
             {
               "value": "Hectare (ha)",
@@ -993,23 +993,23 @@
               "label": "Acre (ac)"
             },
             {
-              "value": "Square foot (ft²)",
-              "label": "Square foot (ft²)"
+              "value": "Square foot (ft\u00b2)",
+              "label": "Square foot (ft\u00b2)"
             },
             {
-              "value": "Square yard (yd²)",
-              "label": "Square yard (yd²)"
+              "value": "Square yard (yd\u00b2)",
+              "label": "Square yard (yd\u00b2)"
             },
             {
-              "value": "Square mile (mi²)",
-              "label": "Square mile (mi²)"
+              "value": "Square mile (mi\u00b2)",
+              "label": "Square mile (mi\u00b2)"
             },
             {
-              "value": "Square inch (in²)",
-              "label": "Square inch (in²)"
+              "value": "Square inch (in\u00b2)",
+              "label": "Square inch (in\u00b2)"
             }
           ],
-          "value": "Square meter (m²)"
+          "value": "Square meter (m\u00b2)"
         },
         {
           "type": "select",
@@ -1017,12 +1017,12 @@
           "label": "To",
           "options": [
             {
-              "value": "Square meter (m²)",
-              "label": "Square meter (m²)"
+              "value": "Square meter (m\u00b2)",
+              "label": "Square meter (m\u00b2)"
             },
             {
-              "value": "Square kilometer (km²)",
-              "label": "Square kilometer (km²)"
+              "value": "Square kilometer (km\u00b2)",
+              "label": "Square kilometer (km\u00b2)"
             },
             {
               "value": "Hectare (ha)",
@@ -1033,29 +1033,29 @@
               "label": "Acre (ac)"
             },
             {
-              "value": "Square foot (ft²)",
-              "label": "Square foot (ft²)"
+              "value": "Square foot (ft\u00b2)",
+              "label": "Square foot (ft\u00b2)"
             },
             {
-              "value": "Square yard (yd²)",
-              "label": "Square yard (yd²)"
+              "value": "Square yard (yd\u00b2)",
+              "label": "Square yard (yd\u00b2)"
             },
             {
-              "value": "Square mile (mi²)",
-              "label": "Square mile (mi²)"
+              "value": "Square mile (mi\u00b2)",
+              "label": "Square mile (mi\u00b2)"
             },
             {
-              "value": "Square inch (in²)",
-              "label": "Square inch (in²)"
+              "value": "Square inch (in\u00b2)",
+              "label": "Square inch (in\u00b2)"
             }
           ],
-          "value": "Square kilometer (km²)"
+          "value": "Square kilometer (km\u00b2)"
         }
       ],
       "actions": [
         {
           "id": "swap",
-          "label": "⇄ Swap units"
+          "label": "\u21c4 Swap units"
         }
       ],
       "outputs": [
@@ -1071,21 +1071,21 @@
       "Pick the unit you are converting from and the unit you want.",
       "The result updates instantly as you type, together with the exact conversion factor.",
       "Conversions go through the square meter as the exact reference unit, so precision is preserved.",
-      "Everything happens in your browser — no data is sent to any server."
+      "Everything happens in your browser \u2014 no data is sent to any server."
     ],
     "examples": [
-      "1 Square meter (m²) = 0.000001 Square kilometer (km²).",
-      "Quick reference: 1 m² = 0.000001 km².",
-      "Type a new value or swap the dropdowns — the result recalculates instantly."
+      "1 Square meter (m\u00b2) = 0.000001 Square kilometer (km\u00b2).",
+      "Quick reference: 1 m\u00b2 = 0.000001 km\u00b2.",
+      "Type a new value or swap the dropdowns \u2014 the result recalculates instantly."
     ],
     "faq": [
       {
-        "q": "How do I convert m² to km²?",
-        "a": "Enter your value, select Square meter (m²) in the “From” box and Square kilometer (km²) in the “To” box. For reference, 1 m² = 0.000001 km²."
+        "q": "How do I convert m\u00b2 to km\u00b2?",
+        "a": "Enter your value, select Square meter (m\u00b2) in the \u201cFrom\u201d box and Square kilometer (km\u00b2) in the \u201cTo\u201d box. For reference, 1 m\u00b2 = 0.000001 km\u00b2."
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Area Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Area Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1093,11 +1093,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert between square meters, acres, hectares, square feet and other area units. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Area Converter — Free Online Tool | ToolNova",
+    "description": "Convert between square meters, acres, hectares, square feet and other area units. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Area Converter \u2014 Free Online Tool | ToolNova",
     "category": "Converters",
     "added": "2026-11-23",
     "popularity": 73,
@@ -1112,7 +1112,7 @@
     "id": "speed-converter",
     "title": "Speed Converter",
     "h1": "Convert Speed Units Instantly",
-    "intro": "Convert between meters per second, kilometers per hour, miles per hour and knots. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert between meters per second, kilometers per hour, miles per hour and knots. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert between meters per second, kilometers per hour, miles per hour and knots.",
     "ui": {
       "controls": [
@@ -1184,7 +1184,7 @@
       "actions": [
         {
           "id": "swap",
-          "label": "⇄ Swap units"
+          "label": "\u21c4 Swap units"
         }
       ],
       "outputs": [
@@ -1200,21 +1200,21 @@
       "Pick the unit you are converting from and the unit you want.",
       "The result updates instantly as you type, together with the exact conversion factor.",
       "Conversions go through the meter per second as the exact reference unit, so precision is preserved.",
-      "Everything happens in your browser — no data is sent to any server."
+      "Everything happens in your browser \u2014 no data is sent to any server."
     ],
     "examples": [
       "1 Meter/second (m/s) = 3.6 Kilometer/hour (km/h).",
       "Quick reference: 1 m/s = 3.6 km/h.",
-      "Type a new value or swap the dropdowns — the result recalculates instantly."
+      "Type a new value or swap the dropdowns \u2014 the result recalculates instantly."
     ],
     "faq": [
       {
         "q": "How do I convert m/s to km/h?",
-        "a": "Enter your value, select Meter/second (m/s) in the “From” box and Kilometer/hour (km/h) in the “To” box. For reference, 1 m/s = 3.6 km/h."
+        "a": "Enter your value, select Meter/second (m/s) in the \u201cFrom\u201d box and Kilometer/hour (km/h) in the \u201cTo\u201d box. For reference, 1 m/s = 3.6 km/h."
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Speed Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Speed Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1222,11 +1222,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert between meters per second, kilometers per hour, miles per hour and knots. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Speed Converter — Free Online Tool | ToolNova",
+    "description": "Convert between meters per second, kilometers per hour, miles per hour and knots. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Speed Converter \u2014 Free Online Tool | ToolNova",
     "category": "Converters",
     "added": "2026-11-23",
     "popularity": 75,
@@ -1241,7 +1241,7 @@
     "id": "yes-or-no-generator",
     "title": "Yes or No Generator",
     "h1": "Random Yes or No Decision Maker",
-    "intro": "Get a quick random Yes or No answer to help make a decision. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Get a quick random Yes or No answer to help make a decision. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Get a quick random Yes or No answer to help make a decision.",
     "ui": {
       "controls": [],
@@ -1261,14 +1261,14 @@
       ]
     },
     "howItWorks": [
-      "Adjust the options, then press the button — each press produces a fresh random result.",
-      "Results come from your browser’s built-in random number generator; nothing is stored or transmitted.",
-      "Press the button as many times as you like — every click is a new, independent draw.",
+      "Adjust the options, then press the button \u2014 each press produces a fresh random result.",
+      "Results come from your browser\u2019s built-in random number generator; nothing is stored or transmitted.",
+      "Press the button as many times as you like \u2014 every click is a new, independent draw.",
       "The tool runs entirely on your device and keeps working offline once loaded."
     ],
     "examples": [
-      "Ask any yes/no question — “Should I take the day off?” — and let fate decide.",
-      "Every button press produces fresh, independent results — nothing is stored between clicks."
+      "Ask any yes/no question \u2014 \u201cShould I take the day off?\u201d \u2014 and let fate decide.",
+      "Every button press produces fresh, independent results \u2014 nothing is stored between clicks."
     ],
     "faq": [
       {
@@ -1277,7 +1277,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Yes or No Generator runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Yes or No Generator runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1285,11 +1285,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Get a quick random Yes or No answer to help make a decision. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Yes or No Generator — Free Online Tool | ToolNova",
+    "description": "Get a quick random Yes or No answer to help make a decision. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Yes or No Generator \u2014 Free Online Tool | ToolNova",
     "category": "Generators",
     "added": "2026-11-23",
     "popularity": 72,
@@ -1304,7 +1304,7 @@
     "id": "random-date-generator",
     "title": "Random Date Generator",
     "h1": "Generate a Random Date",
-    "intro": "Generate a random date within a chosen range for testing or fun. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Generate a random date within a chosen range for testing or fun. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Generate a random date within a chosen range for testing or fun.",
     "ui": {
       "controls": [
@@ -1346,14 +1346,14 @@
       ]
     },
     "howItWorks": [
-      "Adjust the options, then press the button — each press produces a fresh random result.",
-      "Results come from your browser’s built-in random number generator; nothing is stored or transmitted.",
-      "Press the button as many times as you like — every click is a new, independent draw.",
+      "Adjust the options, then press the button \u2014 each press produces a fresh random result.",
+      "Results come from your browser\u2019s built-in random number generator; nothing is stored or transmitted.",
+      "Press the button as many times as you like \u2014 every click is a new, independent draw.",
       "The tool runs entirely on your device and keeps working offline once loaded."
     ],
     "examples": [
       "Pick a range like 2000-01-01 to 2030-12-31 to create random birthdays, deadlines or test data.",
-      "Every button press produces fresh, independent results — nothing is stored between clicks."
+      "Every button press produces fresh, independent results \u2014 nothing is stored between clicks."
     ],
     "faq": [
       {
@@ -1362,7 +1362,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Random Date Generator runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Random Date Generator runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1370,11 +1370,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Generate a random date within a chosen range for testing or fun. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Random Date Generator — Free Online Tool | ToolNova",
+    "description": "Generate a random date within a chosen range for testing or fun. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Random Date Generator \u2014 Free Online Tool | ToolNova",
     "category": "Generators",
     "added": "2026-11-23",
     "popularity": 68,
@@ -1389,7 +1389,7 @@
     "id": "add-line-numbers",
     "title": "Add Line Numbers",
     "h1": "Number the Lines of Your Text",
-    "intro": "Add sequential line numbers to every line of text for easy reference. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Add sequential line numbers to every line of text for easy reference. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Add sequential line numbers to every line of text for easy reference.",
     "ui": {
       "controls": [
@@ -1398,7 +1398,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -1418,14 +1418,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Add line numbers) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"alpha ⏎ beta ⏎ gamma\" → click \"Add line numbers\" → output \"1. alpha ⏎ 2. beta ⏎ 3. gamma\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"alpha \u23ce beta \u23ce gamma\" \u2192 click \"Add line numbers\" \u2192 output \"1. alpha \u23ce 2. beta \u23ce 3. gamma\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -1434,7 +1434,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Add Line Numbers runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Add Line Numbers runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1442,11 +1442,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Add sequential line numbers to every line of text for easy reference. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Add Line Numbers — Free Online Tool | ToolNova",
+    "description": "Add sequential line numbers to every line of text for easy reference. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Add Line Numbers \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-24",
     "popularity": 75,
@@ -1461,7 +1461,7 @@
     "id": "remove-empty-lines",
     "title": "Remove Empty Lines",
     "h1": "Strip Blank Lines from Text",
-    "intro": "Remove all blank and empty lines from a block of text instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Remove all blank and empty lines from a block of text instantly. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Remove all blank and empty lines from a block of text instantly.",
     "ui": {
       "controls": [
@@ -1470,7 +1470,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -1490,14 +1490,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Remove empty lines) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"one ⏎  ⏎  ⏎  ⏎ two ⏎     ⏎ three\" → click \"Remove empty lines\" → output \"one ⏎ two ⏎ three\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"one \u23ce  \u23ce  \u23ce  \u23ce two \u23ce     \u23ce three\" \u2192 click \"Remove empty lines\" \u2192 output \"one \u23ce two \u23ce three\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -1506,7 +1506,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Remove Empty Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Remove Empty Lines runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1514,11 +1514,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Remove all blank and empty lines from a block of text instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Remove Empty Lines — Free Online Tool | ToolNova",
+    "description": "Remove all blank and empty lines from a block of text instantly. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Remove Empty Lines \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-24",
     "popularity": 72,
@@ -1533,7 +1533,7 @@
     "id": "reverse-text",
     "title": "Reverse Text",
     "h1": "Reverse Characters in Text",
-    "intro": "Reverse the characters in any text so it reads backwards. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Reverse the characters in any text so it reads backwards. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Reverse the characters in any text so it reads backwards.",
     "ui": {
       "controls": [
@@ -1542,7 +1542,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -1562,14 +1562,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Reverse characters) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"stressed desserts\" → click \"Reverse characters\" → output \"stressed desserts\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"stressed desserts\" \u2192 click \"Reverse characters\" \u2192 output \"stressed desserts\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -1578,7 +1578,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Reverse Text runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Reverse Text runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1586,11 +1586,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Reverse the characters in any text so it reads backwards. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Reverse Text — Free Online Tool | ToolNova",
+    "description": "Reverse the characters in any text so it reads backwards. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Reverse Text \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-24",
     "popularity": 68,
@@ -1605,7 +1605,7 @@
     "id": "sentence-case",
     "title": "Sentence Case Converter",
     "h1": "Convert Text to Sentence Case",
-    "intro": "Convert text to proper sentence case with capital first letters. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert text to proper sentence case with capital first letters. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert text to proper sentence case with capital first letters.",
     "ui": {
       "controls": [
@@ -1614,7 +1614,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -1634,14 +1634,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Sentence case) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"the fox jumps. it jumps very high. what a jump!\" → click \"Sentence case\" → output \"The fox jumps. It jumps very high. What a jump!\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"the fox jumps. it jumps very high. what a jump!\" \u2192 click \"Sentence case\" \u2192 output \"The fox jumps. It jumps very high. What a jump!\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -1650,7 +1650,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Sentence Case Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Sentence Case Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1658,11 +1658,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert text to proper sentence case with capital first letters. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Sentence Case Converter — Free Online Tool | ToolNova",
+    "description": "Convert text to proper sentence case with capital first letters. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Sentence Case Converter \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-24",
     "popularity": 70,
@@ -1677,7 +1677,7 @@
     "id": "remove-duplicate-words",
     "title": "Remove Duplicate Words",
     "h1": "Strip Repeated Words from Text",
-    "intro": "Remove duplicate words from text while preserving the first occurrence. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Remove duplicate words from text while preserving the first occurrence. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Remove duplicate words from text while preserving the first occurrence.",
     "ui": {
       "controls": [
@@ -1686,7 +1686,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -1706,14 +1706,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Remove duplicate words) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"the the quick brown fox fox jumps\" → click \"Remove duplicate words\" → output \"the quick brown fox jumps\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"the the quick brown fox fox jumps\" \u2192 click \"Remove duplicate words\" \u2192 output \"the quick brown fox jumps\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -1722,7 +1722,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Remove Duplicate Words runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Remove Duplicate Words runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1730,11 +1730,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Remove duplicate words from text while preserving the first occurrence. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Remove Duplicate Words — Free Online Tool | ToolNova",
+    "description": "Remove duplicate words from text while preserving the first occurrence. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Remove Duplicate Words \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-24",
     "popularity": 69,
@@ -1748,9 +1748,9 @@
   {
     "id": "rot13-encoder-decoder",
     "title": "ROT13 Encoder & Decoder",
-    "h1": "ROT13 Cipher — Encode and Decode Text",
-    "intro": "Encode or decode text with the classic ROT13 cipher — shifts letters by 13 places. Useful for spoilers and puzzles.",
-    "blurb": "Encode or decode text with the classic ROT13 cipher — shifts letters by 13 places. Useful for spoilers and puzzles.",
+    "h1": "ROT13 Cipher \u2014 Encode and Decode Text",
+    "intro": "Encode or decode text with the classic ROT13 cipher \u2014 shifts letters by 13 places. Useful for spoilers and puzzles.",
+    "blurb": "Encode or decode text with the classic ROT13 cipher \u2014 shifts letters by 13 places. Useful for spoilers and puzzles.",
     "ui": {
       "controls": [
         {
@@ -1758,7 +1758,7 @@
           "id": "input",
           "label": "Input",
           "rows": 9,
-          "placeholder": "Type or paste here — encoding and decoding both work on this box."
+          "placeholder": "Type or paste here \u2014 encoding and decoding both work on this box."
         }
       ],
       "actions": [
@@ -1783,14 +1783,14 @@
     },
     "howItWorks": [
       "Paste or type your text into the input box.",
-      "Choose \"Encode to ROT13\" or \"Decode from ROT13\" — the result appears instantly in the output box.",
+      "Choose \"Encode to ROT13\" or \"Decode from ROT13\" \u2014 the result appears instantly in the output box.",
       "Copy the result with one click. Unicode and emoji are fully supported.",
       "Everything runs locally in your browser, so even sensitive strings never leave your device."
     ],
     "examples": [
       "Encoding \"Hello, world! Try me.\" produces \"Uryyb, jbeyq! Gel zr.\".",
       "Decoding \"Uryyb, jbeyq! Gel zr.\" returns the original \"Hello, world! Try me.\".",
-      "Errors are caught and explained — paste a broken value and the tool tells you what is wrong with it."
+      "Errors are caught and explained \u2014 paste a broken value and the tool tells you what is wrong with it."
     ],
     "faq": [
       {
@@ -1799,7 +1799,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The ROT13 Encoder & Decoder runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The ROT13 Encoder & Decoder runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1807,11 +1807,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Encode or decode text with the classic ROT13 cipher — shifts letters by 13 places. Useful for spoilers and puzzles.",
-    "seoTitle": "ROT13 Encoder & Decoder — Free Online Tool | ToolNova",
+    "description": "Encode or decode text with the classic ROT13 cipher \u2014 shifts letters by 13 places. Useful for spoilers and puzzles.",
+    "seoTitle": "ROT13 Encoder & Decoder \u2014 Free Online Tool | ToolNova",
     "category": "Encoding",
     "added": "2026-11-27",
     "popularity": 71,
@@ -1827,7 +1827,7 @@
     "id": "reverse-lines",
     "title": "Reverse Lines",
     "h1": "Reverse the Order of Lines in Text",
-    "intro": "Reverse the order of lines in any text block so the last line becomes the first. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Reverse the order of lines in any text block so the last line becomes the first. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Reverse the order of lines in any text block so the last line becomes the first.",
     "ui": {
       "controls": [
@@ -1836,7 +1836,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -1856,14 +1856,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (Reverse line order) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"first ⏎ second ⏎ third\" → click \"Reverse line order\" → output \"third ⏎ second ⏎ first\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"first \u23ce second \u23ce third\" \u2192 click \"Reverse line order\" \u2192 output \"third \u23ce second \u23ce first\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -1872,7 +1872,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Reverse Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Reverse Lines runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1880,11 +1880,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Reverse the order of lines in any text block so the last line becomes the first. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Reverse Lines — Free Online Tool | ToolNova",
+    "description": "Reverse the order of lines in any text block so the last line becomes the first. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Reverse Lines \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-27",
     "popularity": 68,
@@ -1899,7 +1899,7 @@
     "id": "pascal-case-converter",
     "title": "PascalCase Converter",
     "h1": "Convert Text to PascalCase",
-    "intro": "Convert any text to PascalCase by capitalizing each word and removing spaces. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert any text to PascalCase by capitalizing each word and removing spaces. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert any text to PascalCase by capitalizing each word and removing spaces.",
     "ui": {
       "controls": [
@@ -1908,7 +1908,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -1928,14 +1928,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (PascalCase) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"the quick brown fox\" → click \"PascalCase\" → output \"TheQuickBrownFox\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"the quick brown fox\" \u2192 click \"PascalCase\" \u2192 output \"TheQuickBrownFox\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -1944,7 +1944,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The PascalCase Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The PascalCase Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -1952,11 +1952,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert any text to PascalCase by capitalizing each word and removing spaces. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "PascalCase Converter — Free Online Tool | ToolNova",
+    "description": "Convert any text to PascalCase by capitalizing each word and removing spaces. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "PascalCase Converter \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-27",
     "popularity": 75,
@@ -1971,7 +1971,7 @@
     "id": "constant-case-converter",
     "title": "CONSTANT_CASE Converter",
     "h1": "Convert Text to CONSTANT_CASE",
-    "intro": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums.",
     "ui": {
       "controls": [
@@ -1980,7 +1980,7 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
@@ -2000,14 +2000,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
       "Click one of the operation buttons (CONSTANT_CASE) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"the quick brown fox\" → click \"CONSTANT_CASE\" → output \"THE_QUICK_BROWN_FOX\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"the quick brown fox\" \u2192 click \"CONSTANT_CASE\" \u2192 output \"THE_QUICK_BROWN_FOX\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -2016,7 +2016,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The CONSTANT_CASE Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The CONSTANT_CASE Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -2024,11 +2024,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "CONSTANT_CASE Converter — Free Online Tool | ToolNova",
+    "description": "Convert text to CONSTANT_CASE (uppercase with underscores) for constants and enums. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "CONSTANT_CASE Converter \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-27",
     "popularity": 70,
@@ -2043,7 +2043,7 @@
     "id": "sort-lines-reverse",
     "title": "Sort Lines Reverse",
     "h1": "Sort Lines from Z to A",
-    "intro": "Sort lines of text in reverse alphabetical order from Z to A. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "intro": "Sort lines of text in reverse alphabetical order from Z to A. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
     "blurb": "Sort lines of text in reverse alphabetical order from Z to A.",
     "ui": {
       "controls": [
@@ -2052,13 +2052,13 @@
           "id": "input",
           "label": "Your text",
           "rows": 10,
-          "placeholder": "Type or paste your text here…"
+          "placeholder": "Type or paste your text here\u2026"
         }
       ],
       "actions": [
         {
           "id": "sort-lines-reverse",
-          "label": "Sort lines Z → A",
+          "label": "Sort lines Z \u2192 A",
           "primary": true
         }
       ],
@@ -2072,14 +2072,14 @@
       ]
     },
     "howItWorks": [
-      "Type or paste your text into the input box — there is no practical length limit.",
-      "Click one of the operation buttons (Sort lines Z → A) to transform the text instantly.",
+      "Type or paste your text into the input box \u2014 there is no practical length limit.",
+      "Click one of the operation buttons (Sort lines Z \u2192 A) to transform the text instantly.",
       "The result appears in the output box; use the Copy button to copy it to your clipboard.",
-      "All processing happens locally in your browser — your text is never uploaded anywhere."
+      "All processing happens locally in your browser \u2014 your text is never uploaded anywhere."
     ],
     "examples": [
-      "Input \"apple ⏎ pear ⏎ orange ⏎ banana\" → click \"Sort lines Z → A\" → output \"pear ⏎ orange ⏎ banana ⏎ apple\".",
-      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+      "Input \"apple \u23ce pear \u23ce orange \u23ce banana\" \u2192 click \"Sort lines Z \u2192 A\" \u2192 output \"pear \u23ce orange \u23ce banana \u23ce apple\".",
+      "Paste as much text as you like \u2014 long lists and whole documents work, not just short samples."
     ],
     "faq": [
       {
@@ -2088,7 +2088,7 @@
       },
       {
         "q": "Is my text or data uploaded to a server?",
-        "a": "No. The Sort Lines Reverse runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+        "a": "No. The Sort Lines Reverse runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
       },
       {
         "q": "Is this tool free to use?",
@@ -2096,11 +2096,11 @@
       },
       {
         "q": "Does it work on phones and tablets?",
-        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
       }
     ],
-    "description": "Sort lines of text in reverse alphabetical order from Z to A. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
-    "seoTitle": "Sort Lines Reverse — Free Online Tool | ToolNova",
+    "description": "Sort lines of text in reverse alphabetical order from Z to A. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Sort Lines Reverse \u2014 Free Online Tool | ToolNova",
     "category": "Text",
     "added": "2026-11-27",
     "popularity": 65,
@@ -2109,6 +2109,345 @@
       "sort z to a",
       "reverse alphabetical",
       "sort descending"
+    ]
+  },
+  {
+    "id": "hex-encoder-decoder",
+    "title": "Hex Encoder & Decoder",
+    "h1": "Hex Encoder & Decoder \u2014 free & online",
+    "intro": "Convert text to hexadecimal or decode hex strings back to readable characters. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Convert text to hexadecimal or decode hex strings back to readable characters.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Input",
+          "rows": 9,
+          "placeholder": "Type or paste here \u2014 encoding and decoding both work on this box."
+        }
+      ],
+      "actions": [
+        {
+          "id": "encode",
+          "label": "Encode to hexadecimal",
+          "primary": true
+        },
+        {
+          "id": "decode",
+          "label": "Decode from hexadecimal"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Output",
+          "rows": 9
+        }
+      ]
+    },
+    "howItWorks": [
+      "Paste or type your text into the input box.",
+      "Choose \"Encode to hexadecimal\" or \"Decode from hexadecimal\" \u2014 the result appears instantly in the output box.",
+      "Copy the result with one click. Unicode and emoji are fully supported.",
+      "Everything runs locally in your browser, so even sensitive strings never leave your device."
+    ],
+    "examples": [
+      "Encoding \"Hi there!\" produces \"486920746865726521\".",
+      "Decoding \"486920746865726521\" returns the original \"Hi there!\".",
+      "Errors are caught and explained \u2014 paste a broken value and the tool tells you what is wrong with it."
+    ],
+    "faq": [
+      {
+        "q": "What is hexadecimal encoding?",
+        "a": "Hexadecimal encoding represents each byte of (UTF-8) text as two hex digits, 0\u20139 and a\u2013f \u2014 the format used everywhere from color codes to cryptographic hashes."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Hex Encoder & Decoder runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Hex Encoder & Decoder is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert text to hexadecimal or decode hex strings back to readable characters. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Hex Encoder & Decoder \u2014 Free Online Tool | ToolNova",
+    "category": "Encoding",
+    "added": "2026-12-02",
+    "popularity": 45,
+    "keywords": [
+      "hex encoder",
+      "hex decoder",
+      "text to hex",
+      "hex to text",
+      "hexadecimal"
+    ]
+  },
+  {
+    "id": "dice-roller",
+    "title": "Dice Roller",
+    "h1": "Dice Roller \u2014 free & online",
+    "intro": "Roll one or more dice of any standard size (d4, d6, d8, d10, d12, d20) and see the total. Free, fast and private \u2014 runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Roll one or more dice of any standard size (d4, d6, d8, d10, d12, d20) and see the total.",
+    "ui": {
+      "controls": [
+        {
+          "type": "select",
+          "id": "sides",
+          "label": "Die type",
+          "value": "6",
+          "options": [
+            {
+              "value": "4",
+              "label": "d4 (4 sides)"
+            },
+            {
+              "value": "6",
+              "label": "d6 (6 sides)"
+            },
+            {
+              "value": "8",
+              "label": "d8 (8 sides)"
+            },
+            {
+              "value": "10",
+              "label": "d10 (10 sides)"
+            },
+            {
+              "value": "12",
+              "label": "d12 (12 sides)"
+            },
+            {
+              "value": "20",
+              "label": "d20 (20 sides)"
+            }
+          ]
+        },
+        {
+          "type": "number",
+          "id": "count",
+          "label": "How many dice?",
+          "value": 2,
+          "min": 1,
+          "max": 20,
+          "step": 1
+        }
+      ],
+      "actions": [
+        {
+          "id": "generate",
+          "label": "Roll the dice",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "pre",
+          "id": "result",
+          "label": "Result"
+        }
+      ]
+    },
+    "howItWorks": [
+      "Adjust the options, then press the button \u2014 each press produces a fresh random result.",
+      "Results come from your browser\u2019s built-in random number generator; nothing is stored or transmitted.",
+      "Press the button as many times as you like \u2014 every click is a new, independent draw.",
+      "The tool runs entirely on your device and keeps working offline once loaded."
+    ],
+    "examples": [
+      "Choose a d20 and count 1 for tabletop critical rolls, or roll 5d6 for character stats.",
+      "Every button press produces fresh, independent results \u2014 nothing is stored between clicks."
+    ],
+    "faq": [
+      {
+        "q": "What does the Dice Roller do?",
+        "a": "Roll one or more dice of any standard size (d4, d6, d8, d10, d12, d20) and see the total."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Dice Roller runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Dice Roller is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
+      }
+    ],
+    "description": "Roll one or more dice of any standard size (d4, d6, d8, d10, d12, d20) and see the total. Free, fast and private \u2014 runs entirely in your browser with no uploads or sig\u2026",
+    "seoTitle": "Dice Roller \u2014 Free Online Tool | ToolNova",
+    "category": "Generators",
+    "added": "2026-12-02",
+    "popularity": 45,
+    "keywords": [
+      "dice roller",
+      "roll dice",
+      "d6",
+      "d20",
+      "random dice",
+      "dice generator"
+    ]
+  },
+  {
+    "id": "pressure-converter",
+    "title": "Pressure Converter",
+    "h1": "Pressure Converter \u2014 Pa, bar, psi, atm",
+    "intro": "Convert pressure between pascals, bar, atmospheres, psi and mmHg for engineering, weather and diving data.",
+    "blurb": "Convert pressure between pascals, bar, atmospheres, psi and mmHg for engineering, weather and diving data.",
+    "ui": {
+      "controls": [
+        {
+          "type": "number",
+          "id": "value",
+          "label": "Value",
+          "value": 1,
+          "step": "any",
+          "inputmode": "decimal"
+        },
+        {
+          "type": "select",
+          "id": "from",
+          "label": "From",
+          "options": [
+            {
+              "value": "Pascal (Pa)",
+              "label": "Pascal (Pa)"
+            },
+            {
+              "value": "Kilopascal (kPa)",
+              "label": "Kilopascal (kPa)"
+            },
+            {
+              "value": "Megapascal (MPa)",
+              "label": "Megapascal (MPa)"
+            },
+            {
+              "value": "Bar (bar)",
+              "label": "Bar (bar)"
+            },
+            {
+              "value": "Atmosphere (atm)",
+              "label": "Atmosphere (atm)"
+            },
+            {
+              "value": "Pound/sq inch (psi)",
+              "label": "Pound/sq inch (psi)"
+            },
+            {
+              "value": "Millimeter mercury (mmHg)",
+              "label": "Millimeter mercury (mmHg)"
+            },
+            {
+              "value": "Torr (Torr)",
+              "label": "Torr (Torr)"
+            }
+          ],
+          "value": "Pascal (Pa)"
+        },
+        {
+          "type": "select",
+          "id": "to",
+          "label": "To",
+          "options": [
+            {
+              "value": "Pascal (Pa)",
+              "label": "Pascal (Pa)"
+            },
+            {
+              "value": "Kilopascal (kPa)",
+              "label": "Kilopascal (kPa)"
+            },
+            {
+              "value": "Megapascal (MPa)",
+              "label": "Megapascal (MPa)"
+            },
+            {
+              "value": "Bar (bar)",
+              "label": "Bar (bar)"
+            },
+            {
+              "value": "Atmosphere (atm)",
+              "label": "Atmosphere (atm)"
+            },
+            {
+              "value": "Pound/sq inch (psi)",
+              "label": "Pound/sq inch (psi)"
+            },
+            {
+              "value": "Millimeter mercury (mmHg)",
+              "label": "Millimeter mercury (mmHg)"
+            },
+            {
+              "value": "Torr (Torr)",
+              "label": "Torr (Torr)"
+            }
+          ],
+          "value": "Kilopascal (kPa)"
+        }
+      ],
+      "actions": [
+        {
+          "id": "swap",
+          "label": "\u21c4 Swap units"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "text",
+          "id": "result",
+          "label": "Converted result"
+        }
+      ]
+    },
+    "howItWorks": [
+      "Enter the value you want to convert.",
+      "Pick the unit you are converting from and the unit you want.",
+      "The result updates instantly as you type, together with the exact conversion factor.",
+      "Conversions go through the pascal as the exact reference unit, so precision is preserved.",
+      "Everything happens in your browser \u2014 no data is sent to any server."
+    ],
+    "examples": [
+      "1 Pascal (Pa) = 0.001 Kilopascal (kPa).",
+      "Quick reference: 1 Pa = 0.001 kPa.",
+      "Type a new value or swap the dropdowns \u2014 the result recalculates instantly."
+    ],
+    "faq": [
+      {
+        "q": "How do I convert Pa to kPa?",
+        "a": "Enter your value, select Pascal (Pa) in the \u201cFrom\u201d box and Kilopascal (kPa) in the \u201cTo\u201d box. For reference, 1 Pa = 0.001 kPa."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Pressure Converter runs entirely in your browser using JavaScript \u2014 nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Pressure Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer \u2014 even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert pressure between pascals, bar, atmospheres, psi and mmHg for engineering, weather and diving data. Free, fast and private \u2014 runs entirely in your browser with\u2026",
+    "seoTitle": "Pressure Converter \u2014 Free Online Tool | ToolNova",
+    "category": "Unit Converter",
+    "added": "2026-12-02",
+    "popularity": 55,
+    "keywords": [
+      "pressure converter",
+      "bar to psi",
+      "kpa to psi",
+      "atm to bar",
+      "mmhg to kpa"
     ]
   }
 ]
