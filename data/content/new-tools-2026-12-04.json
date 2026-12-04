@@ -1,0 +1,83 @@
+{
+  "tip-calculator": {
+    "overview": [
+      "The tip calculator helps you figure out exactly how much to leave as a tip and how to split the final bill among friends or colleagues. Enter the pre-tip amount, the percentage you want to tip, and the number of people sharing the cost.",
+      "It is designed for restaurants, cafés, delivery orders, salons or any service where tipping is expected. The math is straightforward and happens entirely on your device so you never have to share the bill details with a server or app.",
+      "Results appear instantly as tip amount, grand total and the amount each person should pay. You can adjust the numbers and recalculate as many times as you like."
+    ],
+    "useCases": [
+      "Calculating a fair tip after a restaurant meal when the bill arrives.",
+      "Splitting a group dinner so everyone pays an equal share including tip.",
+      "Checking whether a suggested tip on a delivery app is reasonable before confirming.",
+      "Quickly working out the total for a service invoice that includes a percentage tip."
+    ],
+    "workedExample": "Suppose the bill for dinner is 64.50 dollars and you want to leave an 18 percent tip for two people. Enter 64.50 in the bill field, 18 in the tip percentage field and 2 in the people field, then click Calculate. The tool shows a tip of 11.61, a total of 76.11 and 38.06 per person. Changing the tip to 20 percent updates the figures immediately to a 12.90 tip, 77.40 total and 38.70 each.",
+    "limits": [
+      "The calculator works with simple percentage tips only; it does not handle flat-rate service charges or complex tax rules.",
+      "Very large numbers may lose a tiny amount of precision because of floating-point arithmetic, though this is rarely noticeable for everyday bills.",
+      "It does not store previous calculations or generate a printable receipt.",
+      "Currency symbols are not required; just enter the numeric amount."
+    ],
+    "privacy": "Every number you type stays inside your browser tab. No bill amount, tip percentage or result is ever transmitted, logged or stored by ToolNova.",
+    "faq": [
+      {
+        "q": "Should I tip on the tax amount?",
+        "a": "That is a personal preference. Many people tip on the pre-tax subtotal. The calculator uses whatever amount you enter."
+      }
+    ]
+  },
+  "morse-code-translator": {
+    "overview": [
+      "The Morse code translator converts ordinary text into the classic dots-and-dashes alphabet or decodes a Morse sequence back into readable letters. It covers the full English alphabet, digits and a useful set of punctuation marks.",
+      "Morse code remains popular for puzzles, amateur radio practice, escape-room clues and educational demonstrations of early digital communication. This tool lets you experiment without installing any software.",
+      "Letters are separated by a single space and words by a slash so the output is easy to copy or read aloud. Decoding accepts the same spacing conventions."
+    ],
+    "useCases": [
+      "Turning a secret message into Morse for a puzzle or scavenger hunt.",
+      "Practicing Morse code recognition by encoding familiar words and trying to decode them later.",
+      "Checking a Morse sequence you found online or in a book to see what it says.",
+      "Teaching students how each letter maps to a unique combination of short and long signals."
+    ],
+    "workedExample": "Typing HELLO WORLD and clicking Text to Morse produces .... . .-.. .-.. --- / .-- --- .-. .-.. -.. . Pasting that exact string back and clicking Morse to Text returns HELLO WORLD. Numbers work the same way: 123 becomes .---- ..--- ...-- and decodes correctly. Unknown characters are skipped so the rest of the message still converts.",
+    "limits": [
+      "Only the standard International Morse alphabet is supported; prosigns and procedural signals are not included.",
+      "Timing and sound playback are not provided; the tool outputs text only.",
+      "Very long messages are handled but may be slow to display if the browser is under memory pressure.",
+      "Spaces between Morse characters must be single spaces; extra spaces are collapsed."
+    ],
+    "privacy": "The text or Morse you enter never leaves your device. Encoding and decoding happen entirely with JavaScript running inside the current browser tab.",
+    "faq": [
+      {
+        "q": "How do I separate words?",
+        "a": "When encoding, words are automatically separated by a slash /. When decoding, a slash is treated as a word boundary."
+      }
+    ]
+  },
+  "number-base-converter": {
+    "overview": [
+      "The number base converter lets you move a number from one radix to another among the four bases most used in computing: decimal (base 10), binary (base 2), hexadecimal (base 16) and octal (base 8).",
+      "Developers use it to inspect memory addresses, color values, bit masks or simply to understand how the same quantity looks in different systems. Students use it while learning positional notation.",
+      "Input is accepted in the source base you select; the result is shown in the target base, with hexadecimal letters rendered in uppercase for readability."
+    ],
+    "useCases": [
+      "Converting a decimal color channel value to its two-digit hexadecimal equivalent.",
+      "Turning a binary bit pattern into decimal or hex for debugging.",
+      "Checking homework answers when learning number systems in computer science class.",
+      "Quickly translating an octal Unix permission or other legacy value."
+    ],
+    "workedExample": "Enter 255, choose From base Decimal and To base Hexadecimal, then click Convert. The output is FF. Switching the target to Binary yields 11111111. Entering FF with From base Hexadecimal and To base Decimal returns 255. Invalid digits for the chosen source base (for example a 2 in binary) produce a clear error instead of a wrong result.",
+    "limits": [
+      "Only integer values are supported; fractional parts are truncated.",
+      "Extremely large numbers may exceed JavaScript's safe integer range and produce incorrect results.",
+      "Negative numbers are not specially handled; the sign is ignored or rejected depending on the browser.",
+      "Leading zeros in the input are preserved only if they are valid for the source base."
+    ],
+    "privacy": "The number you convert stays on your device. No calculation is sent to a server and nothing is stored after you close the tab.",
+    "faq": [
+      {
+        "q": "Does it accept lowercase hex letters?",
+        "a": "Yes. Both uppercase and lowercase A–F are accepted for hexadecimal input."
+      }
+    ]
+  }
+}

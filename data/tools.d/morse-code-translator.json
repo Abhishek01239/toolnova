@@ -1,87 +1,39 @@
 {
   "id": "morse-code-translator",
   "title": "Morse Code Translator",
-  "h1": "Morse Code Translator \u2014 Text and Dots",
-  "seoTitle": "Morse Code Translator \u2014 Free & Local",
-  "description": "Translate text to International Morse and decode dots and dashes in the browser. Letters use spaces; words use slashes. Nothing is uploaded.",
-  "intro": "Convert letters, digits and common punctuation to International Morse, or paste dots and dashes to read them back. Encoding stays on this device.",
-  "blurb": "Translate text to International Morse code and decode dots and dashes locally.",
-  "keywords": [
-    "morse code translator",
-    "text to morse",
-    "morse decoder",
-    "international morse"
-  ],
-  "category": "Encoding",
-  "added": "2026-10-07",
+  "h1": "Morse Code Translator — Text to Morse and Back",
+  "seoTitle": "Free Morse Code Translator — Encode and Decode Online",
+  "description": "Convert text to Morse code or decode Morse back to text instantly in your browser. Supports letters, numbers and common punctuation.",
+  "intro": "Type or paste text and convert it to Morse code, or paste Morse (dots and dashes) and decode it to readable text. All private and instant.",
+  "blurb": "Translate between plain text and Morse code privately in the browser.",
+  "keywords": ["morse code translator", "text to morse", "morse decoder", "morse encoder", "dot dash"],
+  "category": "Text",
+  "added": "2026-12-04",
   "popularity": 68,
   "ui": {
     "controls": [
-      {
-        "id": "input",
-        "type": "textarea",
-        "label": "Text or Morse",
-        "rows": 6,
-        "placeholder": "HELLO WORLD or .... . .-.. .-.. --- / .-- --- .-. .-.. -.."
-      },
-      {
-        "id": "direction",
-        "type": "select",
-        "label": "Direction",
-        "options": [
-          {
-            "value": "to-morse",
-            "label": "Text to Morse"
-          },
-          {
-            "value": "to-text",
-            "label": "Morse to text"
-          }
-        ]
-      }
+      {"id": "input", "type": "textarea", "label": "Text or Morse", "rows": 8, "placeholder": "Type text or paste Morse (e.g. .... . .-.. .-.. ---)"}
     ],
     "actions": [
-      {
-        "id": "run",
-        "label": "Translate",
-        "primary": true
-      }
+      {"id": "toMorse", "label": "Text → Morse", "primary": true},
+      {"id": "toText", "label": "Morse → Text"}
     ],
     "outputs": [
-      {
-        "id": "output",
-        "type": "textarea",
-        "label": "Result"
-      },
-      {
-        "id": "summary",
-        "type": "stats",
-        "label": "Summary"
-      }
+      {"id": "output", "type": "textarea", "label": "Result"}
     ]
   },
   "howItWorks": [
-    "Type plain text or Morse made of dots (.) and dashes (-).",
-    "Choose a direction and press Translate. Unknown characters are marked with #.",
-    "Copy the result. Words in Morse are separated by a slash."
+    "Paste or type plain text into the box.",
+    "Click Text → Morse to get the Morse representation (letters separated by spaces, words by / ).",
+    "Or paste Morse and click Morse → Text to decode it.",
+    "Everything runs locally; your input never leaves the device."
   ],
   "examples": [
-    "HELLO becomes .... . .-.. .-.. ---.",
-    ".... . .-.. .-.. --- / .-- --- .-. .-.. -.. decodes to HELLO WORLD.",
-    "A question mark maps to ..--.. and is restored when decoding."
+    "\"HELLO\" becomes \".... . .-.. .-.. ---\".",
+    "\".... . .-.. .-.. --- / .-- --- .-. .-.. -..\" decodes to \"HELLO WORLD\"."
   ],
   "faq": [
-    {
-      "q": "Which Morse standard is used?",
-      "a": "International Morse for A\u2013Z, 0\u20139 and common punctuation. American railroad Morse is not included."
-    },
-    {
-      "q": "How should Morse be spaced?",
-      "a": "Separate letters with a space and words with a slash. Extra spaces are collapsed before decoding."
-    },
-    {
-      "q": "Is the message uploaded?",
-      "a": "No. Translation runs in the page. Playback audio is not generated; this tool only converts text."
-    }
+    {"q": "Which characters are supported?", "a": "Letters A–Z, digits 0–9 and common punctuation. Unknown characters are skipped or shown as spaces."},
+    {"q": "How are words separated?", "a": "In the output, letters are separated by a single space and words by a slash /."}
   ]
 }

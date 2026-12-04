@@ -1,101 +1,43 @@
 {
   "id": "tip-calculator",
   "title": "Tip Calculator",
-  "h1": "Tip Calculator — Split Bills and Calculate Tips",
-  "seoTitle": "Free Tip Calculator — Calculate Tips and Split Bills Online",
-  "description": "Calculate the tip, total bill and per-person share. Optional rounding for tip, total or per person. Private browser calculation.",
-  "intro": "Enter the bill, tip percentage and number of people. See the tip amount, total and what each person owes, with optional rounding.",
-  "blurb": "Calculate tips and fairly split restaurant or group bills.",
-  "keywords": ["tip calculator", "bill splitter", "calculate tip", "restaurant tip calculator", "split bill"],
+  "h1": "Tip Calculator — Split the Bill with Tip",
+  "seoTitle": "Free Tip Calculator — Calculate Tip and Split Bill",
+  "description": "Calculate tip amount, total bill and per-person share for any restaurant or service bill. Instant and private in your browser.",
+  "intro": "Enter the bill amount, tip percentage and number of people. See the tip, total and each person's share instantly.",
+  "blurb": "Calculate tip, total and per-person amount for any bill.",
+  "keywords": ["tip calculator", "bill splitter with tip", "restaurant tip", "calculate tip", "split tip"],
   "category": "Finance",
-  "added": "2026-10-14",
-  "popularity": 85,
+  "added": "2026-12-04",
+  "popularity": 75,
   "ui": {
     "controls": [
-      {
-        "id": "bill-amount",
-        "type": "number",
-        "label": "Bill amount",
-        "placeholder": "50.00",
-        "min": 0,
-        "step": 0.01
-      },
-      {
-        "id": "tip-percentage",
-        "type": "number",
-        "label": "Tip %",
-        "value": "18",
-        "min": 0,
-        "max": 100,
-        "step": 1
-      },
-      {
-        "id": "people-count",
-        "type": "number",
-        "label": "People",
-        "value": "1",
-        "min": 1,
-        "step": 1
-      },
-      {
-        "id": "round-direction",
-        "type": "select",
-        "label": "Round",
-        "value": "none",
-        "options": [
-          { "value": "none", "label": "No rounding" },
-          { "value": "tip", "label": "Round tip" },
-          { "value": "total", "label": "Round total" },
-          { "value": "person", "label": "Round per person" }
-        ]
-      }
+      {"id": "bill", "type": "number", "label": "Bill amount", "value": "50", "step": "0.01"},
+      {"id": "tip", "type": "number", "label": "Tip percentage", "value": "15", "step": "1"},
+      {"id": "people", "type": "number", "label": "Number of people", "value": "2", "step": "1", "min": "1"}
     ],
-    "actions": [],
+    "actions": [
+      {"id": "calculate", "label": "Calculate", "primary": true}
+    ],
     "outputs": [
-      {
-        "id": "tip-amount",
-        "type": "text",
-        "label": "Tip"
-      },
-      {
-        "id": "total-amount",
-        "type": "text",
-        "label": "Total"
-      },
-      {
-        "id": "share-amount",
-        "type": "text",
-        "label": "Per person"
-      },
-      {
-        "id": "breakdown",
-        "type": "stats",
-        "label": "Details"
-      }
+      {"id": "tipAmount", "type": "text", "label": "Tip amount"},
+      {"id": "total", "type": "text", "label": "Total with tip"},
+      {"id": "perPerson", "type": "text", "label": "Per person"},
+      {"id": "summary", "type": "stats", "label": "Details"}
     ]
   },
   "howItWorks": [
-    "Enter the bill amount before tip.",
-    "Set the tip percentage and number of people sharing.",
-    "Choose optional rounding. Results update as you type."
+    "Enter the pre-tip bill amount.",
+    "Set the tip percentage you want to leave.",
+    "Enter how many people are splitting the bill.",
+    "Click Calculate to see the tip, total and each person's share."
   ],
   "examples": [
-    "Split a $85 dinner with 18% tip among 3 people.",
-    "Round the total up for a cleaner per-person amount.",
-    "Use for any group meal or service where tipping is expected."
+    "A $80 bill with 18% tip for 4 people: tip $14.40, total $94.40, $23.60 each.",
+    "Use for restaurant meals, delivery or any service where tipping is customary."
   ],
   "faq": [
-    {
-      "q": "Does this send my numbers anywhere?",
-      "a": "No. All math happens in your browser."
-    },
-    {
-      "q": "What does the rounding do?",
-      "a": "You can round the tip, the total, or each person's share to the nearest dollar for simpler cash payments."
-    },
-    {
-      "q": "Is 18% a good tip?",
-      "a": "In many regions 15–20% is common for good service. Adjust as appropriate."
-    }
+    {"q": "Does it include tax?", "a": "Enter the amount you want to tip on. Many people tip on the pre-tax subtotal."},
+    {"q": "Is the calculation private?", "a": "Yes. All math happens in your browser. Nothing is sent to a server."}
   ]
 }

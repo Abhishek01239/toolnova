@@ -22,123 +22,42 @@
   function setStats(id, entries) {
     var el = outputEl(id);
     if (!el) return;
-    el.innerHTML = '';
+    el.replaceChildren();
     entries.forEach(function (pair) {
       var wrap = document.createElement('div');
       wrap.className = 'stat';
       var dt = document.createElement('dt');
-      dt.textContent = pair[0];
+      dt.textContent = String(pair[0] == null ? '' : pair[0]);
       var dd = document.createElement('dd');
-      dd.textContent = pair[1];
+      dd.textContent = String(pair[1] == null ? '' : pair[1]);
       wrap.appendChild(dt);
       wrap.appendChild(dd);
       el.appendChild(wrap);
     });
   }
-  function readControls(defs) {
-    var vals = {};
-    defs.forEach(function (d) {
-      var el = control(d.id);
-      if (!el) { vals[d.id] = d.value; return; }
-      if (d.type === 'checkbox') vals[d.id] = el.checked;
-      else if (d.type === 'number' || d.type === 'range') vals[d.id] = parseFloat(el.value) || 0;
-      else vals[d.id] = el.value;
-    });
-    return vals;
-  }
 
-  var calculateTipDetails = function calculateTipDetails(bill, tipPct, people, roundType) {
-  var b = parseFloat(bill);
-  var t = parseFloat(tipPct);
-  var p = parseInt(people, 10);
-  if (isNaN(b) || isNaN(t) || isNaN(p) || b < 0 || t < 0 || p < 1) return null;
-
-  var rawTip = b * (t / 100);
-  var rawTotal = b + rawTip;
-  var rawShare = rawTotal / p;
-
-  var tip = rawTip;
-  var total = rawTotal;
-  var share = rawShare;
-
-  if (roundType === 'tip') {
-    tip = Math.round(rawTip);
-    total = b + tip;
-    share = total / p;
-  } else if (roundType === 'total') {
-    total = Math.round(rawTotal);
-    tip = total - b;
-    share = total / p;
-  } else if (roundType === 'person') {
-    share = Math.round(rawShare);
-    total = share * p;
-    tip = total - b;
-  }
-
-  return {
-    bill: b,
-    tipPct: t,
-    people: p,
-    tip: tip,
-    total: total,
-    share: share,
-    tipPerPerson: tip / p,
-    billPerPerson: b / p
-  };
-};
-
-  function formatCurrency(val) {
-    if (val === null || isNaN(val)) return '';
-    return '$' + val.toFixed(2);
-  }
-
-  function render() {
-    var bill = parseFloat(control('bill-amount').value);
-    var tipPct = parseFloat(control('tip-percentage').value);
-    var people = parseInt(control('people-count').value, 10);
-    var roundType = control('round-direction').value;
-
-    if (isNaN(bill) || bill < 0 || isNaN(tipPct) || tipPct < 0 || isNaN(people) || people < 1) {
-      setOutput('tip-amount', '');
-      setOutput('total-amount', '');
-      setOutput('share-amount', '');
-      setStats('breakdown', []);
-      status('Please enter valid input values.', 'error');
+  onAction('calculate', function () {
+    var bill = parseFloat(control('bill').value) || 0;
+    var tipPct = parseFloat(control('tip').value) || 0;
+    var people = Math.max(1, parseInt(control('people').value, 10) || 1);
+    if (bill <= 0) {
+      status('Enter a positive bill amount.', 'error');
       return;
     }
-
-    var res = calculateTipDetails(bill, tipPct, people, roundType);
-    if (!res) {
-      setOutput('tip-amount', '');
-      setOutput('total-amount', '');
-      setOutput('share-amount', '');
-      setStats('breakdown', []);
-      status('Invalid calculations.', 'error');
-      return;
-    }
-
-    setOutput('tip-amount', formatCurrency(res.tip));
-    setOutput('total-amount', formatCurrency(res.total));
-    setOutput('share-amount', formatCurrency(res.share));
-
-    setStats('breakdown', [
-      ['Bill per person', formatCurrency(res.billPerPerson)],
-      ['Tip per person', formatCurrency(res.tipPerPerson)],
-      ['Total per person', formatCurrency(res.share)]
+    var tip = bill * (tipPct / 100);
+    var total = bill + tip;
+    var per = total / people;
+    setOutput('tipAmount', tip.toFixed(2));
+    setOutput('total', total.toFixed(2));
+    setOutput('perPerson', per.toFixed(2));
+    setStats('summary', [
+      ['Bill', bill.toFixed(2)],
+      ['Tip %', tipPct + '%'],
+      ['People', String(people)],
+      ['Tip', tip.toFixed(2)],
+      ['Total', total.toFixed(2)],
+      ['Per person', per.toFixed(2)]
     ]);
-
-    status('Tip and split calculated successfully.', 'ok');
-  }
-
-  [
-    'bill-amount', 'tip-percentage', 'people-count', 'round-direction'
-  ].forEach(function (id) {
-    var el = control(id);
-    if (el) {
-      el.addEventListener('input', render);
-      el.addEventListener('change', render);
-    }
+    status('Calculated.', 'ok');
   });
-
-  render();
 })();
