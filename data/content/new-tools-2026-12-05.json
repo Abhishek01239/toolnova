@@ -1,0 +1,29 @@
+{
+  "fibonacci-generator": {
+    "overview": [
+      "The Fibonacci generator produces the classic mathematical sequence in which each term is the sum of the two terms before it. It starts with 0 and 1 and continues for as many terms as you request.",
+      "The sequence appears in nature, art, computer science and finance. Students use it to explore recursive patterns, while developers sometimes use it for testing or illustrative examples. This tool lets you generate any reasonable length without writing code or installing software.",
+      "Results appear as a clean comma-separated list that you can copy and paste into a document, spreadsheet or another tool."
+    ],
+    "useCases": [
+      "Generating sample data for a programming exercise or algorithm demonstration.",
+      "Checking homework answers when learning recursive sequences in mathematics class.",
+      "Creating a short list of Fibonacci numbers for a design or art project that references the golden ratio.",
+      "Quickly producing a known sequence for unit tests or documentation examples."
+    ],
+    "workedExample": "Enter 8 in the number-of-terms field and click Generate sequence. The tool returns 0, 1, 1, 2, 3, 5, 8, 13. Each number after the second is the sum of the previous pair: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13. Changing the input to 5 updates the output to 0, 1, 1, 2, 3 immediately after you click again.",
+    "limits": [
+      "Only positive integers from 1 to 100 are accepted; larger requests are rejected to keep the page responsive.",
+      "The sequence always begins with 0 and 1; alternative starting values are not supported.",
+      "Very large individual terms that appear near the upper limit are displayed as ordinary decimal numbers; scientific notation is not applied.",
+      "The tool does not calculate the golden-ratio limit or other derived quantities."
+    ],
+    "privacy": "Every number you enter stays inside your browser tab. No term count or generated sequence is transmitted, logged or stored by ToolNova.",
+    "faq": [
+      {
+        "q": "Can I start the sequence with different numbers?",
+        "a": "No. The generator always begins with the standard 0, 1 pair."
+      }
+    ]
+  }
+}

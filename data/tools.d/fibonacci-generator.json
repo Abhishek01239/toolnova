@@ -1,0 +1,63 @@
+{
+  "id": "fibonacci-generator",
+  "title": "Fibonacci Generator",
+  "h1": "Fibonacci Generator \u2014 Create the Classic Sequence",
+  "seoTitle": "Free Fibonacci Generator \u2014 Sequence of Any Length",
+  "description": "Generate the Fibonacci sequence of any length in your browser. Enter the number of terms and see the classic number sequence instantly. Free and private.",
+  "intro": "Enter the number of terms you want. The tool builds the Fibonacci sequence starting from 0 and 1 and displays every number.",
+  "blurb": "Generate the Fibonacci sequence up to any number of terms.",
+  "keywords": ["fibonacci", "fibonacci sequence", "fibonacci generator", "math sequence", "fibonacci numbers"],
+  "category": "Math",
+  "added": "2026-12-05",
+  "popularity": 72,
+  "ui": {
+    "controls": [
+      {
+        "id": "terms",
+        "type": "number",
+        "label": "Number of terms",
+        "min": 1,
+        "max": 100,
+        "value": 10
+      }
+    ],
+    "actions": [
+      {
+        "id": "generate",
+        "label": "Generate sequence",
+        "primary": true
+      }
+    ],
+    "outputs": [
+      {
+        "id": "sequence",
+        "type": "textarea",
+        "label": "Fibonacci sequence"
+      }
+    ]
+  },
+  "howItWorks": [
+    "Enter a number of terms between 1 and 100.",
+    "Click Generate sequence to build the list starting from 0, 1.",
+    "Each new term is the sum of the two preceding ones. Copy the result when ready."
+  ],
+  "examples": [
+    "10 terms produce 0, 1, 1, 2, 3, 5, 8, 13, 21, 34.",
+    "5 terms produce 0, 1, 1, 2, 3.",
+    "1 term produces just 0."
+  ],
+  "faq": [
+    {
+      "q": "What is the Fibonacci sequence?",
+      "a": "A series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1."
+    },
+    {
+      "q": "Is there a limit on the number of terms?",
+      "a": "Yes. The tool accepts 1 to 100 terms to keep the output practical and the numbers manageable."
+    },
+    {
+      "q": "Does the calculation leave my browser?",
+      "a": "No. Everything runs locally using JavaScript in your browser tab."
+    }
+  ]
+}
