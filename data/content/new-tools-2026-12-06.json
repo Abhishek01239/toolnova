@@ -1,0 +1,86 @@
+{
+  "mass-converter": {
+    "overview": [
+      "The mass converter translates weights between the metric system and imperial units that are still widely used in cooking, shipping, fitness and everyday life. It covers kilograms, grams, pounds, ounces and stones with exact conversion factors so the result is consistent every time.",
+      "People reach for a mass converter when a recipe lists ingredients in grams but the kitchen scale only shows ounces, when a package weight is given in pounds but a form asks for kilograms, or when comparing product sizes across countries. Doing the arithmetic by hand is slow and easy to misremember, especially with stones or fractional ounces.",
+      "All calculations stay inside the browser. No weight values are transmitted, stored or logged."
+    ],
+    "useCases": [
+      "Converting a recipe from grams to ounces or pounds for an imperial kitchen scale.",
+      "Checking the weight of a parcel in both kilograms and pounds before printing a shipping label.",
+      "Translating body-weight goals between kilograms and pounds for fitness tracking.",
+      "Comparing product net weights listed in different unit systems on online stores."
+    ],
+    "workedExample": "Enter 2.5 in the value field, select kilograms as the source unit and pounds as the target. The tool immediately shows approximately 5.51155 pounds. Switching the units the other way around converts 5.51155 pounds back to exactly 2.5 kilograms, confirming the factor is reversible and precise. Changing the input to 100 grams produces roughly 3.527 ounces.",
+    "limits": [
+      "Only the units defined in the built-in mass table are available; custom units cannot be added.",
+      "Very large or very small numbers are accepted, but extremely large values may lose precision in the displayed decimal places.",
+      "The converter does not handle volume-to-mass conversions that require density.",
+      "Temperature, length and other quantity types are handled by separate tools."
+    ],
+    "privacy": "Every number you type remains in your browser tab. ToolNova never receives, stores or transmits the values you convert."
+  },
+  "data-converter": {
+    "overview": [
+      "The data converter translates digital storage sizes between bits, bytes, kilobytes, megabytes, gigabytes and terabytes. It is useful whenever a file size, download quota, RAM figure or disk capacity is expressed in a unit that does not match the one you need.",
+      "Developers, students and everyday users encounter these conversions constantly: a download limit listed in gigabytes, a log file reported in megabytes, or a memory specification given in both MB and GB. The tool applies the standard 1024-based (binary) factors used by most operating systems and file managers.",
+      "Results update instantly as you type. Nothing leaves your device."
+    ],
+    "useCases": [
+      "Checking how many megabytes a multi-gigabyte download will consume on a metered connection.",
+      "Converting a database dump or backup size from gigabytes to megabytes for a report.",
+      "Translating RAM or disk specifications between common units when comparing hardware.",
+      "Estimating how many files of a given size will fit on a USB drive or cloud storage plan."
+    ],
+    "workedExample": "Enter 1.5 in the value box, choose gigabytes as the source and megabytes as the target. The converter returns 1536 megabytes. Reversing the units turns 1536 MB back into 1.5 GB. Entering 1024 kilobytes and converting to megabytes yields exactly 1 MB, demonstrating the binary (1024) factor the tool uses throughout.",
+    "limits": [
+      "Uses binary (1024) factors only; decimal (1000-based) SI prefixes are not offered as a separate mode.",
+      "Only the units present in the built-in data table can be selected.",
+      "Extremely large values may display in scientific notation or lose trailing precision.",
+      "The tool does not convert between data and time (for example, transfer speed calculations)."
+    ],
+    "privacy": "File-size numbers stay entirely inside your browser. No value is sent to ToolNova or any other server."
+  },
+  "random-password-generator": {
+    "overview": [
+      "The random password generator creates strong, unpredictable passwords by combining uppercase letters, lowercase letters, digits and symbols according to the options you select. It is designed for creating unique credentials for new accounts without reusing weak or memorable phrases.",
+      "A good password should be long and drawn from a large character set so that guessing or brute-force attacks become impractical. This tool lets you set the length and toggle character classes, then copies the result in one click. Because the generation happens locally, the password never travels over the network.",
+      "You can regenerate as many times as you like until you find a combination that meets a site’s specific rules."
+    ],
+    "useCases": [
+      "Creating a unique password for a new online account or service.",
+      "Generating a temporary password that will be changed on first login.",
+      "Producing a strong passphrase for a local encrypted archive or password manager entry.",
+      "Testing password-strength meters or form validation on a website you are building."
+    ],
+    "workedExample": "Set the length slider to 16, enable uppercase, lowercase, numbers and symbols, then click Generate. The tool returns a string such as “K7#mP9$vL2@xQ4!n”. Copying it and pasting into a password field shows that it satisfies typical complexity requirements. Reducing the length to 8 and disabling symbols produces a shorter, simpler password for sites that impose length limits.",
+    "limits": [
+      "Passwords are generated with a cryptographically suitable random source available in modern browsers; older browsers may fall back to a weaker source.",
+      "The tool does not store, remember or sync the passwords it creates.",
+      "It does not check the generated password against known-breach databases.",
+      "Some websites reject certain symbols; you may need to regenerate until the result is accepted."
+    ],
+    "privacy": "The password is created and displayed only inside your browser. ToolNova never sees, transmits or stores any generated password."
+  },
+  "lottery-pick": {
+    "overview": [
+      "The lottery pick generator produces random numbers within a range you choose, with options to allow or prevent duplicates. It is handy for informal raffles, classroom number draws, board-game setups or simply picking a “lucky” set of numbers.",
+      "Unlike a true lottery system that uses certified hardware, this tool relies on the browser’s random-number generator. The results are statistically uniform for casual use but should not be treated as an official or regulated draw.",
+      "You can request a single number or a list, and the output is easy to copy."
+    ],
+    "useCases": [
+      "Drawing random numbers for a small office or classroom raffle.",
+      "Choosing starting positions or turn order for a board game.",
+      "Generating sample lottery-style numbers for a probability exercise or demonstration.",
+      "Picking a random subset of items from a numbered list."
+    ],
+    "workedExample": "Set the range from 1 to 49 and request 6 unique numbers. The tool returns a list such as 7, 14, 22, 31, 38, 45. Running it again produces a different set. Switching to allow duplicates and asking for 4 numbers from 1 to 10 might return 3, 3, 8, 1, illustrating the difference in behavior.",
+    "limits": [
+      "Uses the browser’s built-in random source; results are not suitable for official or high-stakes lotteries.",
+      "The maximum count and range are limited to keep the page responsive.",
+      "Duplicate prevention is exact only within a single generation run.",
+      "The tool does not save previous draws or provide a history."
+    ],
+    "privacy": "The numbers you request and the results that appear stay inside your browser tab. Nothing is uploaded or recorded by ToolNova."
+  }
+}

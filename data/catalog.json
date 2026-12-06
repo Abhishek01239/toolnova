@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "mass-converter",
+    "factory": "unit-converter",
+    "category": "Unit Converter",
+    "keywords": ["mass converter", "kg to lb", "grams to ounces", "weight converter", "pounds to kilograms"],
+    "blurb": "Convert mass and weight between kilograms, grams, pounds, ounces, stones and more with exact factors.",
+    "params": { "title": "Mass Converter", "h1": "Mass Converter — kg, g, lb, oz, st", "kind": "mass", "sampleValue": 1 },
+    "popularity": 72
+  },
+  {
+    "id": "data-converter",
+    "factory": "unit-converter",
+    "category": "Unit Converter",
+    "keywords": ["data converter", "bytes to mb", "kb to gb", "file size converter", "bits to bytes"],
+    "blurb": "Convert digital data sizes between bits, bytes, kilobytes, megabytes, gigabytes and terabytes accurately.",
+    "params": { "title": "Data Converter", "h1": "Data Converter — B, KB, MB, GB, TB", "kind": "data", "sampleValue": 1024 },
+    "popularity": 78
+  },
+  {
+    "id": "random-password-generator",
+    "factory": "random-generator",
+    "category": "Generators",
+    "keywords": ["random password generator", "strong password", "secure password generator", "password maker"],
+    "blurb": "Generate strong, customizable random passwords with length control and character set options.",
+    "params": { "title": "Random Password Generator", "h1": "Random Password Generator — strong & custom", "generator": "random-password", "outputLabel": "Your password" },
+    "popularity": 85
+  },
+  {
+    "id": "lottery-pick",
+    "factory": "random-generator",
+    "category": "Generators",
+    "keywords": ["lottery number generator", "random lottery pick", "lucky numbers", "raffle number generator"],
+    "blurb": "Generate random lottery or raffle numbers within a chosen range, with or without duplicates.",
+    "params": { "title": "Lottery Pick Generator", "h1": "Lottery Pick Generator — random numbers", "generator": "lottery-pick", "outputLabel": "Your numbers" },
+    "popularity": 60
+  }
+]
