@@ -1,0 +1,86 @@
+{
+  "camel-case-converter": {
+    "overview": [
+      "The camel case converter takes ordinary text and turns it into camelCase, the style commonly used for variable and function names in JavaScript, Java and other languages. It lowercases the first word, capitalizes the first letter of every following word, and removes spaces, hyphens and underscores.",
+      "Developers and writers reach for this tool when pasting a human-readable title or phrase into code, renaming a CSS class, or cleaning up inconsistent naming. Manual conversion is slow and error-prone once the text contains punctuation or mixed separators.",
+      "All processing stays inside the browser. No text is uploaded or stored."
+    ],
+    "useCases": [
+      "Turning a blog post title into a camelCase JavaScript variable name.",
+      "Converting a list of product features into consistent camelCase keys for a configuration object.",
+      "Cleaning up pasted text that uses spaces or hyphens before using it in code.",
+      "Generating camelCase identifiers while writing or refactoring source files."
+    ],
+    "workedExample": "Paste the phrase \"user profile settings page\" into the input box and click the camelCase button. The tool returns \"userProfileSettingsPage\". Entering \"background-color\" produces \"backgroundColor\", and \"API_KEY_VALUE\" becomes \"apiKeyValue\". The result appears instantly and can be copied with one click.",
+    "limits": [
+      "Only the single camelCase transform is offered; other case styles require their own tools.",
+      "Very long inputs are accepted, but extremely large pastes may slow the page on low-end devices.",
+      "Non-letter characters that are not word separators are preserved or removed according to the transform rules.",
+      "The converter does not check whether the resulting name is a valid identifier in a specific language."
+    ],
+    "privacy": "Every character you paste remains in your browser tab. ToolNova never receives, stores or transmits the text you convert."
+  },
+  "snake-case-converter": {
+    "overview": [
+      "The snake case converter changes any text into snake_case by lowercasing every word and joining the words with underscores. This style is standard for database columns, Python variables, environment variables and many configuration files.",
+      "It is useful whenever a human-readable label needs to become a machine-friendly identifier without spaces or mixed capitalization. The conversion is deterministic and instant.",
+      "Nothing leaves the browser."
+    ],
+    "useCases": [
+      "Creating a database column name from a form label such as \"First Name\".",
+      "Converting a list of feature flags into consistent snake_case keys.",
+      "Preparing environment-variable names from descriptive phrases.",
+      "Normalizing mixed text before using it in Python or Ruby code."
+    ],
+    "workedExample": "Type \"User Profile Settings\" and click the snake_case button. The output is \"user_profile_settings\". The input \"background-color\" becomes \"background_color\", and \"API Key Value\" becomes \"api_key_value\". Switching the units or regenerating is not needed; the transform is pure and reversible in spirit with the other case tools.",
+    "limits": [
+      "Only snake_case is produced; camelCase, kebab-case and others are separate tools.",
+      "Leading or trailing underscores are not added unless the original text already contained them as separators.",
+      "Very large texts are supported, but browser memory limits still apply.",
+      "The tool does not validate that the result is a legal identifier in any particular language."
+    ],
+    "privacy": "The text you convert never leaves your device. ToolNova does not see, store or transmit any of the content."
+  },
+  "kebab-case-converter": {
+    "overview": [
+      "The kebab case converter turns text into kebab-case by lowercasing words and joining them with hyphens. This format is widely used for URL slugs, CSS class names, HTML ids and file names.",
+      "Writers, developers and marketers use it to produce clean, readable identifiers from titles or phrases. The result is consistent and free of spaces or mixed case.",
+      "Conversion happens entirely in the browser."
+    ],
+    "useCases": [
+      "Generating a URL slug from a blog post or page title.",
+      "Creating a CSS class name from a descriptive label.",
+      "Turning a product name into a kebab-case file or component name.",
+      "Preparing consistent hyphenated identifiers for documentation or configuration."
+    ],
+    "workedExample": "Enter \"User Profile Settings Page\" and click the kebab-case button. The tool returns \"user-profile-settings-page\". The phrase \"Background Color\" becomes \"background-color\", and \"API_KEY\" becomes \"api-key\". The output is ready to copy and paste into a URL or stylesheet.",
+    "limits": [
+      "Only kebab-case is generated; other case styles live on their own pages.",
+      "Special characters that are not word separators may be stripped or left according to the transform rules.",
+      "Extremely long inputs are accepted but may affect responsiveness on slower devices.",
+      "The converter does not check URL safety or CSS validity beyond the basic case conversion."
+    ],
+    "privacy": "All text stays inside your browser. No content is sent to ToolNova or any other server."
+  },
+  "coin-flip": {
+    "overview": [
+      "The coin flip tool simulates a fair coin toss using the browser’s random number generator. You can flip once or many times and see the heads or tails outcome immediately.",
+      "It is handy for quick decisions, classroom demonstrations, board-game tie-breakers or simply settling a friendly argument. Because the randomness is local, the result is available even offline.",
+      "Each flip is independent and statistically balanced for casual use."
+    ],
+    "useCases": [
+      "Settling a simple yes-or-no decision between two options.",
+      "Choosing who goes first in a game or meeting.",
+      "Demonstrating basic probability in a classroom or tutorial.",
+      "Generating a sequence of random heads and tails for a quick experiment."
+    ],
+    "workedExample": "Set the number of flips to 1 and click the action button. The tool returns either \"Heads\" or \"Tails\". Changing the count to 5 produces a short list such as Heads, Tails, Heads, Heads, Tails together with a summary of how many heads and tails appeared. Running it again yields a different sequence, confirming that each flip is independent.",
+    "limits": [
+      "Uses the browser’s built-in random source; results are not suitable for high-stakes or regulated draws.",
+      "The maximum number of flips in one go is limited to keep the page responsive.",
+      "Previous flips are not saved; each generation starts fresh.",
+      "The tool does not offer biased coins or custom probabilities."
+    ],
+    "privacy": "The number of flips you request and the results that appear stay entirely inside your browser. Nothing is uploaded or recorded by ToolNova."
+  }
+}

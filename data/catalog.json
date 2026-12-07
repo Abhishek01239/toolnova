@@ -34,5 +34,41 @@
     "blurb": "Generate random lottery or raffle numbers within a chosen range, with or without duplicates.",
     "params": { "title": "Lottery Pick Generator", "h1": "Lottery Pick Generator — random numbers", "generator": "lottery-pick", "outputLabel": "Your numbers" },
     "popularity": 60
+  },
+  {
+    "id": "camel-case-converter",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": ["camel case converter", "to camelcase", "camelcase", "convert to camel case", "camel case text"],
+    "blurb": "Convert any text into camelCase by capitalizing each word after the first and removing spaces or separators.",
+    "params": { "title": "Camel Case Converter", "h1": "Camel Case Converter — text to camelCase", "transforms": ["camel-case"], "rows": 8 },
+    "popularity": 75
+  },
+  {
+    "id": "snake-case-converter",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": ["snake case converter", "to snake_case", "snake case", "underscore case converter"],
+    "blurb": "Turn any phrase or title into snake_case by lowercasing words and joining them with underscores.",
+    "params": { "title": "Snake Case Converter", "h1": "Snake Case Converter — text to snake_case", "transforms": ["snake-case"], "rows": 8 },
+    "popularity": 73
+  },
+  {
+    "id": "kebab-case-converter",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": ["kebab case converter", "to kebab-case", "kebab case", "hyphen case converter", "slug case"],
+    "blurb": "Convert text into kebab-case by lowercasing words and joining them with hyphens, ideal for URLs and CSS.",
+    "params": { "title": "Kebab Case Converter", "h1": "Kebab Case Converter — text to kebab-case", "transforms": ["kebab-case"], "rows": 8 },
+    "popularity": 71
+  },
+  {
+    "id": "coin-flip",
+    "factory": "random-generator",
+    "category": "Generators",
+    "keywords": ["coin flip", "flip a coin", "heads or tails", "random coin toss", "virtual coin"],
+    "blurb": "Flip a fair virtual coin as many times as you need and see the heads or tails result instantly.",
+    "params": { "title": "Coin Flip", "h1": "Coin Flip — heads or tails", "generator": "coin", "outputLabel": "Result" },
+    "popularity": 68
   }
 ]
