@@ -1,1 +1,56 @@
-PLACEHOLDER
+{
+  "id": "unicode-escape-converter",
+  "title": "Unicode Escape Converter",
+  "h1": "Encode and Decode Unicode Escapes",
+  "seoTitle": "Unicode Escape Converter — \\uXXXX Encoder/Decoder | ToolNova",
+  "description": "Convert text to Unicode escape sequences (\\uXXXX) or decode them back to readable characters. Free, private and runs entirely in your browser.",
+  "intro": "Turn ordinary text into \\uXXXX escapes or reverse the process. Useful for debugging, JSON, Java, JavaScript and configuration files. Everything stays on your device.",
+  "blurb": "Encode text as Unicode escapes or decode \\uXXXX sequences back to characters.",
+  "keywords": ["unicode escape", "unicode encoder", "\\uXXXX", "unescape unicode", "js unicode escape"],
+  "category": "Encoding",
+  "added": "2026-12-08",
+  "popularity": 74,
+  "ui": {
+    "controls": [
+      {
+        "type": "textarea",
+        "id": "input",
+        "label": "Input",
+        "rows": 10,
+        "placeholder": "Type or paste text or \\uXXXX escapes here"
+      }
+    ],
+    "actions": [
+      {"id": "encode", "label": "Encode to \\uXXXX", "primary": true},
+      {"id": "decode", "label": "Decode from \\uXXXX"}
+    ],
+    "outputs": [
+      {"type": "textarea", "id": "output", "label": "Output", "rows": 10}
+    ]
+  },
+  "howItWorks": [
+    "Paste plain text or a string containing \\uXXXX escapes into the input box.",
+    "Click Encode to turn every character into its four-digit Unicode escape, or Decode to turn escapes back into characters.",
+    "The result appears instantly. Copy it with the button next to the output.",
+    "All work happens in your browser — nothing is uploaded."
+  ],
+  "examples": [
+    "Encoding \"Café\" produces \"\\u0043\\u0061\\u0066\\u00e9\".",
+    "Decoding \"\\u0048\\u0065\\u006c\\u006c\\u006f\" returns \"Hello\".",
+    "Mixed input with both normal text and escapes is handled correctly."
+  ],
+  "faq": [
+    {
+      "q": "Does it handle characters outside the Basic Multilingual Plane?",
+      "a": "Yes. Characters that need surrogate pairs are encoded as two \\uXXXX sequences, matching JavaScript and JSON behaviour."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Encoding and decoding run entirely in your browser using JavaScript."
+    },
+    {
+      "q": "What if the escapes are malformed?",
+      "a": "The decoder reports an error and leaves the output empty so you can correct the input."
+    }
+  ]
+}

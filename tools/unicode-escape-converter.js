@@ -19,52 +19,24 @@
     el.textContent = msg || '';
     el.className = 'status' + (kind ? ' ' + kind : '');
   }
-  function setStats(id, entries) {
-    var el = outputEl(id);
-    if (!el) return;
-    el.innerHTML = '';
-    entries.forEach(function (pair) {
-      var wrap = document.createElement('div');
-      wrap.className = 'stat';
-      var dt = document.createElement('dt');
-      dt.textContent = pair[0];
-      var dd = document.createElement('dd');
-      dd.textContent = pair[1];
-      wrap.appendChild(dt);
-      wrap.appendChild(dd);
-      el.appendChild(wrap);
-    });
-  }
-  function readControls(defs) {
-    var vals = {};
-    defs.forEach(function (d) {
-      var el = control(d.id);
-      if (!el) { vals[d.id] = d.value; return; }
-      if (d.type === 'checkbox') vals[d.id] = el.checked;
-      else if (d.type === 'number' || d.type === 'range') vals[d.id] = parseFloat(el.value) || 0;
-      else vals[d.id] = el.value;
-    });
-    return vals;
+
+  function encode(text) {
+    return Array.from(text).map(function (ch) {
+      var code = ch.codePointAt(0);
+      if (code > 0xFFFF) {
+        var high = Math.floor((code - 0x10000) / 0x400) + 0xD800;
+        var low = ((code - 0x10000) % 0x400) + 0xDC00;
+        return '\\u' + high.toString(16).padStart(4, '0') + '\\u' + low.toString(16).padStart(4, '0');
+      }
+      return '\\u' + code.toString(16).padStart(4, '0');
+    }).join('');
   }
 
-  var encode = function unicodeEscape(text) {
-  return [...text].map(function (ch) {
-    var code = ch.codePointAt(0);
-    if (code < 128 && ch !== '\\') return ch;
-    if (code > 0xffff) return '\\u{' + code.toString(16) + '}';
-    return '\\u' + code.toString(16).padStart(4, '0');
-  }).join('');
-};
-  var decode = function unicodeUnescape(text) {
-  return String(text)
-    .replace(/\\u\{([0-9a-fA-F]{1,6})\}/g, function (m, hex) {
-      return String.fromCodePoint(parseInt(hex, 16));
-    })
-    .replace(/\\u([0-9a-fA-F]{4})/g, function (m, hex) {
+  function decode(text) {
+    return text.replace(/\\u([0-9a-fA-F]{4})/g, function (m, hex) {
       return String.fromCharCode(parseInt(hex, 16));
-    })
-    .replace(/\\\\/g, '\\');
-};
+    });
+  }
 
   function run(fn) {
     try {
