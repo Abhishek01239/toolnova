@@ -1,0 +1,66 @@
+{
+  "id": "random-mac-generator",
+  "title": "Random MAC Address Generator",
+  "h1": "Generate Random MAC Addresses",
+  "seoTitle": "Random MAC Address Generator — Free Online | ToolNova",
+  "description": "Generate one or more random, locally administered MAC addresses in standard colon or hyphen format. Private and runs in your browser.",
+  "intro": "Create realistic-looking MAC addresses for testing, documentation or virtual machines. Each address is randomly generated on your device.",
+  "blurb": "Generate random MAC addresses for testing and development.",
+  "keywords": ["mac address generator", "random mac", "generate mac address", "locally administered mac"],
+  "category": "Generators",
+  "added": "2026-12-08",
+  "popularity": 68,
+  "ui": {
+    "controls": [
+      {
+        "type": "number",
+        "id": "count",
+        "label": "How many",
+        "value": 5,
+        "min": 1,
+        "max": 50
+      },
+      {
+        "type": "select",
+        "id": "separator",
+        "label": "Separator",
+        "value": ":",
+        "options": [
+          {"value": ":", "label": "Colon (AA:BB:CC:DD:EE:FF)"},
+          {"value": "-", "label": "Hyphen (AA-BB-CC-DD-EE-FF)"}
+        ]
+      }
+    ],
+    "actions": [
+      {"id": "generate", "label": "Generate", "primary": true}
+    ],
+    "outputs": [
+      {"type": "textarea", "id": "output", "label": "MAC addresses", "rows": 8}
+    ]
+  },
+  "howItWorks": [
+    "Choose how many addresses you need and the preferred separator.",
+    "Click Generate. Random locally-administered unicast MAC addresses appear instantly.",
+    "Copy the list. Generate again for a fresh set.",
+    "All randomness comes from your browser; nothing is sent to a server."
+  ],
+  "examples": [
+    "Five colon-separated addresses such as 02:1A:4F:8C:3E:91.",
+    "The same count with hyphens produces 02-1A-4F-8C-3E-91 style.",
+    "Each run produces a completely new set."
+  ],
+  "faq": [
+    {
+      "q": "Are these real manufacturer addresses?",
+      "a": "No. They are randomly generated and marked as locally administered so they will not collide with real hardware OUI prefixes."
+    },
+    {
+      "q": "Is anything uploaded?",
+      "a": "No. Generation happens entirely in your browser."
+    },
+    {
+      "q": "Can I use them for production hardware?",
+      "a": "Only for testing or virtual interfaces. Do not assign random MACs to physical network equipment that expects unique hardware addresses."
+    }
+  ]
+}
