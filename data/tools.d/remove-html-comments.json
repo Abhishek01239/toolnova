@@ -1,0 +1,55 @@
+{
+  "id": "remove-html-comments",
+  "title": "Remove HTML Comments",
+  "h1": "Strip HTML and XML Comments",
+  "seoTitle": "Remove HTML Comments Online — Free & Private | ToolNova",
+  "description": "Remove all HTML and XML comments (<!-- ... -->) from a snippet while leaving the rest of the markup intact. Runs privately in your browser.",
+  "intro": "Paste HTML, XML or a template and strip every comment. Useful for cleaning copied source, reducing payload size or preparing markup for further processing.",
+  "blurb": "Delete <!-- comments --> from HTML or XML while keeping the rest of the markup.",
+  "keywords": ["remove html comments", "strip html comments", "delete xml comments", "html comment remover"],
+  "category": "Text",
+  "added": "2026-12-08",
+  "popularity": 70,
+  "ui": {
+    "controls": [
+      {
+        "type": "textarea",
+        "id": "input",
+        "label": "HTML or XML",
+        "rows": 12,
+        "placeholder": "Paste markup containing <!-- comments --> here"
+      }
+    ],
+    "actions": [
+      {"id": "remove", "label": "Remove comments", "primary": true}
+    ],
+    "outputs": [
+      {"type": "textarea", "id": "output", "label": "Cleaned markup", "rows": 12}
+    ]
+  },
+  "howItWorks": [
+    "Paste your HTML, XML or template into the input box.",
+    "Click Remove comments. Every <!-- ... --> block is deleted.",
+    "The remaining markup appears in the output box, ready to copy.",
+    "Processing is local; your source never leaves the browser."
+  ],
+  "examples": [
+    "<!-- header --> <h1>Title</h1> becomes <h1>Title</h1>.",
+    "Multi-line comments spanning several lines are fully removed.",
+    "Nested or adjacent comments are handled cleanly."
+  ],
+  "faq": [
+    {
+      "q": "Does it remove comments inside <script> or <style>?",
+      "a": "Yes. The tool removes every occurrence of the HTML/XML comment syntax regardless of surrounding context."
+    },
+    {
+      "q": "Will it break the markup?",
+      "a": "It only deletes comment blocks. Tags, attributes and text content stay exactly as they were."
+    },
+    {
+      "q": "Is anything uploaded?",
+      "a": "No. The entire operation runs in your browser."
+    }
+  ]
+}
