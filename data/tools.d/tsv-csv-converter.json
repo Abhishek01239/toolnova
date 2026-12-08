@@ -1,0 +1,56 @@
+{
+  "id": "tsv-csv-converter",
+  "title": "TSV ↔ CSV Converter",
+  "h1": "Convert Between TSV and CSV",
+  "seoTitle": "TSV to CSV and CSV to TSV Converter | ToolNova",
+  "description": "Convert tab-separated values (TSV) to comma-separated values (CSV) or the reverse. Free, private and runs in your browser.",
+  "intro": "Paste TSV or CSV data and switch formats instantly. Handles quoted fields that contain the delimiter so the conversion stays accurate.",
+  "blurb": "Switch data between tab-separated and comma-separated formats.",
+  "keywords": ["tsv to csv", "csv to tsv", "tab to comma", "convert tsv", "convert csv"],
+  "category": "Data",
+  "added": "2026-12-08",
+  "popularity": 72,
+  "ui": {
+    "controls": [
+      {
+        "type": "textarea",
+        "id": "input",
+        "label": "Input data",
+        "rows": 10,
+        "placeholder": "Paste TSV or CSV here"
+      }
+    ],
+    "actions": [
+      {"id": "to-csv", "label": "TSV → CSV", "primary": true},
+      {"id": "to-tsv", "label": "CSV → TSV"}
+    ],
+    "outputs": [
+      {"type": "textarea", "id": "output", "label": "Converted data", "rows": 10}
+    ]
+  },
+  "howItWorks": [
+    "Paste your TSV or CSV into the input box.",
+    "Click the matching conversion button.",
+    "The tool correctly handles quoted fields that contain commas or tabs.",
+    "Copy the result. Everything runs locally in your browser."
+  ],
+  "examples": [
+    "Name\\tAge\\tCity becomes Name,Age,City (with proper quoting if needed).",
+    "A CSV field containing a comma is quoted when converting the other way.",
+    "Empty fields and trailing delimiters are preserved."
+  ],
+  "faq": [
+    {
+      "q": "Does it handle quoted fields?",
+      "a": "Yes. Fields wrapped in double quotes are parsed correctly, including escaped quotes inside them."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Conversion happens entirely in your browser."
+    },
+    {
+      "q": "What about multi-line fields?",
+      "a": "Standard quoted multi-line fields are supported."
+    }
+  ]
+}
