@@ -1,0 +1,55 @@
+{
+  "id": "json-minifier",
+  "title": "JSON Minifier",
+  "h1": "Minify JSON — Remove Whitespace",
+  "seoTitle": "JSON Minifier — Compress JSON Online Free | ToolNova",
+  "description": "Minify JSON by removing all unnecessary whitespace and newlines. Free, private and runs entirely in your browser.",
+  "intro": "Paste formatted JSON and get a single-line compact version. Ideal for reducing payload size before sending data or embedding in code.",
+  "blurb": "Strip whitespace from JSON to produce a compact, minified string.",
+  "keywords": ["json minifier", "minify json", "compress json", "json compressor", "pretty json to minified"],
+  "category": "Developer",
+  "added": "2026-12-08",
+  "popularity": 76,
+  "ui": {
+    "controls": [
+      {
+        "type": "textarea",
+        "id": "input",
+        "label": "JSON to minify",
+        "rows": 12,
+        "placeholder": "Paste pretty-printed JSON here"
+      }
+    ],
+    "actions": [
+      {"id": "minify", "label": "Minify JSON", "primary": true}
+    ],
+    "outputs": [
+      {"type": "textarea", "id": "output", "label": "Minified JSON", "rows": 6}
+    ]
+  },
+  "howItWorks": [
+    "Paste valid JSON into the input box.",
+    "Click Minify JSON. All insignificant whitespace is removed.",
+    "The compact result appears instantly and can be copied.",
+    "Invalid JSON is rejected with a clear error message. Nothing leaves your browser."
+  ],
+  "examples": [
+    "{\n  \"name\": \"Ada\",\n  \"age\": 36\n} becomes {\"name\":\"Ada\",\"age\":36}.",
+    "Arrays and nested objects are fully compacted.",
+    "Numbers, booleans, null and strings are preserved exactly."
+  ],
+  "faq": [
+    {
+      "q": "Does it validate the JSON?",
+      "a": "Yes. The tool parses the input first. If the JSON is invalid it shows an error instead of producing broken output."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Minification happens entirely in your browser using the built-in JSON parser."
+    },
+    {
+      "q": "Can it handle large files?",
+      "a": "Yes, within normal browser memory limits. Extremely large documents may be slower."
+    }
+  ]
+}

@@ -19,39 +19,26 @@
     el.textContent = msg || '';
     el.className = 'status' + (kind ? ' ' + kind : '');
   }
-  function setStats(id, entries) {
-    var el = outputEl(id);
-    if (!el) return;
-    el.innerHTML = '';
-    entries.forEach(function (pair) {
-      var wrap = document.createElement('div');
-      wrap.className = 'stat';
-      var dt = document.createElement('dt');
-      dt.textContent = pair[0];
-      var dd = document.createElement('dd');
-      dd.textContent = pair[1];
-      wrap.appendChild(dt);
-      wrap.appendChild(dd);
-      el.appendChild(wrap);
-    });
+
+  function minify(text) {
+    var parsed = JSON.parse(text);
+    return JSON.stringify(parsed);
   }
 
-
-  function minify() {
-    var raw = control('input').value;
-    if (!raw.trim()) { status('Paste JSON to minify.', 'err'); return; }
-    var data;
-    try { data = JSON.parse(raw); }
-    catch (e) { status('Invalid JSON: ' + e.message, 'err'); return; }
-    var out = JSON.stringify(data);
-    setOutput('result', out);
-    setStats('summary', [
-      ['Original characters', String(raw.length)],
-      ['Minified characters', String(out.length)],
-      ['Saved', String(Math.max(0, raw.length - out.length))]
-    ]);
-    status('Minified JSON.', 'ok');
-  }
-  onAction('minify', minify);
-
+  onAction('minify', function () {
+    try {
+      var before = control('input').value;
+      if (!before.trim()) {
+        setOutput('output', '');
+        status('Paste some JSON first.', 'error');
+        return;
+      }
+      var result = minify(before);
+      setOutput('output', result);
+      status('Minified — reduced from ' + before.length + ' to ' + result.length + ' characters.', 'ok');
+    } catch (err) {
+      setOutput('output', '');
+      status('Invalid JSON: ' + (err.message || 'could not parse'), 'error');
+    }
+  });
 })();
