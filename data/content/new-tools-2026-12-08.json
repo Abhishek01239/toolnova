@@ -1,1 +1,97 @@
-PLACEHOLDER
+{
+  "unicode-escape-converter": {
+    "overview": [
+      "The Unicode Escape Converter turns ordinary text into sequences of the form \\uXXXX or the reverse. This format appears in JavaScript source, JSON strings, Java properties and many configuration files when a character cannot be written literally or when the author wants to make every code point explicit.",
+      "Developers use it when debugging string literals, when moving text between systems that have different default encodings, or when they need to inspect exactly which characters are present in a value that looks correct on screen but behaves unexpectedly. Because the conversion is pure and local, it is safe for passwords, tokens or any other sensitive text."
+    ],
+    "useCases": [
+      "Inspecting the exact code points inside a string that contains emoji, accented letters or invisible characters.",
+      "Preparing a literal that must be pasted into a JavaScript or Java source file without relying on the file's encoding.",
+      "Decoding an escaped string copied from a log, a stack trace or a configuration file so it becomes readable again.",
+      "Verifying that a library or API is emitting the expected Unicode escapes."
+    ],
+    "workedExample": "Type Café into the input and click Encode. The tool returns \\u0043\\u0061\\u0066\\u00e9. Pasting that exact sequence back and clicking Decode restores the original Café. Encoding the emoji 😀 produces a pair of surrogate escapes, matching the behaviour of JSON.stringify and JavaScript string literals. The conversion is instant and reversible for any valid input.",
+    "limits": [
+      "Only the \\uXXXX form is supported. The longer \\UXXXXXXXX form used by some other languages is not recognised.",
+      "Malformed escapes (wrong length or non-hex digits) cause the decoder to stop and report an error rather than produce a partial result.",
+      "Very large inputs are accepted but may temporarily use more memory while the new string is built."
+    ],
+    "privacy": "Every character stays inside your browser tab. ToolNova never receives, stores or transmits the text you encode or decode."
+  },
+  "remove-html-comments": {
+    "overview": [
+      "Remove HTML Comments deletes every occurrence of the HTML/XML comment syntax <!-- ... --> from a block of markup. The rest of the document — tags, attributes, text content and whitespace — is left unchanged. This is useful when you have copied source from a page, an email template or a build artefact and want to strip the explanatory comments before further processing.",
+      "Comments can appear anywhere, including inside <script> and <style> blocks or spanning many lines. The tool treats the entire input as a flat string and removes every matching comment block, so the result is ready to paste into a minifier, a diff tool or a code review."
+    ],
+    "useCases": [
+      "Cleaning a copied HTML snippet before pasting it into a document or a word counter.",
+      "Reducing the size of a template that contains large blocks of developer notes.",
+      "Preparing markup for a diff so that comment-only changes do not obscure real edits.",
+      "Removing comments from XML configuration files that will be processed by a tool that does not ignore them."
+    ],
+    "workedExample": "Paste the fragment <!-- navigation --> <nav><a href=\"/\">Home</a></nav> <!-- end nav --> and click Remove comments. The output is <nav><a href=\"/\">Home</a></nav> with the two comments gone and the tags left intact. A multi-line comment that begins on one line and ends several lines later is also fully removed, including the newlines that were inside it.",
+    "limits": [
+      "Only the standard HTML/XML comment syntax is recognised. Conditional comments or proprietary comment styles are left untouched.",
+      "The tool does not parse or validate the surrounding markup; it only deletes comment blocks.",
+      "Extremely large documents are accepted but may be slower to process on low-memory devices."
+    ],
+    "privacy": "The markup you paste remains entirely in your browser. No content is sent to ToolNova or any other server."
+  },
+  "json-minifier": {
+    "overview": [
+      "The JSON Minifier removes all insignificant whitespace from a JSON document, producing a single-line compact form. Pretty-printed JSON is easy for humans to read but wastes bytes when the data is transmitted or stored. Minifying it is a common step before embedding a configuration object, sending an API payload or reducing the size of a static file.",
+      "The tool first parses the input with the browser's built-in JSON parser. Only valid JSON is accepted; any syntax error is reported immediately so you do not accidentally ship a broken document. The output is the canonical compact representation produced by JSON.stringify."
+    ],
+    "useCases": [
+      "Preparing a configuration object for inclusion in a JavaScript file or an HTML data attribute.",
+      "Reducing the size of a JSON payload before it is sent over the network.",
+      "Cleaning up a pretty-printed response so it can be compared or hashed.",
+      "Embedding a small JSON document inside a larger string without extra newlines."
+    ],
+    "workedExample": "Paste a pretty-printed object containing a name and an age, then click Minify JSON. The tool returns a single line such as {\"name\":\"Ada\",\"age\":36} with all spaces and line breaks removed. Arrays, nested objects, numbers, booleans and null values are preserved exactly. If the input contains a trailing comma or a missing quote the tool shows a clear error instead of producing output.",
+    "limits": [
+      "Only valid JSON is accepted. Comments, trailing commas and other non-standard extensions are rejected.",
+      "The tool does not reorder keys or change number formatting beyond what JSON.stringify produces.",
+      "Very large documents are supported but may temporarily use more memory while the parsed object is held."
+    ],
+    "privacy": "Parsing and stringification happen entirely in your browser. The JSON you paste is never uploaded or stored by ToolNova."
+  },
+  "random-mac-generator": {
+    "overview": [
+      "The Random MAC Address Generator produces one or more media-access-control addresses that look realistic but are not tied to any real hardware manufacturer. Each address is marked as locally administered and unicast, which is the conventional way to create virtual or test addresses that will not collide with genuine OUI prefixes registered with the IEEE.",
+      "Developers, network engineers and documentation writers use it when they need placeholder addresses for configuration examples, virtual machines, unit tests or diagrams. Because the generation is local and uses the browser's random source, each run yields a fresh set."
+    ],
+    "useCases": [
+      "Creating example MAC addresses for network-configuration documentation or tutorials.",
+      "Supplying unique addresses to virtual machines or containers during local testing.",
+      "Filling a test fixture or mock data set with plausible network identifiers.",
+      "Demonstrating address formats (colon-separated versus hyphen-separated) in a classroom or training setting."
+    ],
+    "workedExample": "Set the count to five and leave the separator as colon, then click Generate. The tool returns five addresses such as 02:1A:4F:8C:3E:91, each beginning with a byte whose second-least-significant bit is set. Switching the separator to hyphen produces the same style of address with dashes instead of colons. Running the generator again yields an entirely new set, confirming that the values are not cached.",
+    "limits": [
+      "The addresses are randomly generated and are not guaranteed to be unique across the entire internet; they are suitable only for testing and documentation.",
+      "The tool does not register or reserve the addresses with any organisation.",
+      "A maximum of fifty addresses can be generated in one click to keep the page responsive."
+    ],
+    "privacy": "Generation uses only the browser's built-in random number generator. No addresses are sent to a server or stored by ToolNova."
+  },
+  "tsv-csv-converter": {
+    "overview": [
+      "The TSV ↔ CSV Converter switches data between tab-separated values and comma-separated values while correctly handling quoted fields. Spreadsheet programs and many data pipelines use one format or the other; being able to move between them without opening a full spreadsheet is often convenient when you only have a small table or a column extracted from a larger file.",
+      "The parser understands standard quoting rules: a field that contains the delimiter, a quote or a newline is wrapped in double quotes, and quotes inside a field are escaped by doubling them. This keeps the conversion accurate even when the data is not perfectly regular."
+    ],
+    "useCases": [
+      "Turning a tab-separated export from a database or log into a CSV that a spreadsheet or another tool expects.",
+      "Converting a CSV downloaded from a web service into TSV for a Unix pipeline that prefers tabs.",
+      "Cleaning a small table copied from a web page that mixed separators.",
+      "Preparing data for a tool that only accepts one of the two formats."
+    ],
+    "workedExample": "Paste a three-column TSV block containing Name, Age and City, then click TSV → CSV. The tool returns a comma-separated version with the same three columns. If one of the city names contains a comma, that field is automatically quoted so the CSV remains valid. Switching the other direction restores the original tab-separated layout, including any fields that needed quoting.",
+    "limits": [
+      "Only the standard comma and tab delimiters are supported. Custom separators are not offered.",
+      "The tool expects well-formed input. Severely broken quoting can produce unexpected field splits.",
+      "Very large tables are accepted but may be slower to convert on low-memory devices."
+    ],
+    "privacy": "All parsing and serialisation happen in your browser. The table data you paste is never uploaded or retained by ToolNova."
+  }
+}
