@@ -2936,5 +2936,777 @@
       "lucky numbers",
       "raffle number generator"
     ]
+  },
+  {
+    "id": "camel-case-converter",
+    "title": "Camel Case Converter",
+    "h1": "Camel Case Converter — text to camelCase",
+    "intro": "Convert any text into camelCase by capitalizing each word after the first and removing spaces or separators.",
+    "blurb": "Convert any text into camelCase by capitalizing each word after the first and removing spaces or separators.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 8,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "camel-case",
+          "label": "camelCase",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 8
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (camelCase) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the quick brown fox\" → click \"camelCase\" → output \"theQuickBrownFox\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Camel Case Converter do?",
+        "a": "Convert any text into camelCase by capitalizing each word after the first and removing spaces or separators."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Camel Case Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Camel Case Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert any text into camelCase by capitalizing each word after the first and removing spaces or separators. Free, fast and private — runs entirely in your browser wit…",
+    "seoTitle": "Camel Case Converter — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-12-09",
+    "popularity": 75,
+    "keywords": [
+      "camel case converter",
+      "to camelcase",
+      "camelcase",
+      "convert to camel case",
+      "camel case text"
+    ]
+  },
+  {
+    "id": "snake-case-converter",
+    "title": "Snake Case Converter",
+    "h1": "Snake Case Converter — text to snake_case",
+    "intro": "Turn any phrase or title into snake_case by lowercasing words and joining them with underscores. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Turn any phrase or title into snake_case by lowercasing words and joining them with underscores.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 8,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "snake-case",
+          "label": "snake_case",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 8
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (snake_case) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the quick brown fox\" → click \"snake_case\" → output \"the_quick_brown_fox\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Snake Case Converter do?",
+        "a": "Turn any phrase or title into snake_case by lowercasing words and joining them with underscores."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Snake Case Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Snake Case Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Turn any phrase or title into snake_case by lowercasing words and joining them with underscores. Free, fast and private — runs entirely in your browser with no uploads…",
+    "seoTitle": "Snake Case Converter — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-12-09",
+    "popularity": 73,
+    "keywords": [
+      "snake case converter",
+      "to snake_case",
+      "snake case",
+      "underscore case converter"
+    ]
+  },
+  {
+    "id": "kebab-case-converter",
+    "title": "Kebab Case Converter",
+    "h1": "Kebab Case Converter — text to kebab-case",
+    "intro": "Convert text into kebab-case by lowercasing words and joining them with hyphens, ideal for URLs and CSS.",
+    "blurb": "Convert text into kebab-case by lowercasing words and joining them with hyphens, ideal for URLs and CSS.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 8,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "kebab-case",
+          "label": "kebab-case",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 8
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (kebab-case) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the quick brown fox\" → click \"kebab-case\" → output \"the-quick-brown-fox\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Kebab Case Converter do?",
+        "a": "Convert text into kebab-case by lowercasing words and joining them with hyphens, ideal for URLs and CSS."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Kebab Case Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Kebab Case Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert text into kebab-case by lowercasing words and joining them with hyphens, ideal for URLs and CSS. Free, fast and private — runs entirely in your browser with no…",
+    "seoTitle": "Kebab Case Converter — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-12-09",
+    "popularity": 71,
+    "keywords": [
+      "kebab case converter",
+      "to kebab-case",
+      "kebab case",
+      "hyphen case converter",
+      "slug case"
+    ]
+  },
+  {
+    "id": "coin-flip",
+    "title": "Coin Flip",
+    "h1": "Coin Flip — heads or tails",
+    "intro": "Flip a fair virtual coin as many times as you need and see the heads or tails result instantly. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Flip a fair virtual coin as many times as you need and see the heads or tails result instantly.",
+    "ui": {
+      "controls": [
+        {
+          "type": "number",
+          "id": "count",
+          "label": "How many flips?",
+          "value": 1,
+          "min": 1,
+          "max": 10,
+          "step": 1
+        }
+      ],
+      "actions": [
+        {
+          "id": "generate",
+          "label": "Flip the coin",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "pre",
+          "id": "result",
+          "label": "Result"
+        }
+      ]
+    },
+    "howItWorks": [
+      "Adjust the options, then press the button — each press produces a fresh random result.",
+      "Results come from your browser’s built-in random number generator; nothing is stored or transmitted.",
+      "Press the button as many times as you like — every click is a new, independent draw.",
+      "The tool runs entirely on your device and keeps working offline once loaded."
+    ],
+    "examples": [
+      "Flip once for a quick heads-or-tails decision, or 10 times to see the spread.",
+      "Every button press produces fresh, independent results — nothing is stored between clicks."
+    ],
+    "faq": [
+      {
+        "q": "What does the Coin Flip do?",
+        "a": "Flip a fair virtual coin as many times as you need and see the heads or tails result instantly."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Coin Flip runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Coin Flip is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Flip a fair virtual coin as many times as you need and see the heads or tails result instantly. Free, fast and private — runs entirely in your browser with no uploads…",
+    "seoTitle": "Coin Flip — Free Online Tool | ToolNova",
+    "category": "Generators",
+    "added": "2026-12-09",
+    "popularity": 68,
+    "keywords": [
+      "coin flip",
+      "flip a coin",
+      "heads or tails",
+      "random coin toss",
+      "virtual coin"
+    ]
+  },
+  {
+    "id": "length-converter",
+    "title": "Length Converter",
+    "h1": "Length Converter — m, ft, in, km, mi",
+    "intro": "Convert length and distance between meters, feet, inches, kilometers, miles, yards and more. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Convert length and distance between meters, feet, inches, kilometers, miles, yards and more.",
+    "ui": {
+      "controls": [
+        {
+          "type": "number",
+          "id": "value",
+          "label": "Value",
+          "value": 1,
+          "step": "any",
+          "inputmode": "decimal"
+        },
+        {
+          "type": "select",
+          "id": "from",
+          "label": "From",
+          "options": [
+            {
+              "value": "Meter (m)",
+              "label": "Meter (m)"
+            },
+            {
+              "value": "Kilometer (km)",
+              "label": "Kilometer (km)"
+            },
+            {
+              "value": "Centimeter (cm)",
+              "label": "Centimeter (cm)"
+            },
+            {
+              "value": "Millimeter (mm)",
+              "label": "Millimeter (mm)"
+            },
+            {
+              "value": "Micrometer (µm)",
+              "label": "Micrometer (µm)"
+            },
+            {
+              "value": "Mile (mi)",
+              "label": "Mile (mi)"
+            },
+            {
+              "value": "Yard (yd)",
+              "label": "Yard (yd)"
+            },
+            {
+              "value": "Foot (ft)",
+              "label": "Foot (ft)"
+            },
+            {
+              "value": "Inch (in)",
+              "label": "Inch (in)"
+            },
+            {
+              "value": "Nautical mile (nmi)",
+              "label": "Nautical mile (nmi)"
+            }
+          ],
+          "value": "Meter (m)"
+        },
+        {
+          "type": "select",
+          "id": "to",
+          "label": "To",
+          "options": [
+            {
+              "value": "Meter (m)",
+              "label": "Meter (m)"
+            },
+            {
+              "value": "Kilometer (km)",
+              "label": "Kilometer (km)"
+            },
+            {
+              "value": "Centimeter (cm)",
+              "label": "Centimeter (cm)"
+            },
+            {
+              "value": "Millimeter (mm)",
+              "label": "Millimeter (mm)"
+            },
+            {
+              "value": "Micrometer (µm)",
+              "label": "Micrometer (µm)"
+            },
+            {
+              "value": "Mile (mi)",
+              "label": "Mile (mi)"
+            },
+            {
+              "value": "Yard (yd)",
+              "label": "Yard (yd)"
+            },
+            {
+              "value": "Foot (ft)",
+              "label": "Foot (ft)"
+            },
+            {
+              "value": "Inch (in)",
+              "label": "Inch (in)"
+            },
+            {
+              "value": "Nautical mile (nmi)",
+              "label": "Nautical mile (nmi)"
+            }
+          ],
+          "value": "Kilometer (km)"
+        }
+      ],
+      "actions": [
+        {
+          "id": "swap",
+          "label": "⇄ Swap units"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "text",
+          "id": "result",
+          "label": "Converted result"
+        }
+      ]
+    },
+    "howItWorks": [
+      "Enter the value you want to convert.",
+      "Pick the unit you are converting from and the unit you want.",
+      "The result updates instantly as you type, together with the exact conversion factor.",
+      "Conversions go through the meter as the exact reference unit, so precision is preserved.",
+      "Everything happens in your browser — no data is sent to any server."
+    ],
+    "examples": [
+      "1 Meter (m) = 0.001 Kilometer (km).",
+      "Quick reference: 1 m = 0.001 km.",
+      "Type a new value or swap the dropdowns — the result recalculates instantly."
+    ],
+    "faq": [
+      {
+        "q": "How do I convert m to km?",
+        "a": "Enter your value, select Meter (m) in the “From” box and Kilometer (km) in the “To” box. For reference, 1 m = 0.001 km."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Length Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Length Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert length and distance between meters, feet, inches, kilometers, miles, yards and more. Free, fast and private — runs entirely in your browser with no uploads or…",
+    "seoTitle": "Length Converter — Free Online Tool | ToolNova",
+    "category": "Unit Converter",
+    "added": "2026-12-09",
+    "popularity": 80,
+    "keywords": [
+      "length converter",
+      "meters to feet",
+      "km to miles",
+      "inches to cm",
+      "distance converter"
+    ]
+  },
+  {
+    "id": "title-case-converter",
+    "title": "Title Case Converter",
+    "h1": "Title Case Converter — text to Title Case",
+    "intro": "Convert any text into Title Case by capitalizing the first letter of each major word. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Convert any text into Title Case by capitalizing the first letter of each major word.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 8,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "title-case",
+          "label": "Title Case",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 8
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Title Case) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"the quick brown fox jumps over the lazy dog\" → click \"Title Case\" → output \"The Quick Brown Fox Jumps Over The Lazy Dog\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Title Case Converter do?",
+        "a": "Convert any text into Title Case by capitalizing the first letter of each major word."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Title Case Converter runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Title Case Converter is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Convert any text into Title Case by capitalizing the first letter of each major word. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Title Case Converter — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-12-09",
+    "popularity": 74,
+    "keywords": [
+      "title case converter",
+      "to title case",
+      "capitalize words",
+      "title case text"
+    ]
+  },
+  {
+    "id": "sort-lines",
+    "title": "Sort Lines",
+    "h1": "Sort Lines — alphabetize text lines",
+    "intro": "Sort the lines of any text alphabetically or reverse-alphabetically in one click. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Sort the lines of any text alphabetically or reverse-alphabetically in one click.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "sort-lines",
+          "label": "Sort lines A → Z",
+          "primary": true
+        },
+        {
+          "id": "sort-lines-reverse",
+          "label": "Sort lines Z → A",
+          "primary": false
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Sort lines A → Z, Sort lines Z → A) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"pear ⏎ apple ⏎ orange ⏎ banana\" → click \"Sort lines A → Z\" → output \"apple ⏎ banana ⏎ orange ⏎ pear\".",
+      "Input \"apple ⏎ pear ⏎ orange ⏎ banana\" → click \"Sort lines Z → A\" → output \"pear ⏎ orange ⏎ banana ⏎ apple\"."
+    ],
+    "faq": [
+      {
+        "q": "What does the Sort Lines do?",
+        "a": "Sort the lines of any text alphabetically or reverse-alphabetically in one click."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Sort Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Sort Lines is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Sort the lines of any text alphabetically or reverse-alphabetically in one click. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Sort Lines — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-12-09",
+    "popularity": 70,
+    "keywords": [
+      "sort lines",
+      "alphabetize lines",
+      "sort text lines",
+      "line sorter"
+    ]
+  },
+  {
+    "id": "random-number-generator",
+    "title": "Random Number Generator",
+    "h1": "Random Number Generator — min to max",
+    "intro": "Generate one or more random integers between a minimum and maximum of your choice. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Generate one or more random integers between a minimum and maximum of your choice.",
+    "ui": {
+      "controls": [
+        {
+          "type": "number",
+          "id": "min",
+          "label": "Minimum",
+          "value": 1,
+          "min": -1000000000,
+          "max": 1000000000
+        },
+        {
+          "type": "number",
+          "id": "max",
+          "label": "Maximum",
+          "value": 100,
+          "min": -1000000000,
+          "max": 1000000000
+        },
+        {
+          "type": "number",
+          "id": "count",
+          "label": "How many?",
+          "value": 1,
+          "min": 1,
+          "max": 20,
+          "step": 1
+        }
+      ],
+      "actions": [
+        {
+          "id": "generate",
+          "label": "Generate random numbers",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "pre",
+          "id": "result",
+          "label": "Your numbers"
+        }
+      ]
+    },
+    "howItWorks": [
+      "Adjust the options, then press the button — each press produces a fresh random result.",
+      "Results come from your browser’s built-in random number generator; nothing is stored or transmitted.",
+      "Press the button as many times as you like — every click is a new, independent draw.",
+      "The tool runs entirely on your device and keeps working offline once loaded."
+    ],
+    "examples": [
+      "Set minimum 1, maximum 6 and count 3 to simulate three six-sided dice.",
+      "Every button press produces fresh, independent results — nothing is stored between clicks."
+    ],
+    "faq": [
+      {
+        "q": "What does the Random Number Generator do?",
+        "a": "Generate one or more random integers between a minimum and maximum of your choice."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Random Number Generator runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Random Number Generator is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Generate one or more random integers between a minimum and maximum of your choice. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "seoTitle": "Random Number Generator — Free Online Tool | ToolNova",
+    "category": "Generators",
+    "added": "2026-12-09",
+    "popularity": 82,
+    "keywords": [
+      "random number generator",
+      "random numbers",
+      "generate random numbers",
+      "rng"
+    ]
+  },
+  {
+    "id": "dedupe-lines",
+    "title": "Dedupe Lines",
+    "h1": "Dedupe Lines — remove duplicate lines",
+    "intro": "Remove duplicate lines from a block of text while preserving the order of first occurrence. Free, fast and private — runs entirely in your browser with no uploads or sign-up.",
+    "blurb": "Remove duplicate lines from a block of text while preserving the order of first occurrence.",
+    "ui": {
+      "controls": [
+        {
+          "type": "textarea",
+          "id": "input",
+          "label": "Your text",
+          "rows": 10,
+          "placeholder": "Type or paste your text here…"
+        }
+      ],
+      "actions": [
+        {
+          "id": "dedupe-lines",
+          "label": "Remove duplicate lines",
+          "primary": true
+        }
+      ],
+      "outputs": [
+        {
+          "type": "textarea",
+          "id": "output",
+          "label": "Result",
+          "rows": 10
+        }
+      ]
+    },
+    "howItWorks": [
+      "Type or paste your text into the input box — there is no practical length limit.",
+      "Click one of the operation buttons (Remove duplicate lines) to transform the text instantly.",
+      "The result appears in the output box; use the Copy button to copy it to your clipboard.",
+      "All processing happens locally in your browser — your text is never uploaded anywhere."
+    ],
+    "examples": [
+      "Input \"apple ⏎ banana ⏎ apple ⏎ cherry ⏎ banana\" → click \"Remove duplicate lines\" → output \"apple ⏎ banana ⏎ cherry\".",
+      "Paste as much text as you like — long lists and whole documents work, not just short samples."
+    ],
+    "faq": [
+      {
+        "q": "What does the Dedupe Lines do?",
+        "a": "Remove duplicate lines from a block of text while preserving the order of first occurrence."
+      },
+      {
+        "q": "Is my text or data uploaded to a server?",
+        "a": "No. The Dedupe Lines runs entirely in your browser using JavaScript — nothing you type or paste is sent anywhere, and everything disappears when you close the tab."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "Yes, completely free with no sign-up, no watermarks and no usage limits. Dedupe Lines is part of a collection of free tools where new tools are added after review."
+      },
+      {
+        "q": "Does it work on phones and tablets?",
+        "a": "Yes. The layout is fully responsive and all processing is done on your device, so it works on any modern phone, tablet or computer — even offline once the page has loaded."
+      }
+    ],
+    "description": "Remove duplicate lines from a block of text while preserving the order of first occurrence. Free, fast and private — runs entirely in your browser with no uploads or s…",
+    "seoTitle": "Dedupe Lines — Free Online Tool | ToolNova",
+    "category": "Text",
+    "added": "2026-12-09",
+    "popularity": 69,
+    "keywords": [
+      "remove duplicate lines",
+      "dedupe lines",
+      "unique lines",
+      "deduplicate text"
+    ]
   }
 ]

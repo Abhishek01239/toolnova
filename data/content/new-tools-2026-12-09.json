@@ -1,0 +1,192 @@
+{
+  "camel-case-converter": {
+    "overview": [
+      "The Camel Case Converter turns any phrase into camelCase by capitalizing the first letter of each word after the first and removing spaces or separators. This naming style is standard in JavaScript, Java and many other languages for variables and function names.",
+      "It handles mixed input cleanly: spaces, underscores, hyphens and already-mixed case are all normalized. The result is ready to paste into source code without further editing."
+    ],
+    "useCases": [
+      "Naming a new variable or function from a descriptive phrase.",
+      "Converting a list of database column names into JavaScript object keys.",
+      "Cleaning up pasted titles for use in code.",
+      "Standardizing identifiers across a project."
+    ],
+    "workedExample": "Type \"the quick brown fox\" and click Convert. The tool returns \"theQuickBrownFox\". The same input with underscores or hyphens produces the identical result. Empty input stays empty and already-camelCase text is left largely unchanged.",
+    "limits": [
+      "Only the first letter of each subsequent word is capitalized; all other letters are lowercased.",
+      "Numbers and special characters other than common separators are preserved as-is.",
+      "Very long inputs are accepted but the result is still a single identifier."
+    ],
+    "privacy": "Conversion happens entirely in your browser. The text you enter is never uploaded or stored."
+  },
+  "snake-case-converter": {
+    "overview": [
+      "The Snake Case Converter changes any text into snake_case by lowercasing every word and joining them with underscores. This style is common in Python, Ruby, database schemas and many configuration files.",
+      "Separators such as spaces, hyphens and camelCase boundaries are all recognized and replaced. The output is consistent and ready for use as a filename, variable or column name."
+    ],
+    "useCases": [
+      "Creating a database column or table name from a human-readable phrase.",
+      "Naming a Python function or variable.",
+      "Generating a filename or URL slug that uses underscores.",
+      "Normalizing mixed-case identifiers."
+    ],
+    "workedExample": "Enter \"The Quick Brown Fox\" and click Convert. The result is \"the_quick_brown_fox\". CamelCase input such as \"theQuickBrownFox\" becomes the same snake_case string. Multiple spaces or mixed separators collapse cleanly.",
+    "limits": [
+      "All letters become lowercase; original capitalization is not preserved.",
+      "Leading and trailing separators are removed.",
+      "Non-letter characters other than common separators are kept."
+    ],
+    "privacy": "Everything runs locally in your browser. No text is sent to any server."
+  },
+  "kebab-case-converter": {
+    "overview": [
+      "The Kebab Case Converter turns text into kebab-case by lowercasing words and joining them with hyphens. This format is widely used for CSS class names, URL slugs and HTML identifiers.",
+      "It recognizes spaces, underscores and camelCase boundaries, producing a clean hyphenated result that is safe for URLs and stylesheets."
+    ],
+    "useCases": [
+      "Creating a CSS class or ID from a descriptive name.",
+      "Generating a URL slug for a blog post or page.",
+      "Naming a file or folder for the web.",
+      "Standardizing identifiers that must be hyphen-separated."
+    ],
+    "workedExample": "Type \"The Quick Brown Fox\" and convert. The tool returns \"the-quick-brown-fox\". Input already containing hyphens or underscores is normalized to the same form. The result can be copied directly into a stylesheet or href.",
+    "limits": [
+      "All characters are lowercased.",
+      "Consecutive separators become a single hyphen.",
+      "Characters that are not letters, numbers or common separators are left unchanged."
+    ],
+    "privacy": "The conversion is performed entirely in your browser. Nothing is uploaded."
+  },
+  "coin-flip": {
+    "overview": [
+      "The Coin Flip tool simulates a fair coin toss and returns heads or tails. You can flip once or many times in a single click. Each flip is independent and uses the browser's random source.",
+      "It is useful for quick decisions, classroom demonstrations, games or any situation where a simple binary random choice is needed."
+    ],
+    "useCases": [
+      "Settling a friendly argument or choosing who goes first.",
+      "Demonstrating probability in a lesson.",
+      "Generating a random yes/no for a game or raffle.",
+      "Creating sample data for testing."
+    ],
+    "workedExample": "Set the count to five and click Flip. The tool returns five independent results such as heads, tails, heads, heads, tails. Running it again produces a new sequence. The long-run proportion of heads and tails approaches 50 percent.",
+    "limits": [
+      "The result is pseudo-random and not suitable for cryptographic or high-stakes decisions.",
+      "A maximum of twenty flips can be requested at once.",
+      "There is no history or statistics beyond the current result."
+    ],
+    "privacy": "Randomness is generated locally. No flips are recorded or sent anywhere."
+  },
+  "length-converter": {
+    "overview": [
+      "The Length Converter translates distances between meters, feet, inches, kilometers, miles, yards, centimeters and millimeters using exact conversion factors. Results update instantly as you type or change units.",
+      "All conversions pass through a precise base unit so rounding error does not accumulate. The tool also shows the exact factor between the selected units."
+    ],
+    "useCases": [
+      "Converting metric measurements to imperial for a recipe or project.",
+      "Checking distances on a map or in a technical drawing.",
+      "Switching between kilometers and miles for travel planning.",
+      "Verifying a measurement copied from another source."
+    ],
+    "workedExample": "Enter 1 in the value field, select meters as From and feet as To. The result is approximately 3.28084 feet. Switching to kilometers and miles for the same value yields about 0.621371 miles. The factor line confirms the exact ratio.",
+    "limits": [
+      "Only the listed units are supported; specialized units such as nautical miles or furlongs are not included.",
+      "Extremely large or small numbers may lose precision due to floating-point limits.",
+      "Negative lengths are accepted mathematically but have no physical meaning."
+    ],
+    "privacy": "All calculations stay in your browser. No measurements are uploaded."
+  },
+  "title-case-converter": {
+    "overview": [
+      "The Title Case Converter capitalizes the first letter of each major word in a phrase while lowercasing the rest. Minor words such as articles and short prepositions remain lowercase unless they are the first or last word.",
+      "The result follows common English title-case conventions used in headlines, book titles and headings."
+    ],
+    "useCases": [
+      "Formatting a headline or blog-post title.",
+      "Cleaning up a list of product names.",
+      "Preparing text for a slide or document heading.",
+      "Standardizing titles copied from mixed sources."
+    ],
+    "workedExample": "Type \"the quick brown fox jumps over the lazy dog\" and click Convert. The tool returns \"The Quick Brown Fox Jumps Over the Lazy Dog\". Short words such as \"the\" and \"over\" are lowercased except when they appear first. Already-title-case text is normalized consistently.",
+    "limits": [
+      "The set of minor words is fixed and follows common style guides; specialized styles may differ.",
+      "Proper nouns that should stay capitalized are lowercased if they are not recognized.",
+      "Punctuation is preserved but does not affect word boundaries beyond spaces."
+    ],
+    "privacy": "Processing occurs entirely in your browser. The text never leaves your device."
+  },
+  "sort-lines": {
+    "overview": [
+      "Sort Lines alphabetizes the lines of any block of text, either ascending or descending. Blank lines are preserved in place or can be removed depending on the chosen operation.",
+      "The sort is stable and case-sensitive by default, matching the behavior of most text editors and programming languages."
+    ],
+    "useCases": [
+      "Alphabetizing a list of names, tags or filenames.",
+      "Sorting log lines or configuration entries for easier reading.",
+      "Preparing a list for a diff or comparison.",
+      "Reordering items copied from a spreadsheet or document."
+    ],
+    "workedExample": "Paste three lines: banana, apple, cherry. Click Sort ascending and the result is apple, banana, cherry. The reverse sort returns cherry, banana, apple. Lines that differ only in case are ordered according to standard Unicode comparison.",
+    "limits": [
+      "Sorting is case-sensitive; uppercase letters come before lowercase in most collations.",
+      "Numeric strings are sorted lexicographically, not numerically (\"10\" comes before \"2\").",
+      "Very large lists are accepted but may be slower on low-memory devices."
+    ],
+    "privacy": "Sorting happens locally. Your text is never uploaded or stored."
+  },
+  "random-number-generator": {
+    "overview": [
+      "The Random Number Generator produces one or more random integers between a minimum and maximum you choose. Each number is drawn independently using the browser's built-in random source.",
+      "You can request a single number or a list of up to twenty. The results appear instantly and can be copied with one click."
+    ],
+    "useCases": [
+      "Picking a random winner or order for a contest.",
+      "Generating sample data for tests or examples.",
+      "Choosing a random page or item from a known range.",
+      "Simulating dice or other discrete random events."
+    ],
+    "workedExample": "Set minimum to 1, maximum to 100 and count to 5, then click Generate. The tool returns five numbers such as 42, 7, 91, 15, 63. Changing the range and generating again yields a completely new set. The inclusive range means both the minimum and maximum can appear.",
+    "limits": [
+      "Numbers are pseudo-random and not suitable for security-sensitive uses.",
+      "The maximum count per click is twenty.",
+      "Only integers are produced; floating-point random values are not offered."
+    ],
+    "privacy": "Generation uses only local randomness. No numbers are sent to a server."
+  },
+  "volume-converter": {
+    "overview": [
+      "The Volume Converter translates capacities between liters, milliliters, gallons, quarts, cups, fluid ounces, cubic meters and more using exact factors. Results update live as you change the value or units.",
+      "Conversions are performed through a precise base unit so accuracy is maintained even when chaining multiple units."
+    ],
+    "useCases": [
+      "Converting a recipe from milliliters to cups.",
+      "Switching between metric and US customary volume units.",
+      "Checking fuel or liquid capacities.",
+      "Verifying a measurement from a product label or scientific paper."
+    ],
+    "workedExample": "Enter 1, select liters as From and gallons as To. The result is approximately 0.264172 US gallons. Selecting milliliters to cups for 250 produces about 1.05669 cups. The displayed factor confirms the exact ratio between the chosen pair.",
+    "limits": [
+      "Only common volume units are included; specialized scientific units are omitted.",
+      "US and imperial gallons differ; the tool uses the US gallon unless otherwise noted in the unit name.",
+      "Extremely large values may lose precision due to floating-point representation."
+    ],
+    "privacy": "All conversion math runs in your browser. No values are uploaded."
+  },
+  "dedupe-lines": {
+    "overview": [
+      "Dedupe Lines removes duplicate lines from a block of text while keeping the first occurrence of each unique line. Order of the remaining lines is preserved.",
+      "The comparison is exact, including whitespace and case. Blank lines are treated as duplicates of each other if they appear more than once."
+    ],
+    "useCases": [
+      "Cleaning a list of email addresses or usernames.",
+      "Removing repeated entries from a log excerpt.",
+      "Preparing a unique set of tags or keywords.",
+      "Deduplicating lines copied from a spreadsheet or document."
+    ],
+    "workedExample": "Paste the lines apple, banana, apple, cherry, banana. Click Dedupe. The result is apple, banana, cherry. The first occurrence of each line is kept and later duplicates are dropped. Whitespace-only differences are treated as distinct.",
+    "limits": [
+      "Comparison is case-sensitive and whitespace-sensitive.",
+      "Very large inputs are accepted but may use more memory.",
+      "The tool does not sort; it only removes duplicates while preserving original order."
+    ],
+    "privacy": "Deduplication occurs entirely in your browser. The text never leaves your device."
+  }
+}

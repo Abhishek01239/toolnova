@@ -3,72 +3,286 @@
     "id": "mass-converter",
     "factory": "unit-converter",
     "category": "Unit Converter",
-    "keywords": ["mass converter", "kg to lb", "grams to ounces", "weight converter", "pounds to kilograms"],
+    "keywords": [
+      "mass converter",
+      "kg to lb",
+      "grams to ounces",
+      "weight converter",
+      "pounds to kilograms"
+    ],
     "blurb": "Convert mass and weight between kilograms, grams, pounds, ounces, stones and more with exact factors.",
-    "params": { "title": "Mass Converter", "h1": "Mass Converter — kg, g, lb, oz, st", "kind": "mass", "sampleValue": 1 },
+    "params": {
+      "title": "Mass Converter",
+      "h1": "Mass Converter — kg, g, lb, oz, st",
+      "kind": "mass",
+      "sampleValue": 1
+    },
     "popularity": 72
   },
   {
     "id": "data-converter",
     "factory": "unit-converter",
     "category": "Unit Converter",
-    "keywords": ["data converter", "bytes to mb", "kb to gb", "file size converter", "bits to bytes"],
+    "keywords": [
+      "data converter",
+      "bytes to mb",
+      "kb to gb",
+      "file size converter",
+      "bits to bytes"
+    ],
     "blurb": "Convert digital data sizes between bits, bytes, kilobytes, megabytes, gigabytes and terabytes accurately.",
-    "params": { "title": "Data Converter", "h1": "Data Converter — B, KB, MB, GB, TB", "kind": "data", "sampleValue": 1024 },
+    "params": {
+      "title": "Data Converter",
+      "h1": "Data Converter — B, KB, MB, GB, TB",
+      "kind": "data",
+      "sampleValue": 1024
+    },
     "popularity": 78
   },
   {
     "id": "random-password-generator",
     "factory": "random-generator",
     "category": "Generators",
-    "keywords": ["random password generator", "strong password", "secure password generator", "password maker"],
+    "keywords": [
+      "random password generator",
+      "strong password",
+      "secure password generator",
+      "password maker"
+    ],
     "blurb": "Generate strong, customizable random passwords with length control and character set options.",
-    "params": { "title": "Random Password Generator", "h1": "Random Password Generator — strong & custom", "generator": "random-password", "outputLabel": "Your password" },
+    "params": {
+      "title": "Random Password Generator",
+      "h1": "Random Password Generator — strong & custom",
+      "generator": "random-password",
+      "outputLabel": "Your password"
+    },
     "popularity": 85
   },
   {
     "id": "lottery-pick",
     "factory": "random-generator",
     "category": "Generators",
-    "keywords": ["lottery number generator", "random lottery pick", "lucky numbers", "raffle number generator"],
+    "keywords": [
+      "lottery number generator",
+      "random lottery pick",
+      "lucky numbers",
+      "raffle number generator"
+    ],
     "blurb": "Generate random lottery or raffle numbers within a chosen range, with or without duplicates.",
-    "params": { "title": "Lottery Pick Generator", "h1": "Lottery Pick Generator — random numbers", "generator": "lottery-pick", "outputLabel": "Your numbers" },
+    "params": {
+      "title": "Lottery Pick Generator",
+      "h1": "Lottery Pick Generator — random numbers",
+      "generator": "lottery-pick",
+      "outputLabel": "Your numbers"
+    },
     "popularity": 60
   },
   {
     "id": "camel-case-converter",
     "factory": "text-transform",
     "category": "Text",
-    "keywords": ["camel case converter", "to camelcase", "camelcase", "convert to camel case", "camel case text"],
+    "keywords": [
+      "camel case converter",
+      "to camelcase",
+      "camelcase",
+      "convert to camel case",
+      "camel case text"
+    ],
     "blurb": "Convert any text into camelCase by capitalizing each word after the first and removing spaces or separators.",
-    "params": { "title": "Camel Case Converter", "h1": "Camel Case Converter — text to camelCase", "transforms": ["camel-case"], "rows": 8 },
+    "params": {
+      "title": "Camel Case Converter",
+      "h1": "Camel Case Converter — text to camelCase",
+      "transforms": [
+        "camel-case"
+      ],
+      "rows": 8
+    },
     "popularity": 75
   },
   {
     "id": "snake-case-converter",
     "factory": "text-transform",
     "category": "Text",
-    "keywords": ["snake case converter", "to snake_case", "snake case", "underscore case converter"],
+    "keywords": [
+      "snake case converter",
+      "to snake_case",
+      "snake case",
+      "underscore case converter"
+    ],
     "blurb": "Turn any phrase or title into snake_case by lowercasing words and joining them with underscores.",
-    "params": { "title": "Snake Case Converter", "h1": "Snake Case Converter — text to snake_case", "transforms": ["snake-case"], "rows": 8 },
+    "params": {
+      "title": "Snake Case Converter",
+      "h1": "Snake Case Converter — text to snake_case",
+      "transforms": [
+        "snake-case"
+      ],
+      "rows": 8
+    },
     "popularity": 73
   },
   {
     "id": "kebab-case-converter",
     "factory": "text-transform",
     "category": "Text",
-    "keywords": ["kebab case converter", "to kebab-case", "kebab case", "hyphen case converter", "slug case"],
+    "keywords": [
+      "kebab case converter",
+      "to kebab-case",
+      "kebab case",
+      "hyphen case converter",
+      "slug case"
+    ],
     "blurb": "Convert text into kebab-case by lowercasing words and joining them with hyphens, ideal for URLs and CSS.",
-    "params": { "title": "Kebab Case Converter", "h1": "Kebab Case Converter — text to kebab-case", "transforms": ["kebab-case"], "rows": 8 },
+    "params": {
+      "title": "Kebab Case Converter",
+      "h1": "Kebab Case Converter — text to kebab-case",
+      "transforms": [
+        "kebab-case"
+      ],
+      "rows": 8
+    },
     "popularity": 71
   },
   {
     "id": "coin-flip",
     "factory": "random-generator",
     "category": "Generators",
-    "keywords": ["coin flip", "flip a coin", "heads or tails", "random coin toss", "virtual coin"],
+    "keywords": [
+      "coin flip",
+      "flip a coin",
+      "heads or tails",
+      "random coin toss",
+      "virtual coin"
+    ],
     "blurb": "Flip a fair virtual coin as many times as you need and see the heads or tails result instantly.",
-    "params": { "title": "Coin Flip", "h1": "Coin Flip — heads or tails", "generator": "coin", "outputLabel": "Result" },
+    "params": {
+      "title": "Coin Flip",
+      "h1": "Coin Flip — heads or tails",
+      "generator": "coin",
+      "outputLabel": "Result"
+    },
     "popularity": 68
+  },
+  {
+    "id": "length-converter",
+    "factory": "unit-converter",
+    "category": "Unit Converter",
+    "keywords": [
+      "length converter",
+      "meters to feet",
+      "km to miles",
+      "inches to cm",
+      "distance converter"
+    ],
+    "blurb": "Convert length and distance between meters, feet, inches, kilometers, miles, yards and more.",
+    "params": {
+      "title": "Length Converter",
+      "h1": "Length Converter — m, ft, in, km, mi",
+      "kind": "length",
+      "sampleValue": 1
+    },
+    "popularity": 80
+  },
+  {
+    "id": "title-case-converter",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "title case converter",
+      "to title case",
+      "capitalize words",
+      "title case text"
+    ],
+    "blurb": "Convert any text into Title Case by capitalizing the first letter of each major word.",
+    "params": {
+      "title": "Title Case Converter",
+      "h1": "Title Case Converter — text to Title Case",
+      "transforms": [
+        "title-case"
+      ],
+      "rows": 8
+    },
+    "popularity": 74
+  },
+  {
+    "id": "sort-lines",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "sort lines",
+      "alphabetize lines",
+      "sort text lines",
+      "line sorter"
+    ],
+    "blurb": "Sort the lines of any text alphabetically or reverse-alphabetically in one click.",
+    "params": {
+      "title": "Sort Lines",
+      "h1": "Sort Lines — alphabetize text lines",
+      "transforms": [
+        "sort-lines",
+        "sort-lines-reverse"
+      ],
+      "rows": 10
+    },
+    "popularity": 70
+  },
+  {
+    "id": "random-number-generator",
+    "factory": "random-generator",
+    "category": "Generators",
+    "keywords": [
+      "random number generator",
+      "random numbers",
+      "generate random numbers",
+      "rng"
+    ],
+    "blurb": "Generate one or more random integers between a minimum and maximum of your choice.",
+    "params": {
+      "title": "Random Number Generator",
+      "h1": "Random Number Generator — min to max",
+      "generator": "random-number",
+      "outputLabel": "Your numbers"
+    },
+    "popularity": 82
+  },
+  {
+    "id": "volume-converter",
+    "factory": "unit-converter",
+    "category": "Unit Converter",
+    "keywords": [
+      "volume converter",
+      "liters to gallons",
+      "ml to cups",
+      "cubic meters",
+      "fluid ounces"
+    ],
+    "blurb": "Convert volume between liters, milliliters, gallons, cups, cubic meters and more.",
+    "params": {
+      "title": "Volume Converter",
+      "h1": "Volume Converter — L, mL, gal, cup",
+      "kind": "volume",
+      "sampleValue": 1
+    },
+    "popularity": 76
+  },
+  {
+    "id": "dedupe-lines",
+    "factory": "text-transform",
+    "category": "Text",
+    "keywords": [
+      "remove duplicate lines",
+      "dedupe lines",
+      "unique lines",
+      "deduplicate text"
+    ],
+    "blurb": "Remove duplicate lines from a block of text while preserving the order of first occurrence.",
+    "params": {
+      "title": "Dedupe Lines",
+      "h1": "Dedupe Lines — remove duplicate lines",
+      "transforms": [
+        "dedupe-lines"
+      ],
+      "rows": 10
+    },
+    "popularity": 69
   }
 ]

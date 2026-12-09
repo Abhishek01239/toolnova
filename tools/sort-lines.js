@@ -19,56 +19,61 @@
     el.textContent = msg || '';
     el.className = 'status' + (kind ? ' ' + kind : '');
   }
-
-  function sortLines() {
-    var text = control('text').value;
-    var mode = control('mode').value;
-    var removeEmpty = control('remove-empty').checked;
-    var lines = text.split('\n');
-    if (removeEmpty) {
-      lines = lines.filter(function (l) { return l.trim().length > 0; });
-    }
-    if (mode === 'alpha') {
-      lines.sort(function (a, b) { return a.toLowerCase().localeCompare(b.toLowerCase()); });
-    } else if (mode === 'alpha-rev') {
-      lines.sort(function (a, b) { return b.toLowerCase().localeCompare(a.toLowerCase()); });
-    } else if (mode === 'length') {
-      lines.sort(function (a, b) { return a.length - b.length || a.localeCompare(b); });
-    } else if (mode === 'length-rev') {
-      lines.sort(function (a, b) { return b.length - a.length || a.localeCompare(b); });
-    } else if (mode === 'random') {
-      for (var i = lines.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var tmp = lines[i];
-        lines[i] = lines[j];
-        lines[j] = tmp;
-      }
-    }
-    var result = lines.join('\n');
-    setOutput('result', result);
-    status(lines.length + ' lines sorted.', 'ok');
+  function setStats(id, entries) {
+    var el = outputEl(id);
+    if (!el) return;
+    // Clear nodes without invoking the HTML parser.
+    el.replaceChildren();
+    entries.forEach(function (pair) {
+      var wrap = document.createElement('div');
+      wrap.className = 'stat';
+      var dt = document.createElement('dt');
+      dt.textContent = String(pair[0] == null ? '' : pair[0]);
+      var dd = document.createElement('dd');
+      dd.textContent = String(pair[1] == null ? '' : pair[1]);
+      wrap.appendChild(dt);
+      wrap.appendChild(dd);
+      el.appendChild(wrap);
+    });
+  }
+  function readControls(defs) {
+    var vals = {};
+    defs.forEach(function (d) {
+      var el = control(d.id);
+      if (!el) { vals[d.id] = d.value; return; }
+      if (d.type === 'checkbox') vals[d.id] = el.checked;
+      else if (d.type === 'number' || d.type === 'range') vals[d.id] = parseFloat(el.value) || 0;
+      else vals[d.id] = el.value;
+    });
+    return vals;
   }
 
-  onAction('sort', sortLines);
-  onAction('copy', function () {
-    var result = outputEl('result').value;
-    if (result && navigator.clipboard) {
-      navigator.clipboard.writeText(result).then(function () {
-        status('Copied to clipboard.', 'ok');
-      }).catch(function () {
-        status('Could not copy.', 'err');
-      });
-    } else {
-      status('Nothing to copy.', 'warn');
-    }
-  });
-  onAction('clear', function () {
-    control('text').value = '';
-    setOutput('result', '');
-    status('');
-    control('text').focus();
-  });
+  var transforms = {};
+  transforms["sort-lines"] = function sortLines(text) {
+  return text.split('\n').slice().sort(function (a, b) {
+    return a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' });
+  }).join('\n');
+};
+  transforms["sort-lines-reverse"] = function sortLinesReverse(text) {
+  return text.split('\n').slice().sort(function (a, b) {
+    return b.localeCompare(a, undefined, { numeric: true, sensitivity: 'base' });
+  }).join('\n');
+};
 
-  control('text').addEventListener('input', sortLines);
-  sortLines();
+  root.querySelectorAll('[data-action]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var fn = transforms[btn.getAttribute('data-action')];
+      if (!fn) return;
+      try {
+        var before = control('input').value;
+        var result = fn(before);
+        setOutput('output', result);
+        var lines = result && result.indexOf('\n') !== -1 ? ', ' + (result.split('\n').length) + ' lines' : '';
+        status('Done — ' + result.length + ' characters' + lines + '.', 'ok');
+      } catch (err) {
+        setOutput('output', '');
+        status(err && err.message ? err.message : 'Something went wrong.', 'error');
+      }
+    });
+  });
 })();
