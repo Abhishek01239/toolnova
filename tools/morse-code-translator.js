@@ -48,7 +48,7 @@
     }).join('');
   }
 
-  onAction('toMorse', function () {
+  onAction('to-morse', function () {
     var input = control('input').value || '';
     if (!input.trim()) {
       status('Enter some text first.', 'error');
@@ -58,7 +58,7 @@
     status('Converted to Morse.', 'ok');
   });
 
-  onAction('toText', function () {
+  onAction('to-text', function () {
     var input = control('input').value || '';
     if (!input.trim()) {
       status('Enter some Morse first.', 'error');

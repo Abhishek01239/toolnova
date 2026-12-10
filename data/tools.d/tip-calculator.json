@@ -20,9 +20,9 @@
       {"id": "calculate", "label": "Calculate", "primary": true}
     ],
     "outputs": [
-      {"id": "tipAmount", "type": "text", "label": "Tip amount"},
+      {"id": "tip-amount", "type": "text", "label": "Tip amount"},
       {"id": "total", "type": "text", "label": "Total with tip"},
-      {"id": "perPerson", "type": "text", "label": "Per person"},
+      {"id": "per-person", "type": "text", "label": "Per person"},
       {"id": "summary", "type": "stats", "label": "Details"}
     ]
   },

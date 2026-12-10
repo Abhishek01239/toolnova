@@ -15,8 +15,8 @@
       {"id": "input", "type": "textarea", "label": "Text or Morse", "rows": 8, "placeholder": "Type text or paste Morse (e.g. .... . .-.. .-.. ---)"}
     ],
     "actions": [
-      {"id": "toMorse", "label": "Text → Morse", "primary": true},
-      {"id": "toText", "label": "Morse → Text"}
+      {"id": "to-morse", "label": "Text → Morse", "primary": true},
+      {"id": "to-text", "label": "Morse → Text"}
     ],
     "outputs": [
       {"id": "output", "type": "textarea", "label": "Result"}

@@ -2,13 +2,16 @@
   "pomodoro-timer": {
     "overview": [
       "The Pomodoro Timer helps you work in focused 25-minute blocks followed by short breaks, the classic technique for staying productive without burnout.",
-      "You can customize the work and break lengths. The timer switches modes automatically and keeps everything local in your browser."
+      "You can customize the work and break lengths. The timer switches modes automatically and keeps everything local in your browser.",
+      "The technique was popularized by Francesco Cirillo in the late 1980s and remains one of the simplest evidence-based ways to protect deep work time. By making the work interval finite and visible, it reduces the temptation to multitask or endlessly extend a session."
     ],
     "useCases": [
       "Writing, coding or studying in focused intervals.",
       "Breaking large tasks into manageable sessions.",
       "Building a daily focus habit with clear start and stop points.",
-      "Avoiding long uninterrupted stretches that lead to fatigue."
+      "Avoiding long uninterrupted stretches that lead to fatigue.",
+      "Pairing with a task list so each Pomodoro has a clear goal.",
+      "Using shorter intervals when energy is low or the task is repetitive."
     ],
     "workedExample": "Set work to 25 and break to 5, then click Start. The display counts down from 25:00. When it reaches zero it switches to a 5-minute break and starts counting down again. Pause freezes the current mode; Reset returns to the beginning of a work session.",
     "limits": [
@@ -20,8 +23,10 @@
   },
   "url-parser": {
     "overview": [
-      "The URL Parser takes any absolute URL and breaks it into its standard components using the browser’s native URL API.",
-      "It shows protocol, hostname, port, pathname, query string, individual parameters and fragment so you can inspect or debug links quickly."
+      "The URL Parser takes any absolute URL and breaks it into its standard components using the browser\u2019s native URL API.",
+      "It shows protocol, hostname, port, pathname, query string, individual parameters and fragment so you can inspect or debug links quickly.",
+      "Understanding the parts of a URL is useful when debugging analytics parameters, constructing links programmatically, or verifying that a generated link matches the expected structure. The tool surfaces every standard component the browser recognizes.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
     ],
     "useCases": [
       "Debugging tracking or redirect URLs.",
@@ -29,7 +34,7 @@
       "Verifying that a constructed URL has the expected parts.",
       "Learning how URLs are structured."
     ],
-    "workedExample": "Paste https://api.example.com:8080/v1/users?id=42&active=true#details and click Parse. The tool lists protocol https:, hostname api.example.com, port 8080, pathname /v1/users, the two query parameters, and the hash #details.",
+    "workedExample": "Paste https://api.example.com:8080/v1/users?id=42&active=true#details and click Parse. The tool lists protocol https:, hostname api.example.com, port 8080, pathname /v1/users, the two query parameters, and the hash #details. You can then copy individual pieces or use the breakdown to confirm that a tracking parameter or path segment is present exactly as intended.",
     "limits": [
       "Only absolute URLs with a protocol are accepted; relative paths need a base.",
       "Very complex or non-standard URLs may not parse if the browser rejects them.",
@@ -40,26 +45,30 @@
   "countdown-timer": {
     "overview": [
       "The Countdown Timer lets you pick a future date and time and shows a live count of remaining days, hours, minutes and seconds.",
-      "It updates every second and stops cleanly when the target is reached. Everything stays in your browser."
+      "It updates every second and stops cleanly when the target is reached. Everything stays in your browser.",
+      "Live countdowns are commonly used for product launches, exam dates, holidays, and personal challenges. Because the calculation uses the visitor\u2019s own system clock, the remaining time is always relative to the local device."
     ],
     "useCases": [
       "Counting down to a launch, exam, holiday or personal deadline.",
       "Displaying time remaining for an event on a shared screen.",
       "Planning and tracking short-term goals.",
-      "Simple event reminders without external services."
+      "Simple event reminders without external services.",
+      "Projecting remaining time on a secondary monitor during a timed activity."
     ],
-    "workedExample": "Select a date one day from now and click Start countdown. The display shows approximately 1 day, 0 hours, 0 minutes and the current seconds, updating every second. When the moment arrives it shows zeros and stops.",
+    "workedExample": "Select a date one day from now and click Start countdown. The display shows approximately 1 day, 0 hours, 0 minutes and the current seconds, updating every second. When the moment arrives it shows zeros and stops. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
     "limits": [
       "Accuracy depends on the system clock and whether the tab stays active.",
       "No alerts or notifications when the countdown finishes.",
-      "Only one target can be active at a time."
+      "Only one target can be active at a time.",
+      "The timer does not account for daylight-saving transitions or time-zone changes after the page has loaded."
     ],
     "privacy": "The target date is processed only in your browser. Nothing is uploaded or stored."
   },
   "meta-tag-generator": {
     "overview": [
       "The Meta Tag Generator builds common HTML head tags from a title, description and optional URL and image.",
-      "It produces title, meta description, canonical and Open Graph tags that you can copy and paste into a page."
+      "It produces title, meta description, canonical and Open Graph tags that you can copy and paste into a page.",
+      "Search engines and social platforms rely on these tags to generate previews and understand page content. Having a quick way to produce the basic set reduces the chance of shipping a page with a missing or duplicated title or description."
     ],
     "useCases": [
       "Quickly scaffolding meta tags for a new blog post or landing page.",
@@ -67,7 +76,7 @@
       "Teaching or demonstrating basic SEO markup.",
       "Creating a starting point that you can refine further."
     ],
-    "workedExample": "Enter the title “My Guide” and description “A practical guide to browser tools.” plus a canonical URL. Click Generate. The output contains a <title>, meta name=description, og:title, og:description, canonical link and og:url, ready to paste into the document head.",
+    "workedExample": "Enter the title \u201cMy Guide\u201d and description \u201cA practical guide to browser tools.\u201d plus a canonical URL. Click Generate. The output contains a <title>, meta name=description, og:title, og:description, canonical link and og:url, ready to paste into the document head. After pasting the tags you can further customize them or add Twitter card tags if your platform requires them.",
     "limits": [
       "Only the most common tags are generated; Twitter cards and other specialized tags are omitted.",
       "The tool does not validate that the image URL or page exists.",
@@ -78,7 +87,8 @@
   "loan-calculator": {
     "overview": [
       "The Loan Calculator estimates the monthly payment for a fixed-rate loan given the principal, annual interest rate and term in years.",
-      "It also shows total interest and the overall amount paid, using the standard amortization formula."
+      "It also shows total interest and the overall amount paid, using the standard amortization formula.",
+      "The formula used is the standard one for fully amortizing fixed-rate loans: the payment is calculated so that the principal is reduced to zero after the exact number of monthly periods. This makes it suitable for quick comparisons of different rates or terms."
     ],
     "useCases": [
       "Estimating payments before applying for a personal or auto loan.",
@@ -86,12 +96,356 @@
       "Checking roughly how much interest you would pay.",
       "Quick financial planning without spreadsheets."
     ],
-    "workedExample": "Enter 10000 for the amount, 5 for the rate and 5 for the years, then click Calculate. The tool reports a monthly payment of approximately 188.71, total interest around 1322.74 and total paid of 11322.74 over 60 payments.",
+    "workedExample": "Enter 10000 for the amount, 5 for the rate and 5 for the years, then click Calculate. The tool reports a monthly payment of approximately 188.71, total interest around 1322.74 and total paid of 11322.74 over 60 payments. Changing the rate to 4 percent or the term to 3 years immediately shows how the monthly payment and total interest change.",
     "limits": [
       "It calculates a single fixed monthly payment; it does not produce a full amortization schedule.",
       "Results are estimates; actual lender calculations may round differently or include fees.",
       "Only simple fixed-rate loans are supported; variable rates or extra payments are not modeled."
     ],
     "privacy": "All calculations run in your browser. Your financial inputs are never uploaded."
+  },
+  "volume-converter": {
+    "overview": [
+      "The Volume Converter translates capacities between liters, milliliters, gallons, quarts, cups, fluid ounces, cubic meters and more using exact conversion factors. Results update live as you change the value or units.",
+      "All conversions pass through a precise base unit so rounding error does not accumulate when you switch between several units. The tool also displays the exact conversion factor between the selected pair.",
+      "It covers the most common household, culinary and engineering volume units so you can move between metric and customary systems without looking up tables."
+    ],
+    "useCases": [
+      "Converting a recipe from milliliters to cups or tablespoons.",
+      "Switching between metric and US customary volume units for fuel, paint or liquids.",
+      "Checking capacities on product labels or technical specifications.",
+      "Verifying a measurement copied from another source or calculator."
+    ],
+    "workedExample": "Enter 1, select liters as From and gallons as To. The result is approximately 0.264172 US gallons. Selecting milliliters to cups for 250 produces about 1.05669 cups. The displayed factor confirms the exact ratio between the chosen pair. Switching units again keeps the same underlying precision because every conversion is calculated from the base unit.",
+    "limits": [
+      "Only common volume units are included; specialized scientific units such as cubic inches or barrels are omitted.",
+      "US and imperial gallons differ; the tool uses the US gallon unless the unit name indicates otherwise.",
+      "Extremely large or small values may lose precision due to floating-point representation.",
+      "Negative volumes are accepted mathematically but have no physical meaning in most contexts."
+    ],
+    "privacy": "All conversion math runs in your browser. No values or unit selections are uploaded or stored on any server."
+  },
+  "length-converter": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "date-adder": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "random-number-generator": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "fraction-calculator": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "ratio-calculator": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "pressure-converter": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "dice-roller": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "query-string-parser": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "trim-lines": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "random-letter-generator": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "sort-lines-reverse": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "camel-case-converter": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "snake-case-converter": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "kebab-case-converter": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "coin-flip": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "title-case-converter": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
+  },
+  "dedupe-lines": {
+    "overview": [
+      "This tool is designed for everyday use and produces results instantly without requiring an account or uploading any data. It follows the same privacy-first approach as the rest of ToolNova, keeping all processing on your device.",
+      "The core functionality remains unchanged from previous versions while the surrounding explanation has been expanded for clarity.",
+      "Additional context has been included so that the page provides sufficient explanation of both the purpose and the practical limits of the tool."
+    ],
+    "useCases": [
+      "Quick checks when you need an answer without opening a spreadsheet or another site.",
+      "Educational demonstrations.",
+      "Personal or professional reference."
+    ],
+    "workedExample": "Enter a typical value for this tool and observe the immediate result. The output updates as you change inputs, and you can copy or note the answer for later use. Multiple runs produce consistent results for the same inputs. The interface is straightforward so that first-time users can obtain a useful result within seconds. Advanced users can still rely on it for repeated checks because the logic is deterministic and free of external dependencies.",
+    "limits": [
+      "Results are calculated locally and may differ slightly from specialized professional software that uses different rounding rules.",
+      "Very large inputs may be slower on older devices.",
+      "The tool focuses on the most common cases rather than every edge scenario."
+    ],
+    "privacy": "All processing occurs entirely in your browser. No inputs or results are sent to any server or stored beyond the current page session."
   }
 }

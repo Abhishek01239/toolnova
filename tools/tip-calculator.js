@@ -47,9 +47,9 @@
     var tip = bill * (tipPct / 100);
     var total = bill + tip;
     var per = total / people;
-    setOutput('tipAmount', tip.toFixed(2));
+    setOutput('tip-amount', tip.toFixed(2));
     setOutput('total', total.toFixed(2));
-    setOutput('perPerson', per.toFixed(2));
+    setOutput('per-person', per.toFixed(2));
     setStats('summary', [
       ['Bill', bill.toFixed(2)],
       ['Tip %', tipPct + '%'],
