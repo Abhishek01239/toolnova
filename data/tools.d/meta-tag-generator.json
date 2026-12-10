@@ -1,0 +1,47 @@
+{
+  "id": "meta-tag-generator",
+  "title": "Meta Tag Generator",
+  "h1": "Meta Tag Generator — Title, Description, Open Graph",
+  "seoTitle": "Free Meta Tag Generator — HTML Title and Description",
+  "description": "Generate basic HTML meta tags including title, description, keywords and Open Graph tags from a simple form. Copy the result.",
+  "intro": "Fill in a title, description and a few optional fields. Get ready-to-paste HTML meta tags for your page head.",
+  "blurb": "Generate HTML meta tags and Open Graph tags from a simple form.",
+  "keywords": ["meta tag generator", "html meta tags", "open graph generator", "seo meta tags", "title description generator"],
+  "category": "SEO",
+  "added": "2026-12-10",
+  "popularity": 80,
+  "ui": {
+    "controls": [
+      { "id": "title", "type": "text", "label": "Page title", "placeholder": "My Awesome Page" },
+      { "id": "description", "type": "textarea", "label": "Meta description", "rows": 3, "placeholder": "A short description of the page…" },
+      { "id": "url", "type": "text", "label": "Canonical URL (optional)", "placeholder": "https://example.com/page" },
+      { "id": "image", "type": "text", "label": "OG image URL (optional)", "placeholder": "https://example.com/image.jpg" }
+    ],
+    "actions": [
+      { "id": "generate", "label": "Generate tags", "primary": true }
+    ],
+    "outputs": [
+      { "id": "html", "type": "textarea", "label": "HTML meta tags", "rows": 12 }
+    ]
+  },
+  "howItWorks": [
+    "Enter a page title and description (required for useful tags).",
+    "Optionally add a canonical URL and Open Graph image.",
+    "Click Generate. The tool builds the common meta and OG tags.",
+    "Copy the HTML and paste it into the <head> of your page."
+  ],
+  "examples": [
+    "Create tags for a blog post or landing page in seconds.",
+    "Use the output as a starting point and edit further if needed."
+  ],
+  "faq": [
+    {
+      "q": "Are the tags complete for every search engine?",
+      "a": "They cover the most common title, description, and Open Graph tags. You may still want Twitter cards or other specific tags."
+    },
+    {
+      "q": "Is any of my text uploaded?",
+      "a": "No. Generation happens entirely in your browser."
+    }
+  ]
+}

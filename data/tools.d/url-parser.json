@@ -1,0 +1,44 @@
+{
+  "id": "url-parser",
+  "title": "URL Parser",
+  "h1": "URL Parser — Break Down Any URL",
+  "seoTitle": "Free URL Parser — Protocol, Host, Path, Query Online",
+  "description": "Parse any URL and see its protocol, host, path, query parameters, hash and more. Runs entirely in your browser.",
+  "intro": "Paste a URL to instantly see every component: protocol, hostname, port, pathname, search params and fragment.",
+  "blurb": "Parse URLs into their individual components with a free browser tool.",
+  "keywords": ["url parser", "parse url", "url components", "url breakdown", "query string parser"],
+  "category": "Developer",
+  "added": "2026-12-10",
+  "popularity": 74,
+  "ui": {
+    "controls": [
+      { "id": "url", "type": "text", "label": "URL", "placeholder": "https://example.com/path?foo=bar#section" }
+    ],
+    "actions": [
+      { "id": "parse", "label": "Parse", "primary": true }
+    ],
+    "outputs": [
+      { "id": "result", "type": "stats", "label": "Components" }
+    ]
+  },
+  "howItWorks": [
+    "Paste or type a full URL into the input field.",
+    "Click Parse. The tool uses the browser URL API to extract each part.",
+    "See protocol, hostname, port, pathname, search parameters and hash.",
+    "Invalid URLs show a clear error message."
+  ],
+  "examples": [
+    "Parse https://api.example.com/v1/users?id=42&active=true#details to see each component.",
+    "Use it to debug redirect or tracking URLs quickly."
+  ],
+  "faq": [
+    {
+      "q": "Does it send the URL anywhere?",
+      "a": "No. Parsing happens entirely in your browser using the native URL constructor. Nothing is uploaded."
+    },
+    {
+      "q": "What if the URL is relative?",
+      "a": "Relative URLs need a base. The tool expects absolute URLs with a protocol."
+    }
+  ]
+}

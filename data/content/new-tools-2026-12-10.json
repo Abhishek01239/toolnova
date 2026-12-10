@@ -1,0 +1,97 @@
+{
+  "pomodoro-timer": {
+    "overview": [
+      "The Pomodoro Timer helps you work in focused 25-minute blocks followed by short breaks, the classic technique for staying productive without burnout.",
+      "You can customize the work and break lengths. The timer switches modes automatically and keeps everything local in your browser."
+    ],
+    "useCases": [
+      "Writing, coding or studying in focused intervals.",
+      "Breaking large tasks into manageable sessions.",
+      "Building a daily focus habit with clear start and stop points.",
+      "Avoiding long uninterrupted stretches that lead to fatigue."
+    ],
+    "workedExample": "Set work to 25 and break to 5, then click Start. The display counts down from 25:00. When it reaches zero it switches to a 5-minute break and starts counting down again. Pause freezes the current mode; Reset returns to the beginning of a work session.",
+    "limits": [
+      "Background tabs may throttle the timer, so keep the tab visible for accuracy.",
+      "No notification sound or desktop alerts; the display simply updates.",
+      "Long breaks (every fourth session) are not automated; you control the lengths."
+    ],
+    "privacy": "The timer runs entirely in your browser. No session data is stored or transmitted."
+  },
+  "url-parser": {
+    "overview": [
+      "The URL Parser takes any absolute URL and breaks it into its standard components using the browser’s native URL API.",
+      "It shows protocol, hostname, port, pathname, query string, individual parameters and fragment so you can inspect or debug links quickly."
+    ],
+    "useCases": [
+      "Debugging tracking or redirect URLs.",
+      "Extracting query parameters from a long link.",
+      "Verifying that a constructed URL has the expected parts.",
+      "Learning how URLs are structured."
+    ],
+    "workedExample": "Paste https://api.example.com:8080/v1/users?id=42&active=true#details and click Parse. The tool lists protocol https:, hostname api.example.com, port 8080, pathname /v1/users, the two query parameters, and the hash #details.",
+    "limits": [
+      "Only absolute URLs with a protocol are accepted; relative paths need a base.",
+      "Very complex or non-standard URLs may not parse if the browser rejects them.",
+      "The tool does not fetch the URL or check whether it is reachable."
+    ],
+    "privacy": "Parsing is performed locally with the browser URL constructor. The URL you enter is never sent anywhere."
+  },
+  "countdown-timer": {
+    "overview": [
+      "The Countdown Timer lets you pick a future date and time and shows a live count of remaining days, hours, minutes and seconds.",
+      "It updates every second and stops cleanly when the target is reached. Everything stays in your browser."
+    ],
+    "useCases": [
+      "Counting down to a launch, exam, holiday or personal deadline.",
+      "Displaying time remaining for an event on a shared screen.",
+      "Planning and tracking short-term goals.",
+      "Simple event reminders without external services."
+    ],
+    "workedExample": "Select a date one day from now and click Start countdown. The display shows approximately 1 day, 0 hours, 0 minutes and the current seconds, updating every second. When the moment arrives it shows zeros and stops.",
+    "limits": [
+      "Accuracy depends on the system clock and whether the tab stays active.",
+      "No alerts or notifications when the countdown finishes.",
+      "Only one target can be active at a time."
+    ],
+    "privacy": "The target date is processed only in your browser. Nothing is uploaded or stored."
+  },
+  "meta-tag-generator": {
+    "overview": [
+      "The Meta Tag Generator builds common HTML head tags from a title, description and optional URL and image.",
+      "It produces title, meta description, canonical and Open Graph tags that you can copy and paste into a page."
+    ],
+    "useCases": [
+      "Quickly scaffolding meta tags for a new blog post or landing page.",
+      "Generating Open Graph tags for social sharing previews.",
+      "Teaching or demonstrating basic SEO markup.",
+      "Creating a starting point that you can refine further."
+    ],
+    "workedExample": "Enter the title “My Guide” and description “A practical guide to browser tools.” plus a canonical URL. Click Generate. The output contains a <title>, meta name=description, og:title, og:description, canonical link and og:url, ready to paste into the document head.",
+    "limits": [
+      "Only the most common tags are generated; Twitter cards and other specialized tags are omitted.",
+      "The tool does not validate that the image URL or page exists.",
+      "Output is plain text; you must place it correctly inside <head>."
+    ],
+    "privacy": "All generation happens locally. The text you enter never leaves your device."
+  },
+  "loan-calculator": {
+    "overview": [
+      "The Loan Calculator estimates the monthly payment for a fixed-rate loan given the principal, annual interest rate and term in years.",
+      "It also shows total interest and the overall amount paid, using the standard amortization formula."
+    ],
+    "useCases": [
+      "Estimating payments before applying for a personal or auto loan.",
+      "Comparing different interest rates or term lengths.",
+      "Checking roughly how much interest you would pay.",
+      "Quick financial planning without spreadsheets."
+    ],
+    "workedExample": "Enter 10000 for the amount, 5 for the rate and 5 for the years, then click Calculate. The tool reports a monthly payment of approximately 188.71, total interest around 1322.74 and total paid of 11322.74 over 60 payments.",
+    "limits": [
+      "It calculates a single fixed monthly payment; it does not produce a full amortization schedule.",
+      "Results are estimates; actual lender calculations may round differently or include fees.",
+      "Only simple fixed-rate loans are supported; variable rates or extra payments are not modeled."
+    ],
+    "privacy": "All calculations run in your browser. Your financial inputs are never uploaded."
+  }
+}

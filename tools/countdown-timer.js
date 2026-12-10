@@ -3,68 +3,74 @@
   var root = document.getElementById('tool-app');
   if (!root) return;
   function control(id) { return root.querySelector('[data-control="' + id + '"]'); }
-  function outputEl(id) { return root.querySelector('[data-output="' + id + '"]'); }
-  function setOutput(id, value) {
-    var el = outputEl(id);
+  function setStats(id, entries) {
+    var el = root.querySelector('[data-output="' + id + '"]');
     if (!el) return;
-    if ('value' in el) { el.value = value; } else { el.textContent = value; }
+    el.innerHTML = '';
+    entries.forEach(function (pair) {
+      var wrap = document.createElement('div');
+      wrap.className = 'stat';
+      var dt = document.createElement('dt');
+      dt.textContent = pair[0];
+      var dd = document.createElement('dd');
+      dd.textContent = pair[1];
+      wrap.appendChild(dt);
+      wrap.appendChild(dd);
+      el.appendChild(wrap);
+    });
   }
 
   var interval = null;
-  var endTime = null;
 
-  function pad(n) { return n < 10 ? '0' + n : String(n); }
-
-  function tick() {
-    if (!endTime) return;
-    var now = Date.now();
-    var diff = endTime - now;
-    if (diff <= 0) {
-      setOutput('display', '00:00:00');
-      clearInterval(interval);
-      interval = null;
+  function update() {
+    var val = control('target').value;
+    if (!val) {
+      setStats('display', [['Status', 'Choose a target date']]);
       return;
     }
-    var s = Math.floor(diff / 1000);
-    var d = Math.floor(s / 86400);
-    s %= 86400;
-    var h = Math.floor(s / 3600);
-    s %= 3600;
-    var m = Math.floor(s / 60);
-    s %= 60;
-    var text = (d > 0 ? d + 'd ' : '') + pad(h) + ':' + pad(m) + ':' + pad(s);
-    setOutput('display', text);
+    var target = new Date(val + "T23:59:59");
+    var now = new Date();
+    var diff = target - now;
+    if (diff <= 0) {
+      setStats('display', [
+        ['Days', 0],
+        ['Hours', 0],
+        ['Minutes', 0],
+        ['Seconds', 0],
+        ['Status', 'Time reached']
+      ]);
+      if (interval) clearInterval(interval);
+      return;
+    }
+    var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    var minutes = Math.floor((diff / (1000 * 60)) % 60);
+    var seconds = Math.floor((diff / 1000) % 60);
+    setStats('display', [
+      ['Days', days],
+      ['Hours', hours],
+      ['Minutes', minutes],
+      ['Seconds', seconds]
+    ]);
   }
 
   function start() {
-    var mode = control('mode').value;
-    var now = Date.now();
-    if (mode === 'date') {
-      var target = control('target').value;
-      if (!target) { setOutput('display', 'Pick a date'); return; }
-      endTime = new Date(target + 'T23:59:59').getTime();
-      if (endTime <= now) { setOutput('display', 'Date is in the past'); return; }
-    } else {
-      var hrs = parseInt(control('hours').value, 10) || 0;
-      var mins = parseInt(control('minutes').value, 10) || 0;
-      var totalMs = (hrs * 3600 + mins * 60) * 1000;
-      if (totalMs <= 0) { setOutput('display', 'Set a duration'); return; }
-      endTime = now + totalMs;
-    }
     if (interval) clearInterval(interval);
-    tick();
-    interval = setInterval(tick, 1000);
+    update();
+    interval = setInterval(update, 1000);
   }
 
   function stop() {
     if (interval) clearInterval(interval);
     interval = null;
-    endTime = null;
-    setOutput('display', 'Stopped');
   }
 
   var startBtn = root.querySelector('[data-action="start"]');
   var stopBtn = root.querySelector('[data-action="stop"]');
   if (startBtn) startBtn.addEventListener('click', start);
   if (stopBtn) stopBtn.addEventListener('click', stop);
+  var input = control('target');
+  if (input) input.addEventListener('change', function () {
+    if (interval) update();
+  });
 })();

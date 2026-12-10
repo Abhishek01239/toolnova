@@ -8,80 +8,94 @@
     if (!el) return;
     if ('value' in el) { el.value = value; } else { el.textContent = value; }
   }
-  function onAction(id, fn) {
-    var btn = root.querySelector('[data-action="' + id + '"]');
-    if (btn) btn.addEventListener('click', function () { fn(btn); });
-  }
-  function status(msg, kind) {
-    var el = root.querySelector('[data-status]');
+  function setStats(id, entries) {
+    var el = root.querySelector('[data-output="' + id + '"]');
     if (!el) return;
-    el.textContent = msg || '';
-    el.className = 'status' + (kind ? ' ' + kind : '');
+    el.innerHTML = '';
+    entries.forEach(function (pair) {
+      var wrap = document.createElement('div');
+      wrap.className = 'stat';
+      var dt = document.createElement('dt');
+      dt.textContent = pair[0];
+      var dd = document.createElement('dd');
+      dd.textContent = pair[1];
+      wrap.appendChild(dt);
+      wrap.appendChild(dd);
+      el.appendChild(wrap);
+    });
   }
 
-  var timer = null;
-  var remaining = 0;
-  var phase = 'work'; // 'work' or 'break'
+  var mode = 'work'; // work or break
+  var remaining = 25 * 60;
+  var interval = null;
   var running = false;
 
-  function format(sec) {
-    var m = Math.floor(sec / 60);
-    var s = sec % 60;
-    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
-  }
-
   function updateDisplay() {
-    setOutput('display', format(remaining));
-    setOutput('phase', phase === 'work' ? 'Work' : 'Break');
+    var mins = Math.floor(remaining / 60);
+    var secs = remaining % 60;
+    setStats('display', [
+      ['Minutes', mins],
+      ['Seconds', secs],
+      ['Mode', mode === 'work' ? 'Work' : 'Break']
+    ]);
+    setOutput('status', running ? (mode === 'work' ? 'Focusing…' : 'On break…') : 'Ready');
   }
 
   function tick() {
-    if (remaining > 0) {
-      remaining--;
-      updateDisplay();
+    if (remaining <= 0) {
+      if (mode === 'work') {
+        mode = 'break';
+        remaining = (parseInt(control('break').value, 10) || 5) * 60;
+      } else {
+        mode = 'work';
+        remaining = (parseInt(control('work').value, 10) || 25) * 60;
+      }
     } else {
-      clearInterval(timer);
-      running = false;
-      phase = phase === 'work' ? 'break' : 'work';
-      status(phase === 'work' ? 'Break finished. Ready for work.' : 'Work finished. Time for a break.', 'ok');
-      // Auto prepare next phase but don't start
-      var mins = phase === 'work' ? (parseInt(control('work').value, 10) || 25) : (parseInt(control('break').value, 10) || 5);
-      remaining = mins * 60;
-      updateDisplay();
+      remaining--;
     }
+    updateDisplay();
   }
 
   function start() {
     if (running) return;
     if (remaining <= 0) {
-      var mins = phase === 'work' ? (parseInt(control('work').value, 10) || 25) : (parseInt(control('break').value, 10) || 5);
-      remaining = mins * 60;
+      remaining = (mode === 'work' ? (parseInt(control('work').value, 10) || 25) : (parseInt(control('break').value, 10) || 5)) * 60;
     }
     running = true;
-    timer = setInterval(tick, 1000);
-    status('Timer running.', 'ok');
+    interval = setInterval(tick, 1000);
     updateDisplay();
   }
 
   function pause() {
-    if (!running) return;
-    clearInterval(timer);
     running = false;
-    status('Paused.', '');
+    if (interval) clearInterval(interval);
+    interval = null;
+    updateDisplay();
   }
 
   function reset() {
-    clearInterval(timer);
-    running = false;
-    phase = 'work';
-    var mins = parseInt(control('work').value, 10) || 25;
-    remaining = mins * 60;
+    pause();
+    mode = 'work';
+    remaining = (parseInt(control('work').value, 10) || 25) * 60;
     updateDisplay();
-    status('Reset.', '');
   }
 
-  onAction('start', start);
-  onAction('pause', pause);
-  onAction('reset', reset);
-  reset();
+  var startBtn = root.querySelector('[data-action="start"]');
+  var pauseBtn = root.querySelector('[data-action="pause"]');
+  var resetBtn = root.querySelector('[data-action="reset"]');
+  if (startBtn) startBtn.addEventListener('click', start);
+  if (pauseBtn) pauseBtn.addEventListener('click', pause);
+  if (resetBtn) resetBtn.addEventListener('click', reset);
+
+  // Update remaining if controls change while stopped
+  ['work', 'break'].forEach(function (id) {
+    var el = control(id);
+    if (el) el.addEventListener('change', function () {
+      if (!running && mode === 'work' && id === 'work') remaining = (parseInt(el.value, 10) || 25) * 60;
+      if (!running && mode === 'break' && id === 'break') remaining = (parseInt(el.value, 10) || 5) * 60;
+      updateDisplay();
+    });
+  });
+
+  updateDisplay();
 })();

@@ -1,0 +1,50 @@
+{
+  "id": "loan-calculator",
+  "title": "Loan Calculator",
+  "h1": "Loan Calculator — Monthly Payment Estimator",
+  "seoTitle": "Free Loan Calculator — Monthly Payments and Interest",
+  "description": "Calculate monthly loan payments from principal, annual interest rate and term in years. Shows total interest and total paid. Runs in your browser.",
+  "intro": "Enter the loan amount, interest rate and term. See the estimated monthly payment, total interest and overall cost instantly.",
+  "blurb": "Estimate monthly payments and total interest for any fixed-rate loan.",
+  "keywords": ["loan calculator", "monthly payment calculator", "loan payment", "interest calculator", "amortization estimate"],
+  "category": "Finance",
+  "added": "2026-12-10",
+  "popularity": 82,
+  "ui": {
+    "controls": [
+      { "id": "principal", "type": "number", "label": "Loan amount", "placeholder": "10000", "min": "0" },
+      { "id": "rate", "type": "number", "label": "Annual interest rate (%)", "placeholder": "5", "min": "0", "step": "0.01" },
+      { "id": "years", "type": "number", "label": "Term (years)", "placeholder": "5", "min": "1", "max": "50" }
+    ],
+    "actions": [
+      { "id": "calculate", "label": "Calculate", "primary": true }
+    ],
+    "outputs": [
+      { "id": "result", "type": "stats", "label": "Results" }
+    ]
+  },
+  "howItWorks": [
+    "Enter the principal (loan amount), annual interest rate and term in years.",
+    "Click Calculate. The tool uses the standard fixed-rate loan formula.",
+    "See monthly payment, total interest and total amount paid.",
+    "All math runs locally; no data leaves your browser."
+  ],
+  "examples": [
+    "A $10,000 loan at 5% for 5 years has a monthly payment of about $188.71.",
+    "Use it to compare different rates or terms before applying for a loan."
+  ],
+  "faq": [
+    {
+      "q": "Is this an official amortization schedule?",
+      "a": "It calculates the standard monthly payment and totals. It does not show a full month-by-month schedule."
+    },
+    {
+      "q": "Are the numbers exact?",
+      "a": "The formula is the standard one used by banks for fixed-rate loans. Rounding to cents may differ slightly from a specific lender."
+    },
+    {
+      "q": "Is my financial data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ]
+}
