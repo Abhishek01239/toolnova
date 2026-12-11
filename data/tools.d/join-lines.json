@@ -1,0 +1,38 @@
+{
+  "id": "join-lines",
+  "title": "Join Lines",
+  "h1": "Join Lines — Combine Text Lines with a Separator",
+  "seoTitle": "Join Lines Tool — Merge Lines Online Free",
+  "description": "Join multiple lines of text into a single line using a custom separator. Ideal for lists, CSV fragments or code. Runs privately in your browser.",
+  "intro": "Paste a list of lines and join them with any separator you choose. Fast and private.",
+  "blurb": "Combine lines of text into one string using a separator of your choice.",
+  "keywords": ["join lines", "merge lines", "concatenate lines", "lines to string", "join text"],
+  "category": "Text",
+  "added": "2026-12-11",
+  "popularity": 70,
+  "ui": {
+    "controls": [
+      {"id": "input", "type": "textarea", "label": "Lines to join", "rows": 10, "placeholder": "One item per line"},
+      {"id": "separator", "type": "text", "label": "Separator", "value": ", ", "placeholder": ", "}
+    ],
+    "actions": [
+      {"id": "join", "label": "Join lines", "primary": true}
+    ],
+    "outputs": [
+      {"id": "output", "type": "textarea", "label": "Joined result"}
+    ]
+  },
+  "howItWorks": [
+    "Paste or type one item per line.",
+    "Set the separator (comma, space, pipe, etc.).",
+    "Click Join lines to produce a single string."
+  ],
+  "examples": [
+    "Lines \"apple\\nbanana\\ncherry\" with separator \", \" become \"apple, banana, cherry\".",
+    "Use an empty separator to concatenate without gaps."
+  ],
+  "faq": [
+    {"q": "Are empty lines included?", "a": "Empty lines are skipped so you do not get extra separators."},
+    {"q": "Is my text uploaded?", "a": "No. Joining is performed entirely in your browser."}
+  ]
+}

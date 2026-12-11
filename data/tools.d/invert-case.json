@@ -1,0 +1,37 @@
+{
+  "id": "invert-case",
+  "title": "Invert Case",
+  "h1": "Invert Case — Swap Upper and Lowercase Letters",
+  "seoTitle": "Invert Case Converter — Free Online Text Tool",
+  "description": "Swap the case of every letter in your text so uppercase becomes lowercase and vice versa. Instant, private and runs in your browser.",
+  "intro": "Paste any text and invert the case of each letter with one click. Nothing leaves your device.",
+  "blurb": "Flip the case of every character — uppercase becomes lowercase and lowercase becomes uppercase.",
+  "keywords": ["invert case", "swap case", "toggle case", "case inverter", "reverse case"],
+  "category": "Text",
+  "added": "2026-12-11",
+  "popularity": 62,
+  "ui": {
+    "controls": [
+      {"id": "input", "type": "textarea", "label": "Text to invert", "rows": 8, "placeholder": "Type or paste text here"}
+    ],
+    "actions": [
+      {"id": "invert", "label": "Invert case", "primary": true}
+    ],
+    "outputs": [
+      {"id": "output", "type": "textarea", "label": "Inverted result"}
+    ]
+  },
+  "howItWorks": [
+    "Enter or paste the text.",
+    "Click Invert case to swap upper and lower letters.",
+    "Copy the result from the output box."
+  ],
+  "examples": [
+    "\"Hello World\" becomes \"hELLO wORLD\".",
+    "Mixed case and punctuation are preserved except for letter case."
+  ],
+  "faq": [
+    {"q": "Does it affect numbers and symbols?", "a": "No. Only letters have their case swapped; numbers, spaces and punctuation stay the same."},
+    {"q": "Is the text uploaded?", "a": "No. The inversion runs entirely in your browser."}
+  ]
+}

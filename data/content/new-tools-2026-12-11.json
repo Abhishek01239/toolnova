@@ -1,1 +1,65 @@
-PLACEHOLDER
+{
+  "leet-speak-converter": {
+    "overview": [
+      "The Leet Speak Converter turns ordinary text into classic 1337 (leet) speak by replacing letters with similar-looking numbers and symbols.",
+      "It offers a basic mode for the most common substitutions and an extended mode for a more thorough transformation. Everything runs locally so your text stays private.",
+      "Leet speak originated in the early days of online bulletin boards and gaming communities as a way to make text look more technical or to bypass simple filters. The substitutions used here follow the most widely recognized mappings so the output remains readable to people familiar with the style.",
+      "Because the conversion is performed entirely on your device, you can experiment with different phrases without any concern about privacy or rate limits."
+    ],
+    "useCases": [
+      "Creating playful usernames or social-media handles.",
+      "Generating stylized text for games, memes or puzzles.",
+      "Learning how letter-to-number substitutions work.",
+      "Quickly converting a phrase for a coding or CTF challenge."
+    ],
+    "workedExample": "Type \"hello world\" and select Basic, then click Convert. The tool returns \"h3ll0 w0r1d\". Switching to Extended produces a denser substitution such as \"h3ll0 w0r1d\" with additional letter changes. The result can be copied instantly and the original text never leaves the browser.",
+    "limits": [
+      "Only the listed letter substitutions are applied; other characters stay unchanged.",
+      "The conversion is one-way and not cryptographically reversible.",
+      "Very long texts are accepted but the result is still a single string."
+    ],
+    "privacy": "All substitution logic runs inside your browser. The text you enter is never uploaded or stored on any server."
+  },
+  "invert-case": {
+    "overview": [
+      "Invert Case swaps the case of every letter in a block of text so that uppercase letters become lowercase and lowercase letters become uppercase.",
+      "Numbers, spaces and punctuation are left untouched. The operation is instant and completely private.",
+      "Inverting case is a simple but surprisingly useful text operation when you need to create visual contrast, test case-insensitive comparisons, or generate stylized headings. The algorithm walks each character and applies the opposite case only to letters, leaving every other character untouched.",
+      "The result is deterministic: the same input always produces the same inverted output, and you can reverse the operation simply by running the tool a second time."
+    ],
+    "useCases": [
+      "Creating contrast in headings or stylized text.",
+      "Testing case-sensitivity in code or data.",
+      "Generating inverted text for puzzles or artistic effects.",
+      "Quickly flipping the case of a copied string."
+    ],
+    "workedExample": "Paste \"Hello World 123!\" and click Invert case. The output is \"hELLO wORLD 123!\". Every letter has its case flipped while digits and the exclamation mark remain exactly as they were. The same input always produces the same inverted result.",
+    "limits": [
+      "Only letters are affected; other characters stay the same.",
+      "The tool does not change word order or spacing.",
+      "Extremely large inputs are handled but may be slower on older devices."
+    ],
+    "privacy": "Case inversion is performed entirely in your browser. No text is sent to any server."
+  },
+  "join-lines": {
+    "overview": [
+      "Join Lines takes a list of lines and combines them into a single string using a separator you choose.",
+      "Empty lines are automatically skipped so the result stays clean. The tool is useful for turning lists into comma-separated values, space-separated tokens or any custom delimiter format.",
+      "Joining lines is one of those small utilities that saves time whenever you have a vertical list and need a horizontal one. Whether you are preparing data for a spreadsheet, writing a command-line argument, or cleaning up notes, the ability to choose any separator makes the tool flexible.",
+      "Empty and whitespace-only lines are ignored so the joined result never contains accidental double separators, and the original line order is always preserved."
+    ],
+    "useCases": [
+      "Turning a vertical list into a comma-separated string for CSV or code.",
+      "Joining filenames or tags with a custom separator.",
+      "Preparing data for paste into another tool or spreadsheet.",
+      "Creating a single-line version of multi-line notes."
+    ],
+    "workedExample": "Paste three lines: apple, banana and cherry. Set the separator to \", \" and click Join lines. The result is \"apple, banana, cherry\". Changing the separator to \" | \" produces \"apple | banana | cherry\". Empty lines in the input are ignored so no extra separators appear.",
+    "limits": [
+      "Only non-empty trimmed lines are included.",
+      "The separator is inserted exactly as typed; no extra spaces are added unless you include them.",
+      "Very long lists are accepted but the output is still one string."
+    ],
+    "privacy": "Joining happens entirely in your browser. Your lines and the chosen separator never leave the device."
+  }
+}

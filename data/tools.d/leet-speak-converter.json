@@ -1,0 +1,41 @@
+{
+  "id": "leet-speak-converter",
+  "title": "Leet Speak Converter",
+  "h1": "Leet Speak Converter — Turn Text into 1337",
+  "seoTitle": "Leet Speak Converter — Free 1337 Text Generator",
+  "description": "Convert normal text into classic leet speak (1337) by replacing letters with numbers and symbols. Fast, private and runs entirely in your browser.",
+  "intro": "Turn any phrase into leet speak instantly. Choose a style and copy the result — nothing is uploaded.",
+  "blurb": "Convert text to leet speak (1337) with classic letter-to-number substitutions.",
+  "keywords": ["leet speak", "1337", "leet converter", "hacker text", "leet generator", "l33t"],
+  "category": "Text",
+  "added": "2026-12-11",
+  "popularity": 65,
+  "ui": {
+    "controls": [
+      {"id": "input", "type": "textarea", "label": "Text to convert", "rows": 8, "placeholder": "Type or paste text here"},
+      {"id": "style", "type": "select", "label": "Style", "value": "basic", "options": [
+        {"value": "basic", "label": "Basic (a→4, e→3, i→1, o→0, s→5)"},
+        {"value": "extended", "label": "Extended (adds t→7, l→1, etc.)"}
+      ]}
+    ],
+    "actions": [
+      {"id": "convert", "label": "Convert to Leet", "primary": true}
+    ],
+    "outputs": [
+      {"id": "output", "type": "textarea", "label": "Leet speak result"}
+    ]
+  },
+  "howItWorks": [
+    "Enter the text you want to convert.",
+    "Choose basic or extended substitutions.",
+    "Click Convert to see the leet version and copy it."
+  ],
+  "examples": [
+    "\"hello\" becomes \"h3ll0\" in basic mode.",
+    "\"leet speak\" becomes \"1337 5p34k\"."
+  ],
+  "faq": [
+    {"q": "What is leet speak?", "a": "Leet speak (1337) is a playful way of writing that replaces letters with similar-looking numbers and symbols."},
+    {"q": "Is my text uploaded?", "a": "No. Conversion happens entirely in your browser."}
+  ]
+}
